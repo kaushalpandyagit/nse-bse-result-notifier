@@ -2401,7 +2401,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 137.4,
     "ref_low": 129.5,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-11-30T04:16:18.396878",
+    "fno_low_breach_last_price": 129.0
   },
   "THOMASCOTT": {
     "trigger_date": "2026-11-27",
