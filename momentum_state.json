@@ -4386,7 +4386,12 @@
       "rsi_al": 8.438861,
       "rs_rank": 92.2,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-11-30T06:30:11.214333",
+      "ema21_pullback_last_price": 1368.5,
+      "ema21_sent": true
     },
     "CENTRALBK": {
       "sma50": 30.92080005645752,
@@ -16428,7 +16433,11 @@
       "rsi_al": 11.289447,
       "rs_rank": 95.0,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-11-30T06:30:41.043401",
+      "zanger_last_price": 1393.5
     },
     "PARKHOSPS": {
       "sma50": 250.9477993774414,
