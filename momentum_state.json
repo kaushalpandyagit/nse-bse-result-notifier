@@ -30465,7 +30465,12 @@
       "rsi_ema_200": 50.6046,
       "ag": 1.38885,
       "al": 1.42723,
-      "last_close": 131.43
+      "last_close": 131.43,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T05:47:33.474931",
+      "rsi_bounce_last_price": 134.64999389648438
     },
     "QPOWER": {
       "mcap_cr": 12552.5412333,
@@ -34353,7 +34358,12 @@
       "ag": 4.766639,
       "al": 6.020644,
       "last_close": 511.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T05:47:37.373632",
+      "rsi_bounce_last_price": 529.2999877929688
     },
     "KAMATHOTEL": {
       "mcap_cr": 661.0,
@@ -36374,10 +36384,14 @@
       "INDIAGLYCO": {
         "price": 278.3,
         "at": "10:18"
+      },
+      "CENTRUM": {
+        "price": 20.4,
+        "at": "11:17"
       }
     },
     "followup": false,
-    "last_check": "11:01"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-11-30",
