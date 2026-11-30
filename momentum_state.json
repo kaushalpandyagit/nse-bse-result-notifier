@@ -36350,7 +36350,14 @@
       "sessions_since_high": 34,
       "avg_vol_20": 1195482.55,
       "listed": "2026-07-30",
-      "mcap_cr": 67358.18673708245
+      "mcap_cr": 67358.18673708245,
+      "session_date": "2026-11-30",
+      "alert_slots": [
+        "H1"
+      ],
+      "ipo_breakout_last_alert": "2026-11-30T06:18:00.528116",
+      "ipo_breakout_last_price": 1378.800048828125,
+      "sent": true
     },
     "KNACK": {
       "pivot": 222.0,
@@ -36391,7 +36398,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:48"
   },
   "gapup_try": {
     "date": "2026-11-30",
