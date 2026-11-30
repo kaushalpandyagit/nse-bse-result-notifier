@@ -2395,7 +2395,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 6.16,
     "ref_low": 5.38,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-11-30T07:01:26.703225",
+    "fno_high_breach_last_price": 6.190000057220459
   },
   "BTTL": {
     "trigger_date": "2026-11-27",

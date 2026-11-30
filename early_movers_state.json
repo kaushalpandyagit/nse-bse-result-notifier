@@ -1249,7 +1249,13 @@
     "price_change_pct": 2.45,
     "deliv_pct": 72.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-11-30T07:01:29.848319",
+    "em_low_breach_last_price": 3.690000057220459
   },
   "RAMANEWS": {
     "trigger_date": "2026-11-27",
