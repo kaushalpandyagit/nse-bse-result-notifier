@@ -16435,10 +16435,13 @@
       "rs_rank": 95.0,
       "session_date": "2026-11-30",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "zanger_last_alert": "2026-11-30T06:30:41.043401",
-      "zanger_last_price": 1393.5
+      "zanger_last_price": 1393.5,
+      "rsi_high60_last_alert": "2026-11-30T09:16:51.052662",
+      "rsi_high60_last_price": 1399.0
     },
     "PARKHOSPS": {
       "sma50": 250.9477993774414,
@@ -16669,7 +16672,9 @@
       "zanger_last_alert": "2026-11-30T04:30:51.081765",
       "zanger_last_price": 445.1499938964844,
       "vol_breakout_last_alert": "2026-11-30T07:02:38.328857",
-      "vol_breakout_last_price": 459.04998779296875
+      "vol_breakout_last_price": 459.04998779296875,
+      "rsi_high60_last_alert": "2026-11-30T09:16:52.796089",
+      "rsi_high60_last_price": 474.0
     },
     "PFIZER": {
       "sma50": 3854.8559765625,
@@ -16946,7 +16951,11 @@
       "rsi_al": 9.715888,
       "rs_rank": 98.3,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-11-30T09:16:54.512755",
+      "zanger_last_price": 1535.4000244140625
     },
     "PICCADIL": {
       "sma50": 573.9829943847657,
@@ -22096,7 +22105,11 @@
       "rsi_al": 18.351351,
       "rs_rank": 92.7,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-11-30T09:17:08.730961",
+      "rsi_trendline_last_price": 1569.300048828125
     },
     "TANLA": {
       "sma50": 578.1849987792968,
@@ -34571,7 +34584,12 @@
       "ag": 9.117917,
       "al": 17.874396,
       "last_close": 1434.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T09:17:26.592453",
+      "rsi_bounce_last_price": 1461.9000244140625
     },
     "VISAKAIND": {
       "mcap_cr": 730.0,
@@ -35562,7 +35580,10 @@
     "GUJENERGY": "2026-11-26",
     "PANACEABIO": "2026-11-26",
     "SHARDACROP": "2026-11-26",
-    "LAXMIDENTL": "2026-11-27"
+    "LAXMIDENTL": "2026-11-27",
+    "CENTRUM": "2026-11-30",
+    "SUBROS": "2026-11-30",
+    "EUROPRATIK": "2026-11-30"
   },
   "early_universe": {
     "ABFRL": {
@@ -36353,31 +36374,34 @@
     }
   },
   "tight_last": {
-    "TORNTPHARM": "2026-11-27"
+    "TORNTPHARM": "2026-11-27",
+    "AFFLE": "2026-11-30",
+    "BOSCHLTD": "2026-11-30",
+    "THELEELA": "2026-11-30"
   },
   "tight_scan": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "at": "14:47",
-    "set_up": 64,
-    "priced": 60,
+    "set_up": 78,
+    "priced": 76,
     "src": "yahoo",
-    "hits": 1
+    "hits": 3
   },
   "early_scan": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "at": "14:47",
-    "set_up": 3,
-    "priced": 3,
+    "set_up": 5,
+    "priced": 4,
     "src": "yahoo",
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "at": "14:47",
     "set_up": 43,
-    "priced": 38,
+    "priced": 36,
     "src": "yahoo",
-    "hits": 1
+    "hits": 3
   },
   "last_sector_report_date": "2026-11-30",
   "ipo_watch": {
@@ -36454,7 +36478,7 @@
         "at": "13:47"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:18"
   },
   "gapup_try": {
