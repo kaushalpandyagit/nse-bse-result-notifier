@@ -32699,7 +32699,12 @@
       "ag": 3.888701,
       "al": 5.661076,
       "last_close": 501.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T07:47:24.095835",
+      "rsi_bounce_last_price": 520.0
     },
     "AIMTRON": {
       "mcap_cr": 3944.0,
@@ -36411,7 +36416,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:01"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-11-30",
