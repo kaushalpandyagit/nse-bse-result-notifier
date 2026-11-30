@@ -16648,7 +16648,11 @@
       "rsi_al": 2.41196,
       "rs_rank": 91.4,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-11-30T04:30:51.081765",
+      "zanger_last_price": 445.1499938964844
     },
     "PFIZER": {
       "sma50": 3854.8559765625,
@@ -25753,7 +25757,12 @@
       "rsi_ema_200": 48.5781,
       "ag": 2.776298,
       "al": 4.22307,
-      "last_close": 438.15
+      "last_close": 438.15,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:19.726141",
+      "rsi_bounce_last_price": 444.0
     },
     "AARTIPHARM": {
       "mcap_cr": 9313.270636937525,
@@ -29518,7 +29527,12 @@
       "rsi_ema_200": 52.5487,
       "ag": 2.276456,
       "al": 4.105807,
-      "last_close": 276.3
+      "last_close": 276.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:22.028049",
+      "rsi_bounce_last_price": 282.79998779296875
     },
     "MASTEK": {
       "mcap_cr": 4585.881691820068,
@@ -31276,7 +31290,12 @@
       "rsi_ema_200": 48.1523,
       "ag": 1.659734,
       "al": 1.979947,
-      "last_close": 186.99
+      "last_close": 186.99,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:24.001824",
+      "rsi_bounce_last_price": 189.00999450683594
     },
     "SPLPETRO": {
       "mcap_cr": 13294.5228794,
@@ -32571,7 +32590,12 @@
       "ag": 0.182457,
       "al": 0.208594,
       "last_close": 201.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:25.604315",
+      "rsi_bounce_last_price": 201.47999572753906
     },
     "AGARWALEYE": {
       "mcap_cr": 17344.0,
@@ -32834,7 +32858,12 @@
       "ag": 1.689823,
       "al": 1.763906,
       "last_close": 208.48,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:26.903949",
+      "rsi_bounce_last_price": 211.83999633789062
     },
     "ARIHANTCAP": {
       "mcap_cr": 1020.0,
@@ -32895,7 +32924,12 @@
       "ag": 3.507351,
       "al": 4.193153,
       "last_close": 358.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:28.058089",
+      "rsi_bounce_last_price": 366.04998779296875
     },
     "ASKAUTOLTD": {
       "mcap_cr": 12708.0,
@@ -33115,7 +33149,12 @@
       "ag": 3.786778,
       "al": 5.647127,
       "last_close": 289.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:29.333878",
+      "rsi_bounce_last_price": 294.0
     },
     "BLISSGVS": {
       "mcap_cr": 7275.0,
@@ -33129,7 +33168,12 @@
       "ag": 7.972618,
       "al": 8.304252,
       "last_close": 646.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:31:30.226998",
+      "rsi_bounce_last_price": 649.3499755859375
     },
     "BLKASHYAP": {
       "mcap_cr": 1193.0,
