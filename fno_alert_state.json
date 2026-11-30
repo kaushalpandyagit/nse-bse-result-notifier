@@ -2383,7 +2383,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 330.0,
     "ref_low": 310.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-11-30T06:46:13.490041",
+    "fno_low_breach_last_price": 291.6000061035156
   },
   "TREEHOUSE": {
     "trigger_date": "2026-11-27",
