@@ -2323,7 +2323,13 @@
     "trigger_date": "2026-11-26",
     "ref_high": 678.8,
     "ref_low": 635.8,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-11-30T10:01:18.940996",
+    "fno_low_breach_last_price": 632.0
   },
   "BVCL": {
     "trigger_date": "2026-11-26",
