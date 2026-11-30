@@ -90,11 +90,12 @@
   "custom_alert_HINDWAREAP_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-11-30T06:29:43.586514",
-    "custom_last_price": 152.00999450683594,
+    "custom_last_alert": "2026-11-30T09:29:40.747687",
+    "custom_last_price": 159.49000549316406,
     "session_date": "2026-11-30",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_KAYNES_rsi": {
@@ -606,11 +607,11 @@
     ]
   },
   "arb_HINDWAREAP": {
-    "spread_last_alert": "2026-11-16T03:51:37.596593",
-    "spread_last_price": 3.0804969984744845,
-    "session_date": "2026-11-16",
+    "spread_last_alert": "2026-11-30T09:31:40.043386",
+    "spread_last_price": 5.702988511845583,
+    "session_date": "2026-11-30",
     "alert_slots": [
-      "H1"
+      "H2"
     ]
   },
   "arb_ANANTRAJ": {
@@ -3843,5 +3844,13 @@
     ],
     "spread_last_alert": "2026-11-30T04:03:51.331844",
     "spread_last_price": 3.0170213148660436
+  },
+  "arb_BAJAJHLDNG": {
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "spread_last_alert": "2026-11-30T09:32:05.141696",
+    "spread_last_price": 2.8225136974929437
   }
 }
