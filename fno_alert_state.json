@@ -351,7 +351,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 121.49,
     "ref_low": 117.32,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-11-30T03:46:04.333286",
+    "fno_high_breach_last_price": 123.80000305175781
   },
   "GATEWAY": {
     "trigger_date": "2026-10-28",
@@ -1675,7 +1681,7 @@
     "trigger_date": "2026-11-17",
     "ref_high": 854.7,
     "ref_low": 780.0,
-    "status": "Active"
+    "status": "Expired"
   },
   "PARKHOTELS": {
     "trigger_date": "2026-11-17",
@@ -2383,7 +2389,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 37.79,
     "ref_low": 33.6,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-11-30T03:46:17.117114",
+    "fno_high_breach_last_price": 38.20000076293945
   },
   "LCCPROJECT": {
     "trigger_date": "2026-11-27",
