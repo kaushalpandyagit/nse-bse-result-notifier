@@ -17756,7 +17756,12 @@
       "rsi_al": 11.106525,
       "rs_rank": 97.8,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-11-30T04:47:21.977595",
+      "ema21_pullback_last_price": 1635.9000244140625,
+      "ema21_sent": true
     },
     "QPOWER": {
       "sma50": 1484.5300048828126,
@@ -29234,7 +29239,12 @@
       "rsi_ema_200": 50.8471,
       "ag": 4.037183,
       "al": 3.327512,
-      "last_close": 414.6
+      "last_close": 414.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:47:59.516005",
+      "rsi_bounce_last_price": 416.6499938964844
     },
     "KRN": {
       "mcap_cr": 6455.515969225378,
@@ -33881,7 +33891,12 @@
       "ag": 0.521428,
       "al": 0.736362,
       "last_close": 62.76,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:48:04.054826",
+      "rsi_bounce_last_price": 63.97999954223633
     },
     "FMGOETZE": {
       "mcap_cr": 2404.0,
@@ -33947,7 +33962,12 @@
       "ag": 1.944765,
       "al": 2.243862,
       "last_close": 354.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T04:48:05.426225",
+      "rsi_bounce_last_price": 361.79998779296875
     },
     "GHCLTEXTIL": {
       "mcap_cr": 1343.0,
@@ -36301,9 +36321,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-11-30",
-    "sent": {},
+    "sent": {
+      "INDIAGLYCO": {
+        "price": 278.3,
+        "at": "10:18"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-11-30",
