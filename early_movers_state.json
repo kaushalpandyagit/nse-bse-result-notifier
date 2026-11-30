@@ -898,20 +898,14 @@
     "em_low_breach_last_price": 28.06999969482422
   },
   "ADVIKCA": {
-    "trigger_date": "2026-11-24",
-    "ref_high": 0.83,
-    "ref_low": 0.79,
-    "ref_close": 0.8,
-    "price_change_pct": -2.44,
-    "deliv_pct": 85.6,
-    "direction": "down",
-    "status": "Breached High",
-    "session_date": "2026-11-27",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-11-27T03:46:19.387365",
-    "em_high_breach_last_price": 0.8399999737739563
+    "trigger_date": "2026-11-30",
+    "ref_high": 0.85,
+    "ref_low": 0.81,
+    "ref_close": 0.83,
+    "price_change_pct": 2.47,
+    "deliv_pct": 70.8,
+    "direction": "up",
+    "status": "Active"
   },
   "PRITIKAUTO": {
     "trigger_date": "2026-11-25",
@@ -1328,5 +1322,95 @@
     ],
     "em_high_breach_last_alert": "2026-11-30T04:01:31.650238",
     "em_high_breach_last_price": 1073.9000244140625
+  },
+  "RRECL": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 123.0,
+    "ref_low": 120.0,
+    "ref_close": 123.0,
+    "price_change_pct": 2.5,
+    "deliv_pct": 83.3,
+    "direction": "up",
+    "status": "Active"
+  },
+  "UNIECOM": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 85.9,
+    "ref_low": 82.44,
+    "ref_close": 84.5,
+    "price_change_pct": 2.5,
+    "deliv_pct": 66.0,
+    "direction": "up",
+    "status": "Active"
+  },
+  "VGUARD": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 304.8,
+    "ref_low": 296.25,
+    "ref_close": 303.65,
+    "price_change_pct": 2.5,
+    "deliv_pct": 63.4,
+    "direction": "up",
+    "status": "Active"
+  },
+  "BIGBLOC": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 33.7,
+    "ref_low": 32.26,
+    "ref_close": 32.49,
+    "price_change_pct": -2.49,
+    "deliv_pct": 84.7,
+    "direction": "down",
+    "status": "Active"
+  },
+  "GANGAFORGE": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 1.26,
+    "ref_low": 1.21,
+    "ref_close": 1.24,
+    "price_change_pct": 2.48,
+    "deliv_pct": 71.8,
+    "direction": "up",
+    "status": "Active"
+  },
+  "LIBAS": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 11.4,
+    "ref_low": 10.15,
+    "ref_close": 10.24,
+    "price_change_pct": -2.48,
+    "deliv_pct": 73.5,
+    "direction": "down",
+    "status": "Active"
+  },
+  "MIRZAINT": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 26.67,
+    "ref_low": 25.07,
+    "ref_close": 25.66,
+    "price_change_pct": -2.47,
+    "deliv_pct": 73.6,
+    "direction": "down",
+    "status": "Active"
+  },
+  "DENORA": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 659.95,
+    "ref_low": 632.0,
+    "ref_close": 650.85,
+    "price_change_pct": 2.46,
+    "deliv_pct": 73.2,
+    "direction": "up",
+    "status": "Active"
+  },
+  "SBIDEFETF": {
+    "trigger_date": "2026-11-30",
+    "ref_high": 80.8,
+    "ref_low": 77.6,
+    "ref_close": 80.32,
+    "price_change_pct": 2.46,
+    "deliv_pct": 66.5,
+    "direction": "up",
+    "status": "Active"
   }
 }
