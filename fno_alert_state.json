@@ -2407,7 +2407,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 347.0,
     "ref_low": 322.1,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-11-30T04:01:28.140190",
+    "fno_high_breach_last_price": 351.0
   },
   "HGM": {
     "trigger_date": "2026-11-27",

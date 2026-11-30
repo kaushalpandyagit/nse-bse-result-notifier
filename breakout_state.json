@@ -291,9 +291,9 @@
     ]
   },
   "arb_BALAMINES": {
-    "spread_last_alert": "2026-11-17T05:03:17.609687",
-    "spread_last_price": 3.4392228931478077,
-    "session_date": "2026-11-17",
+    "spread_last_alert": "2026-11-30T04:04:06.722699",
+    "spread_last_price": 3.8209892698246533,
+    "session_date": "2026-11-30",
     "alert_slots": [
       "H1"
     ]
@@ -311,9 +311,9 @@
     ]
   },
   "arb_ALKYLAMINE": {
-    "spread_last_alert": "2026-11-04T03:52:58.741028",
-    "spread_last_price": 4.067878037534716,
-    "session_date": "2026-11-04",
+    "spread_last_alert": "2026-11-30T04:03:48.313690",
+    "spread_last_price": 4.634559622585147,
+    "session_date": "2026-11-30",
     "alert_slots": [
       "H1"
     ]
@@ -344,11 +344,11 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-11-27T09:32:00.267743",
-    "spread_last_price": 3.453947368421053,
-    "session_date": "2026-11-27",
+    "spread_last_alert": "2026-11-30T04:03:42.933383",
+    "spread_last_price": 3.935487808719758,
+    "session_date": "2026-11-30",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "custom_alert_BASILIC_open_change_rs": {
@@ -400,11 +400,11 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-11-27T07:48:27.710366",
-    "spread_last_price": 2.631578947368421,
-    "session_date": "2026-11-27",
+    "spread_last_alert": "2026-11-30T04:04:04.922844",
+    "spread_last_price": 3.7368469939495434,
+    "session_date": "2026-11-30",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_AVL": {
@@ -416,9 +416,9 @@
     ]
   },
   "arb_KICL": {
-    "spread_last_alert": "2026-11-20T03:53:32.752265",
-    "spread_last_price": 2.8799865073165005,
-    "session_date": "2026-11-20",
+    "spread_last_alert": "2026-11-30T04:03:53.241264",
+    "spread_last_price": 3.1696854673359725,
+    "session_date": "2026-11-30",
     "alert_slots": [
       "H1"
     ]
@@ -456,8 +456,12 @@
     ]
   },
   "arb_SUMMITSEC": {
-    "spread_last_alert": "2026-11-02T04:05:28.502340",
-    "spread_last_price": 4.063429137760155
+    "spread_last_alert": "2026-11-30T04:03:44.870007",
+    "spread_last_price": 7.815495658057972,
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H1"
+    ]
   },
   "arb_TATAINVEST": {
     "spread_last_alert": "2026-11-20T04:19:50.437040",
@@ -502,9 +506,9 @@
     ]
   },
   "arb_GFLLIMITED": {
-    "spread_last_alert": "2026-11-19T04:05:20.181840",
-    "spread_last_price": 3.220338983050845,
-    "session_date": "2026-11-19",
+    "spread_last_alert": "2026-11-30T04:03:42.156054",
+    "spread_last_price": 6.194687658242415,
+    "session_date": "2026-11-30",
     "alert_slots": [
       "H1"
     ]
@@ -624,9 +628,9 @@
     "spread_last_price": 2.8102404086887347
   },
   "arb_NSIL": {
-    "spread_last_alert": "2026-11-12T04:02:52.546719",
-    "spread_last_price": 3.3846624515602657,
-    "session_date": "2026-11-12",
+    "spread_last_alert": "2026-11-30T04:03:59.371533",
+    "spread_last_price": 3.9323402518656714,
+    "session_date": "2026-11-30",
     "alert_slots": [
       "H1"
     ]
@@ -3817,5 +3821,13 @@
     "baseline_rsi": 33.00835972062167,
     "mcap_cr": 5971.102149663673,
     "exchange": "NSE"
+  },
+  "arb_AFFLE": {
+    "session_date": "2026-11-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "spread_last_alert": "2026-11-30T04:03:51.331844",
+    "spread_last_price": 3.0170213148660436
   }
 }
