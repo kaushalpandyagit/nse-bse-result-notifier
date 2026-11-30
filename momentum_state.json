@@ -27560,7 +27560,12 @@
       "rsi_ema_200": 48.8329,
       "ag": 3.160481,
       "al": 4.571163,
-      "last_close": 281.4
+      "last_close": 281.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T05:30:55.812881",
+      "rsi_bounce_last_price": 282.25
     },
     "EMAMILTD": {
       "mcap_cr": 17904.07773803711,
@@ -31589,7 +31594,12 @@
       "rsi_ema_200": 54.9182,
       "ag": 17.226121,
       "al": 18.351351,
-      "last_close": 1502.0
+      "last_close": 1502.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T05:30:57.707589",
+      "rsi_bounce_last_price": 1562.5999755859375
     },
     "TANLA": {
       "mcap_cr": 8243.926538125268,
@@ -34188,7 +34198,12 @@
       "ag": 18.116378,
       "al": 18.172052,
       "last_close": 2269.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T05:31:00.144187",
+      "rsi_bounce_last_price": 2309.89990234375
     },
     "HIKAL": {
       "mcap_cr": 2686.0,
@@ -34460,7 +34475,12 @@
       "ag": 1.043449,
       "al": 1.044641,
       "last_close": 85.81,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T05:31:01.540662",
+      "rsi_bounce_last_price": 88.3499984741211
     },
     "SARLAPOLY": {
       "mcap_cr": 717.0,
@@ -36357,7 +36377,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "11:01"
   },
   "gapup_try": {
     "date": "2026-11-30",
