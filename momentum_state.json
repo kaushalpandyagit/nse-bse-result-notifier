@@ -26672,7 +26672,12 @@
       "rsi_ema_200": 52.9305,
       "ag": 9.757758,
       "al": 11.798114,
-      "last_close": 689.85
+      "last_close": 689.85,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T08:48:30.244657",
+      "rsi_bounce_last_price": 694.0499877929688
     },
     "BORORENEW": {
       "mcap_cr": 5461.987530823807,
@@ -28108,7 +28113,12 @@
       "rsi_ema_200": 52.4717,
       "ag": 6.887131,
       "al": 5.580552,
-      "last_close": 792.0
+      "last_close": 792.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T08:48:31.767964",
+      "rsi_bounce_last_price": 792.0
     },
     "GRAVITA": {
       "mcap_cr": 10773.156548036133,
@@ -33164,7 +33174,12 @@
       "ag": 3.197152,
       "al": 3.523028,
       "last_close": 286.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T08:48:35.543773",
+      "rsi_bounce_last_price": 293.8500061035156
     },
     "BHAGERIA": {
       "mcap_cr": 1565.0,
@@ -33178,7 +33193,12 @@
       "ag": 6.308571,
       "al": 7.017991,
       "last_close": 343.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-11-30T08:48:36.784499",
+      "rsi_bounce_last_price": 346.8999938964844
     },
     "BIL": {
       "mcap_cr": 1318.0,
@@ -36430,7 +36450,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:18"
   },
   "gapup_try": {
     "date": "2026-11-30",
