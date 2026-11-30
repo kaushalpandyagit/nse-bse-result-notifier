@@ -22996,7 +22996,11 @@
       "rsi_al": 3.767916,
       "rs_rank": 97.0,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-11-30T09:47:46.206243",
+      "zanger_last_price": 710.0
     },
     "THERMAX": {
       "sma50": 3142.25599609375,
@@ -24047,7 +24051,11 @@
       "rsi_al": 1.771487,
       "rs_rank": 92.4,
       "session_date": "2026-11-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "vol_breakout_last_alert": "2026-11-30T09:47:51.413226",
+      "vol_breakout_last_price": 189.25999450683594
     },
     "USHAMART": {
       "sma50": 485.4699987792969,
