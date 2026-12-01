@@ -17757,7 +17757,12 @@
       "rsi_al": 11.106525,
       "rs_rank": 97.4,
       "session_date": "2026-12-01",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-01T09:02:09.507847",
+      "ema21_pullback_last_price": 1643.5999755859375,
+      "ema21_sent": true
     },
     "QPOWER": {
       "sma50": 1489.0580053710937,
@@ -36388,7 +36393,14 @@
       "sessions_since_high": 46,
       "avg_vol_20": 357576.2,
       "listed": "2026-09-18",
-      "mcap_cr": null
+      "mcap_cr": null,
+      "session_date": "2026-12-01",
+      "alert_slots": [
+        "H2"
+      ],
+      "ipo_breakout_last_alert": "2026-12-01T09:02:32.184983",
+      "ipo_breakout_last_price": 159.41000366210938,
+      "sent": true
     }
   },
   "market_up": null,
