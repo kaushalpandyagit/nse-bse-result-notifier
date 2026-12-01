@@ -1343,7 +1343,13 @@
     "price_change_pct": 2.5,
     "deliv_pct": 83.3,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-01T05:30:07.504670",
+    "em_high_breach_last_price": 127.0
   },
   "UNIECOM": {
     "trigger_date": "2026-11-30",

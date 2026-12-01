@@ -28702,7 +28702,12 @@
       "rsi_ema_200": 48.9434,
       "ag": 2.648304,
       "al": 3.922117,
-      "last_close": 349.8
+      "last_close": 349.8,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:31:58.197378",
+      "rsi_bounce_last_price": 352.04998779296875
     },
     "JKTYRE": {
       "mcap_cr": 10722.928713560907,
@@ -29468,7 +29473,12 @@
       "rsi_ema_200": 48.9991,
       "ag": 6.395036,
       "al": 7.24673,
-      "last_close": 1077.3
+      "last_close": 1077.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:32:00.315348",
+      "rsi_bounce_last_price": 1097.0999755859375
     },
     "MIDHANI": {
       "mcap_cr": 7205.096514343261,
@@ -36340,10 +36350,14 @@
       "OSWALPUMPS": {
         "price": 225.31,
         "at": "10:17"
+      },
+      "ESFL": {
+        "price": 124.0,
+        "at": "11:02"
       }
     },
     "followup": false,
-    "last_check": "10:47"
+    "last_check": "11:02"
   },
   "gapup_try": {
     "date": "2026-12-01",
