@@ -248,11 +248,12 @@
     "spread_last_price": 4.229195088676671
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-01T04:17:44.584361",
-    "spread_last_price": 2.8666171132917504,
+    "spread_last_alert": "2026-12-01T09:18:02.717967",
+    "spread_last_price": 5.639810426540285,
     "session_date": "2026-12-01",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_PRADPME": {
@@ -822,10 +823,11 @@
   "arb_AFCONS": {
     "session_date": "2026-12-01",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ],
-    "spread_last_alert": "2026-12-01T05:02:56.046860",
-    "spread_last_price": 3.452231372744161
+    "spread_last_alert": "2026-12-01T09:18:00.540481",
+    "spread_last_price": 3.673555102646723
   },
   "arb_ABDL": {
     "session_date": "2026-11-17",
