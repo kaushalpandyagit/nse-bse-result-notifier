@@ -29283,7 +29283,12 @@
       "rsi_ema_200": 54.3247,
       "ag": 1.564858,
       "al": 2.330708,
-      "last_close": 220.11
+      "last_close": 220.11,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T08:31:16.297757",
+      "rsi_bounce_last_price": 220.67999267578125
     },
     "LTFOODS": {
       "mcap_cr": 14181.810021013624,
@@ -33070,7 +33075,12 @@
       "ag": 0.636688,
       "al": 0.675572,
       "last_close": 53.76,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T08:31:19.002512",
+      "rsi_bounce_last_price": 54.20000076293945
     },
     "BLSE": {
       "mcap_cr": 2673.0,
