@@ -16419,7 +16419,11 @@
       "rsi_al": 10.483058,
       "rs_rank": 97.2,
       "session_date": "2026-12-01",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-01T06:46:58.283827",
+      "zanger_last_price": 1446.0
     },
     "PARKHOSPS": {
       "sma50": 250.9477993774414,
@@ -28164,7 +28168,12 @@
       "rsi_ema_200": 50.7193,
       "ag": 1.973453,
       "al": 2.405828,
-      "last_close": 370.3
+      "last_close": 370.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T06:47:29.287434",
+      "rsi_bounce_last_price": 370.45001220703125
     },
     "HEXT": {
       "mcap_cr": 28972.71627434167,
@@ -36371,7 +36380,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-01",
