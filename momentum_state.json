@@ -26514,7 +26514,12 @@
       "rsi_ema_200": 48.3309,
       "ag": 2.743888,
       "al": 4.996177,
-      "last_close": 515.25
+      "last_close": 515.25,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:16:55.092089",
+      "rsi_bounce_last_price": 518.75
     },
     "BLS": {
       "mcap_cr": 9080.753653072112,
@@ -30138,7 +30143,12 @@
       "rsi_ema_200": 49.3417,
       "ag": 4.241267,
       "al": 5.25354,
-      "last_close": 571.15
+      "last_close": 571.15,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:16:57.643883",
+      "rsi_bounce_last_price": 572.0999755859375
     },
     "POLYMED": {
       "mcap_cr": 16078.96968787903,
@@ -32518,7 +32528,12 @@
       "ag": 5.553349,
       "al": 4.651485,
       "last_close": 593.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:16:59.244761",
+      "rsi_bounce_last_price": 598.2999877929688
     },
     "AJMERA": {
       "mcap_cr": 2650.0,
@@ -32781,7 +32796,12 @@
       "ag": 6.17161,
       "al": 5.643641,
       "last_close": 625.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:17:00.574378",
+      "rsi_bounce_last_price": 636.0
     },
     "ATL": {
       "mcap_cr": 771.0,
@@ -33109,7 +33129,12 @@
       "ag": 1.886484,
       "al": 2.111523,
       "last_close": 249.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:17:02.276820",
+      "rsi_bounce_last_price": 251.94000244140625
     },
     "CAPITALSFB": {
       "mcap_cr": 1335.0,
@@ -36318,7 +36343,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:32"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-01",
