@@ -12516,7 +12516,12 @@
       "rsi_al": 8.583775,
       "rs_rank": 95.7,
       "session_date": "2026-12-01",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "vcp_breakout_last_alert": "2026-12-01T07:16:47.050847",
+      "vcp_breakout_last_price": 1126.199951171875,
+      "vcp_sent": true
     },
     "KAJARIACER": {
       "sma50": 1191.4699926757812,
@@ -31182,7 +31187,12 @@
       "rsi_ema_200": 48.0939,
       "ag": 1.541182,
       "al": 2.275666,
-      "last_close": 180.87
+      "last_close": 180.87,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T07:17:18.596822",
+      "rsi_bounce_last_price": 186.61000061035156
     },
     "SPLPETRO": {
       "mcap_cr": 13024.684012715308,
@@ -33551,7 +33561,12 @@
       "ag": 20.258764,
       "al": 28.072161,
       "last_close": 1806.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T07:17:21.056370",
+      "rsi_bounce_last_price": 1870.0
     },
     "DVL": {
       "mcap_cr": 1107.0,
@@ -36385,7 +36400,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:47"
   },
   "gapup_try": {
     "date": "2026-12-01",
