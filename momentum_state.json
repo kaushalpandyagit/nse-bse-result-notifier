@@ -8187,7 +8187,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 12.639629,
       "rsi_al": 9.871494,
-      "rs_rank": 71.6
+      "rs_rank": 71.6,
+      "session_date": "2026-12-01",
+      "alert_slots": [
+        "H1"
+      ],
+      "vcp_breakout_last_alert": "2026-12-01T04:46:41.180801",
+      "vcp_breakout_last_price": 1616.300048828125,
+      "vcp_sent": true
     },
     "GILLETTE": {
       "sma50": 7173.02,
@@ -34267,7 +34274,12 @@
       "ag": 3.971552,
       "al": 5.83969,
       "last_close": 515.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:47:41.212757",
+      "rsi_bounce_last_price": 536.2000122070312
     },
     "IL&FSENGG": {
       "mcap_cr": 493.0,
@@ -34295,7 +34307,12 @@
       "ag": 3.462714,
       "al": 5.764438,
       "last_close": 312.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:47:42.507601",
+      "rsi_bounce_last_price": 323.20001220703125
     },
     "KABRAEXTRU": {
       "mcap_cr": 2534.0,
@@ -34422,7 +34439,12 @@
       "ag": 0.986501,
       "al": 1.327985,
       "last_close": 162.57,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:47:43.685463",
+      "rsi_bounce_last_price": 162.75
     },
     "MOBIKWIK": {
       "mcap_cr": 1797.0,
@@ -36262,9 +36284,26 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-01",
-    "sent": {},
+    "sent": {
+      "RELINFRA": {
+        "price": 53.78,
+        "at": "10:17"
+      },
+      "CAPACITE": {
+        "price": 167.55,
+        "at": "10:17"
+      },
+      "WEBELSOLAR": {
+        "price": 64.71,
+        "at": "10:17"
+      },
+      "OSWALPUMPS": {
+        "price": 225.31,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-01",

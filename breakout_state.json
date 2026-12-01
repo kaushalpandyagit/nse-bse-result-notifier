@@ -405,12 +405,11 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-11-30T09:17:53.783211",
-    "spread_last_price": 5.390691786725387,
-    "session_date": "2026-11-30",
+    "spread_last_alert": "2026-12-01T04:47:59.425610",
+    "spread_last_price": 3.816377813949718,
+    "session_date": "2026-12-01",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_AVL": {
@@ -480,10 +479,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-11-27T08:16:02.742594",
-    "custom_last_price": 159.75,
+    "custom_last_alert": "2026-12-01T04:46:01.164659",
+    "custom_last_price": 158.0,
     "session_date": "2026-12-01",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "arb_AETHER": {
     "spread_last_alert": "2026-11-02T04:05:26.197403",

@@ -2479,7 +2479,13 @@
     "trigger_date": "2026-11-30",
     "ref_high": 163.72,
     "ref_low": 158.6,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-01T04:46:13.866373",
+    "fno_low_breach_last_price": 158.35000610351562
   },
   "COFORGE": {
     "trigger_date": "2026-11-30",
