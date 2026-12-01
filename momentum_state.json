@@ -26625,7 +26625,12 @@
       "rsi_ema_200": 48.0925,
       "ag": 2.610011,
       "al": 3.341716,
-      "last_close": 299.15
+      "last_close": 299.15,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T08:47:58.868190",
+      "rsi_bounce_last_price": 302.45001220703125
     },
     "CAMPUS": {
       "mcap_cr": 5877.146307775,
@@ -34116,7 +34121,12 @@
       "ag": 4.459988,
       "al": 4.917053,
       "last_close": 422.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T08:48:04.641970",
+      "rsi_bounce_last_price": 431.6499938964844
     },
     "GUJAPOLLO": {
       "mcap_cr": 430.0,
@@ -36411,7 +36421,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:18"
   },
   "gapup_try": {
     "date": "2026-12-01",

@@ -2365,7 +2365,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 3547.9,
     "ref_low": 3404.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-01T08:46:11.631148",
+    "fno_high_breach_last_price": 3549.89990234375
   },
   "FLAIR": {
     "trigger_date": "2026-11-27",
