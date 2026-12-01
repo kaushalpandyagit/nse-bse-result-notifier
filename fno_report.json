@@ -89,7 +89,53 @@
     "at": "19:56",
     "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 30 Nov vs 27 Nov</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -78,553 (<i>Net Short</i>) | +21,860 (<i>Moderate short-covering</i>)\n • <b>Index Calls:</b> 80,492 (<i>Net Long</i>) | +300,118 (<i>Aggressive fresh longs</i>)\n • <b>Index Puts:</b> 303,100 (<i>Heavily Long</i>) | -276,064 (<i>Aggressive profit booking / unwind</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 66,403 (<i>Net Long</i>) | -23,015 (<i>Moderate profit booking / unwind</i>)\n • <b>Index Calls:</b> -83,129 (<i>Net Short</i>) | -296,168 (<i>Aggressive fresh shorts</i>)\n • <b>Index Puts:</b> -348,648 (<i>Heavily Short</i>) | +276,345 (<i>Aggressive short-covering</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money COVERED Short Futures</b>: Short-covering momentum detected.\n• <b>Call Shorts Reduced / Closed</b>: Overhead resistance loosened (often contract expiry effect).\n• <b>Smart Money BOOKED Put Profits</b>: Downside hedges trimmed.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nBullish lean 🟢 (trend + FII futures flow agree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>23.8% long</b>, +1.7 pp vs prev day — net short\n • FII futures flow today: +6,253 contracts (little change)\n • Nifty 5-session trend: +1.36%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n📅 <b>TOMORROW'S EXPIRY (Nifty (Weekly)):</b>\n⚖ No extreme option writing detected by Smart Money.\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n<i>Underlying: 26,150.55 | Expiry: 01-Dec-2026</i>\n• <b>Immediate Ceiling (Fresh CE Wall):</b> 26,450\n• <b>Macro Resistance (Max CE OI):</b> 26,500\n• <b>Immediate Floor (Fresh PE Wall):</b> 25,800\n• <b>Macro Support (Max PE OI):</b> 25,800\n• <b>PCR (OI):</b> 1.27 (<i>bullish put writing</i>)\n• <b>Max Pain (01-Dec-2026):</b> 25,900 (<i>spot +1.0% away — expiry-day magnet</i>)\n\n📌 <b>Strategic Takeaway:</b>\nMonitor <b>26,450</b> for resistance and <b>25,800</b> for support.\n"
    }
+  ],
+  "2026-12-01": [
+   {
+    "at": "19:31",
+    "text": "📈 <b>F&O + Delivery Analysis — 01 Dec 2026</b>"
+   },
+   {
+    "at": "19:31",
+    "text": "💎 <b>Smart Money / Ace Investor Deals</b>\n<i>Bulk & Block deals flagged today</i>\n  🟢 BUY <b>CORONA</b>: AXIS MUTUAL FUND (1,220,043 shrs @ ₹2216.47) — <b>₹270.42 Cr</b> [Bulk]\n  🟢 BUY <b>TEMPSENS</b>: SOCIETE GENERALE (473,694 shrs @ ₹545.69) — <b>₹25.85 Cr</b> [Bulk]\n  🟢 BUY <b>CORONA</b>: AXIS MUTUAL FUND (1,220,043 shrs @ ₹2216.47) — <b>₹270.42 Cr</b> [Block]"
+   },
+   {
+    "at": "19:31",
+    "text": "🌱 <b>High Delivery % — Early Movers</b> (>60% delivery, 2.0-2.5% move)\n<i>Kept tight to moves still early — beyond 2.5% the move is largely played out and risk/reward for a fresh entry is no longer favorable</i>\n  RUBYMILLS: price +2.5%, Delivery +85.7% (high delivery buying interest)\n  SAMBANDAM: price -2.5%, Delivery +99.6% (high delivery selling pressure)\n  HDFCNIMEG: price -2.5%, Delivery +76.6% (high delivery selling pressure)\n  BIRLAMONEY: price +2.5%, Delivery +66.5% (high delivery buying interest)\n  AMJLAND: price +2.4%, Delivery +81.8% (high delivery buying interest)\n  CENTURYPLY: price -2.4%, Delivery +68.5% (high delivery selling pressure)\n  ALKEM: price -2.4%, Delivery +63.6% (high delivery selling pressure)\n  SUNSHIEL: price +2.4%, Delivery +87.4% (high delivery buying interest)\n  AKCAPIT: price -2.4%, Delivery +91.7% (high delivery selling pressure)\n  ADVIKCA: price -2.4%, Delivery +83.0% (high delivery selling pressure)"
+   },
+   {
+    "at": "19:31",
+    "text": "🔍 <b>Unusual Volume, Minimal Price Move</b> (≥2.5x avg volume, ≤1.5% move, bulk/block deals + ETFs excluded)\n<i>High volume without a price move can signal quiet accumulation or distribution before the move shows up in price</i>\n  RAJPALAYAM: 8.4x avg volume\n  UNIENTER: 6.2x avg volume\n  AKASH: 5.6x avg volume\n  LAMBODHARA: 5.3x avg volume\n  OBCL: 4.2x avg volume\n  KRITI: 4.0x avg volume\n  GANGESSECU: 3.8x avg volume\n  SURAJLTD: 3.5x avg volume\n  VSTTILLERS: 3.2x avg volume\n  SAHLIBHFI: 3.1x avg volume"
+   },
+   {
+    "at": "19:31",
+    "text": "🟢 <b>Long Buildup</b>\n<i>Price + OI both rising — commonly read as fresh long positioning (bullish)</i>\n  APARINDS: price +4.3%, OI +69.4%\n  DATAPATTNS: price +2.7%, OI +13.9%\n  SWIGGY: price +7.7%, OI +8.6%\n  ADANIPORTS: price +0.0%, OI +7.4%\n  POWERGRID: price +0.2%, OI +5.6%"
+   },
+   {
+    "at": "19:31",
+    "text": "🔴 <b>Short Buildup</b>\n<i>Price falling + OI rising — commonly read as fresh short positioning (bearish)</i>\n  ACUTAAS: price -0.3%, OI +46.3%\n  KFINTECH: price -0.9%, OI +12.4%\n  ADANIGREEN: price -5.1%, OI +11.2%\n  CUB: price -1.1%, OI +9.8%\n  LODHA: price -1.5%, OI +7.6%\n  INDIANB: price -1.1%, OI +7.0%"
+   },
+   {
+    "at": "19:31",
+    "text": "🟡 <b>Short Covering</b>\n<i>Price rising + OI falling — shorts being closed out (bullish reversal)</i>\n  COFORGE: price +1.9%, OI -5.6%"
+   },
+   {
+    "at": "19:31",
+    "text": "🟠 <b>Long Unwinding</b>\n<i>Price falling + OI falling — longs being closed out (bearish reversal)</i>\n  MFSL: price -1.4%, OI -5.6%\n  ICICIGI: price -1.8%, OI -5.6%\n  EICHERMOT: price -0.3%, OI -5.0%"
+   },
+   {
+    "at": "19:31",
+    "text": "🏦 <b>Margin & Position Flow Trends (₹ Cr)</b>\n<i>Total value of positions added vs paid down/closed</i>\n\n<b>Today's Flow (01 Dec):</b>\n🟢 <b>Added:</b> ₹5,379.6 Cr (146 stocks borrowed into)\n🔴 <b>Paid Down:</b> ₹2,143.3 Cr (72 stocks paid down)\n📊 <b>Net Daily:</b> ₹3,236.3 Cr\n\n<b>Month-to-Date (December):</b>\n🟢 <b>MTD Added:</b> ₹5,379.6 Cr\n🔴 <b>MTD Closed:</b> ₹2,143.3 Cr\n📊 <b>Total Owed (Net MTD):</b> ₹3,236.3 Cr\n\n📝 <i>In December alone, ₹2,143 crore worth of positions have been closed so far, compared with ₹5,380 crore added. On a daily basis, today saw a net addition of ₹3,236 crore.</i>"
+   },
+   {
+    "at": "19:31",
+    "text": "📊 <b>Put-Call Ratio</b>\nOverall Market PCR: 0.56\n<i>PCR &gt;1 = heavier downside hedging; PCR &lt;1 = heavier upside bets.</i>\nHighest PCR:\n  OBEROIRLTY: 1.97x avg volume\n  COROMANDEL: 1.8x avg volume\n  BPCL: 1.23x avg volume\n  IOC: 1.17x avg volume\n  SOLARINDS: 1.1x avg volume\nLowest PCR:\n  VBL: 0.42x avg volume\n  PREMIERENE: 0.4x avg volume\n  RADICO: 0.4x avg volume\n  GODFRYPHLP: 0.39x avg volume\n  APARINDS: 0.32x avg volume"
+   },
+   {
+    "at": "19:31",
+    "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 01 Dec vs 30 Nov</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -86,448 (<i>Net Short</i>) | -7,895 (<i>Mild fresh shorts</i>)\n • <b>Index Calls:</b> -33,515 (<i>Neutral / Flat</i>) | -114,007 (<i>Aggressive fresh shorts</i>)\n • <b>Index Puts:</b> 356,033 (<i>Heavily Long</i>) | +52,933 (<i>Heavy fresh longs</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 72,045 (<i>Net Long</i>) | +5,642 (<i>Mild fresh longs</i>)\n • <b>Index Calls:</b> 29,886 (<i>Neutral / Flat</i>) | +113,015 (<i>Aggressive fresh longs</i>)\n • <b>Index Puts:</b> -400,810 (<i>Heavily Short</i>) | -52,162 (<i>Heavy fresh shorts</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money added FRESH Short Futures</b>: Institutional pressure remains active.\n• <b>Aggressive Call Writing Added</b>: Upper levels are heavily capped.\n• <b>Smart Money added LONG Puts</b>: Accumulating downside payoff inventory.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nNo clear bias ⚖️ (signals disagree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>23.9% long</b>, +0.2 pp vs prev day — net short\n • FII futures flow today: +1,502 contracts (little change)\n • Nifty 5-session trend: +2.14%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n<i>Underlying: 25,893.25 | Expiry: 01-Dec-2026</i>\n• <b>Immediate Ceiling (Fresh CE Wall):</b> 26,000\n• <b>Macro Resistance (Max CE OI):</b> 26,000\n• <b>Immediate Floor (Fresh PE Wall):</b> 25,900\n• <b>Macro Support (Max PE OI):</b> 25,900\n• <b>PCR (OI):</b> 0.78 (<i>bearish call writing</i>)\n• <b>Max Pain (01-Dec-2026):</b> 25,900 (<i>spot -0.0% away — expiry-day magnet</i>)\n\n📌 <b>Strategic Takeaway:</b>\nMonitor <b>26,000</b> for resistance and <b>25,900</b> for support.\n"
+   }
   ]
  },
- "updated": "2026-11-30 19:56"
+ "updated": "2026-12-01 19:31"
 }
