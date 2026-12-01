@@ -2491,7 +2491,13 @@
     "trigger_date": "2026-11-30",
     "ref_high": 110.8,
     "ref_low": 100.26,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-01T04:16:06.449979",
+    "fno_low_breach_last_price": 99.5999984741211
   },
   "PIIND": {
     "trigger_date": "2026-11-30",

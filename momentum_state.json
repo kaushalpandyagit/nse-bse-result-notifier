@@ -29960,7 +29960,12 @@
       "rsi_ema_200": 52.7942,
       "ag": 0.134151,
       "al": 0.183672,
-      "last_close": 14.16
+      "last_close": 14.16,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:27.851687",
+      "rsi_bounce_last_price": 14.319999694824219
     },
     "PDSL": {
       "mcap_cr": 6493.6035395841245,
@@ -31882,7 +31887,12 @@
       "rsi_ema_200": 50.406,
       "ag": 3.6459,
       "al": 5.113021,
-      "last_close": 451.9
+      "last_close": 451.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:29.403350",
+      "rsi_bounce_last_price": 456.0
     },
     "UTIAMC": {
       "mcap_cr": 10960.092760827063,
@@ -32594,7 +32604,12 @@
       "ag": 2.118836,
       "al": 1.712832,
       "last_close": 514.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:31.403479",
+      "rsi_bounce_last_price": 515.4500122070312
     },
     "ANDHRAPAP": {
       "mcap_cr": 1244.0,
@@ -32636,7 +32651,12 @@
       "ag": 5.764154,
       "al": 8.287744,
       "last_close": 472.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:32.615561",
+      "rsi_bounce_last_price": 488.6499938964844
     },
     "ARFIN": {
       "mcap_cr": 1531.0,
@@ -33548,7 +33568,12 @@
       "ag": 0.687896,
       "al": 0.83552,
       "last_close": 112.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:34.979749",
+      "rsi_bounce_last_price": 114.0
     },
     "EMKAY": {
       "mcap_cr": 716.0,
@@ -33875,7 +33900,12 @@
       "ag": 3.445855,
       "al": 5.807557,
       "last_close": 516.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:36.745403",
+      "rsi_bounce_last_price": 527.2999877929688
     },
     "GODIGIT": {
       "mcap_cr": 22116.0,
@@ -34081,7 +34111,12 @@
       "ag": 2.046674,
       "al": 1.927924,
       "last_close": 221.66,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:38.174464",
+      "rsi_bounce_last_price": 226.22000122070312
     },
     "HILINFRA": {
       "mcap_cr": 599.0,
@@ -34687,7 +34722,12 @@
       "ag": 3.62553,
       "al": 4.159715,
       "last_close": 485.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:17:39.303657",
+      "rsi_bounce_last_price": 490.6499938964844
     },
     "YASHO": {
       "mcap_cr": 4351.0,
