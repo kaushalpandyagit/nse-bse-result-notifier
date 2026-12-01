@@ -348,12 +348,11 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-11-30T07:03:25.296373",
-    "spread_last_price": 5.0,
-    "session_date": "2026-11-30",
+    "spread_last_alert": "2026-12-01T04:04:40.808673",
+    "spread_last_price": 2.686563328505499,
+    "session_date": "2026-12-01",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "custom_alert_BASILIC_open_change_rs": {
@@ -422,9 +421,9 @@
     ]
   },
   "arb_KICL": {
-    "spread_last_alert": "2026-11-30T04:03:53.241264",
-    "spread_last_price": 3.1696854673359725,
-    "session_date": "2026-11-30",
+    "spread_last_alert": "2026-12-01T04:04:43.107890",
+    "spread_last_price": 6.869153854424251,
+    "session_date": "2026-12-01",
     "alert_slots": [
       "H1"
     ]
@@ -756,12 +755,12 @@
     "spread_last_price": 3.5301324756872656
   },
   "arb_PHOENIXLTD": {
-    "session_date": "2026-11-11",
+    "session_date": "2026-12-01",
     "alert_slots": [
       "H1"
     ],
-    "spread_last_alert": "2026-11-11T03:55:47.427530",
-    "spread_last_price": 3.192225962801132
+    "spread_last_alert": "2026-12-01T04:04:53.538470",
+    "spread_last_price": 3.498972459967266
   },
   "arb_KAYNES": {
     "session_date": "2026-11-17",
@@ -1025,6 +1024,33 @@
     "day_low": 5549.5,
     "baseline_rsi": 65.28975576727933,
     "mcap_cr": 43080.91334505,
+    "exchange": "NSE"
+  },
+  "FILATFASH": {
+    "result_date": "2026-11-27T00:00:00",
+    "filed_at": "2026-11-27T13:13:00",
+    "day_high": 0.17000000178813934,
+    "day_low": 0.15000000596046448,
+    "baseline_rsi": 12.879543053245598,
+    "mcap_cr": 141.6792378152483,
+    "exchange": "NSE"
+  },
+  "HINDWAREAP": {
+    "result_date": "2026-11-30T00:00:00",
+    "filed_at": "2026-11-30T14:31:01",
+    "day_high": 169.9499969482422,
+    "day_low": 149.8000030517578,
+    "baseline_rsi": 48.25147311019723,
+    "mcap_cr": 1430.3527047,
+    "exchange": "NSE"
+  },
+  "SETCO": {
+    "result_date": "2026-11-30T00:00:00",
+    "filed_at": "2026-11-27T16:02:45",
+    "day_high": 17.15999984741211,
+    "day_low": 16.450000762939453,
+    "baseline_rsi": 44.998062957787106,
+    "mcap_cr": 221.2783386,
     "exchange": "NSE"
   }
 }

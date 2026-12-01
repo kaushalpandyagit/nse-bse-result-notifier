@@ -2467,7 +2467,13 @@
     "trigger_date": "2026-11-30",
     "ref_high": 413.45,
     "ref_low": 407.4,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-01T04:01:26.219812",
+    "fno_high_breach_last_price": 417.70001220703125
   },
   "DTIL": {
     "trigger_date": "2026-11-30",
@@ -2503,6 +2509,12 @@
     "trigger_date": "2026-11-30",
     "ref_high": 194.0,
     "ref_low": 183.71,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-01T04:01:32.728614",
+    "fno_high_breach_last_price": 194.27999877929688
   }
 }
