@@ -32670,7 +32670,12 @@
       "ag": 0.960466,
       "al": 1.01273,
       "last_close": 92.82,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:31:44.653555",
+      "rsi_bounce_last_price": 96.26000213623047
     },
     "ARHAM": {
       "mcap_cr": 452.0,
@@ -32698,7 +32703,12 @@
       "ag": 0.745806,
       "al": 1.172754,
       "last_close": 84.58,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:31:45.639316",
+      "rsi_bounce_last_price": 86.4000015258789
     },
     "ARIS": {
       "mcap_cr": 1205.0,
@@ -33339,7 +33349,12 @@
       "ag": 4.802764,
       "al": 6.85683,
       "last_close": 627.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:31:48.003361",
+      "rsi_bounce_last_price": 632.5499877929688
     },
     "DENTALKART": {
       "mcap_cr": 851.0,
@@ -34661,7 +34676,12 @@
       "ag": 1.030976,
       "al": 1.173062,
       "last_close": 124.16,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T04:31:50.205071",
+      "rsi_bounce_last_price": 124.4000015258789
     },
     "VSSL": {
       "mcap_cr": 3677.0,
