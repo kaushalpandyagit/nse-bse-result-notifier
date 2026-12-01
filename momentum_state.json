@@ -26301,7 +26301,12 @@
       "rsi_ema_200": 52.6042,
       "ag": 22.959344,
       "al": 21.086605,
-      "last_close": 1921.2
+      "last_close": 1921.2,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:02:38.289135",
+      "rsi_bounce_last_price": 1925.0
     },
     "AZAD": {
       "mcap_cr": 15951.044072888915,
@@ -32386,7 +32391,12 @@
       "ag": 1.140727,
       "al": 1.609172,
       "last_close": 117.34,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:02:42.229692",
+      "rsi_bounce_last_price": 118.16999816894531
     },
     "ADVENTHTL": {
       "mcap_cr": 637.0,
@@ -33740,7 +33750,12 @@
       "ag": 0.521428,
       "al": 0.736362,
       "last_close": 62.76,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T05:02:45.186210",
+      "rsi_bounce_last_price": 63.70000076293945
     },
     "FMGOETZE": {
       "mcap_cr": 2404.0,
@@ -36303,7 +36318,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:32"
   },
   "gapup_try": {
     "date": "2026-12-01",

@@ -2509,7 +2509,13 @@
     "trigger_date": "2026-11-30",
     "ref_high": 1661.2,
     "ref_low": 1590.4,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-01T05:01:23.230307",
+    "fno_high_breach_last_price": 1663.0
   },
   "RAJPALAYAM": {
     "trigger_date": "2026-11-30",
