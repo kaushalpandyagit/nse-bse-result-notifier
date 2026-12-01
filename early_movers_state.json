@@ -921,7 +921,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 60.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-01T06:30:01.249717",
+    "em_high_breach_last_price": 15.010000228881836
   },
   "SUDARSHAN": {
     "trigger_date": "2026-11-25",
