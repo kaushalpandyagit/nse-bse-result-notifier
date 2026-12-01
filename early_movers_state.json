@@ -1235,7 +1235,13 @@
     "price_change_pct": 2.46,
     "deliv_pct": 91.6,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-01T10:01:36.270024",
+    "em_low_breach_last_price": 8.729999542236328
   },
   "ORIENTLTD": {
     "trigger_date": "2026-11-27",
@@ -1281,7 +1287,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 79.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-01T10:01:38.309135",
+    "em_high_breach_last_price": 255.0
   },
   "AONEGOLD": {
     "trigger_date": "2026-11-27",

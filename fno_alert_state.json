@@ -2527,7 +2527,13 @@
     "trigger_date": "2026-11-30",
     "ref_high": 750.0,
     "ref_low": 700.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-01T10:01:34.217450",
+    "fno_low_breach_last_price": 698.0
   },
   "CAMPUS": {
     "trigger_date": "2026-11-30",
