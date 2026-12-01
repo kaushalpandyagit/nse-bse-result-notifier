@@ -33804,7 +33804,12 @@
       "ag": 3.037913,
       "al": 3.923942,
       "last_close": 428.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-01T06:02:44.223529",
+      "rsi_bounce_last_price": 429.79998779296875
     },
     "FROG": {
       "mcap_cr": 502.0,
@@ -36359,10 +36364,14 @@
       "ESFL": {
         "price": 124.0,
         "at": "11:02"
+      },
+      "GENCON": {
+        "price": 25.5,
+        "at": "11:32"
       }
     },
     "followup": false,
-    "last_check": "11:02"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-01",
