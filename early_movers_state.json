@@ -683,7 +683,7 @@
     "price_change_pct": -2.49,
     "deliv_pct": 65.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Expired"
   },
   "SCHAND": {
     "trigger_date": "2026-11-20",
@@ -709,7 +709,7 @@
     "price_change_pct": 2.48,
     "deliv_pct": 78.4,
     "direction": "up",
-    "status": "Active"
+    "status": "Expired"
   },
   "WINDMACHIN": {
     "trigger_date": "2026-11-20",
@@ -905,7 +905,13 @@
     "price_change_pct": 2.47,
     "deliv_pct": 70.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-01T03:46:29.113029",
+    "em_high_breach_last_price": 0.8500000238418579
   },
   "PRITIKAUTO": {
     "trigger_date": "2026-11-25",
@@ -1279,7 +1285,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 62.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-01T03:46:31.325462",
+    "em_low_breach_last_price": 11.529999732971191
   },
   "VIRTUALG": {
     "trigger_date": "2026-11-27",
