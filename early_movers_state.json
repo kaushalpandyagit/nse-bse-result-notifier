@@ -1319,7 +1319,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 90.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-01T10:16:11.728961",
+    "em_low_breach_last_price": 0.38999998569488525
   },
   "GLOBECIVIL": {
     "trigger_date": "2026-11-27",
