@@ -360,12 +360,10 @@
     "fno_high_breach_last_price": 123.80000305175781
   },
   "GATEWAY": {
-    "trigger_date": "2026-10-28",
-    "ref_high": 47.93,
-    "ref_low": 44.64,
-    "status": "Breached Low",
-    "fno_low_breach_last_alert": "2026-10-29T04:04:25.190563",
-    "fno_low_breach_last_price": 44.869998931884766
+    "trigger_date": "2026-12-02",
+    "ref_high": 59.0,
+    "ref_low": 53.0,
+    "status": "Active"
   },
   "ONESOURCE": {
     "trigger_date": "2026-10-28",
@@ -2548,16 +2546,10 @@
     "status": "Active"
   },
   "CAMPUS": {
-    "trigger_date": "2026-11-30",
-    "ref_high": 194.0,
-    "ref_low": 183.71,
-    "status": "Breached High",
-    "session_date": "2026-12-01",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-12-01T04:01:32.728614",
-    "fno_high_breach_last_price": 194.27999877929688
+    "trigger_date": "2026-12-02",
+    "ref_high": 215.5,
+    "ref_low": 200.55,
+    "status": "Active"
   },
   "UNIENTER": {
     "trigger_date": "2026-12-01",
@@ -2650,15 +2642,51 @@
     "status": "Active"
   },
   "INDOUS": {
-    "trigger_date": "2026-12-01",
-    "ref_high": 66.98,
-    "ref_low": 63.61,
-    "status": "Breached High",
-    "session_date": "2026-12-02",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-12-02T04:01:34.515514",
-    "fno_high_breach_last_price": 67.0
+    "trigger_date": "2026-12-02",
+    "ref_high": 70.82,
+    "ref_low": 63.3,
+    "status": "Active"
+  },
+  "HATSUN": {
+    "trigger_date": "2026-12-02",
+    "ref_high": 1236.0,
+    "ref_low": 1090.5,
+    "status": "Active"
+  },
+  "BOHRAIND": {
+    "trigger_date": "2026-12-02",
+    "ref_high": 12.77,
+    "ref_low": 11.71,
+    "status": "Active"
+  },
+  "AARNAV": {
+    "trigger_date": "2026-12-02",
+    "ref_high": 42.0,
+    "ref_low": 35.31,
+    "status": "Active"
+  },
+  "PALREDTEC": {
+    "trigger_date": "2026-12-02",
+    "ref_high": 40.67,
+    "ref_low": 37.25,
+    "status": "Active"
+  },
+  "MTARTECH": {
+    "trigger_date": "2026-12-02",
+    "ref_high": 7500.0,
+    "ref_low": 6938.0,
+    "status": "Active"
+  },
+  "TVTODAY": {
+    "trigger_date": "2026-12-02",
+    "ref_high": 104.59,
+    "ref_low": 100.21,
+    "status": "Active"
+  },
+  "ZENTEC": {
+    "trigger_date": "2026-12-02",
+    "ref_high": 2010.0,
+    "ref_low": 1908.0,
+    "status": "Active"
   }
 }
