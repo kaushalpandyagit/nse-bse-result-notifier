@@ -651,7 +651,7 @@
     "price_change_pct": -2.5,
     "deliv_pct": 74.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Expired"
   },
   "NAHARSPING": {
     "trigger_date": "2026-11-24",
@@ -1389,7 +1389,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 81.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-02T03:46:35.600763",
+    "em_low_breach_last_price": 33.59000015258789
   },
   "CENTURYPLY": {
     "trigger_date": "2026-12-01",
@@ -1409,7 +1415,13 @@
     "price_change_pct": -2.42,
     "deliv_pct": 63.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-02T03:46:37.167245",
+    "em_low_breach_last_price": 5162.5
   },
   "SUNSHIEL": {
     "trigger_date": "2026-12-01",

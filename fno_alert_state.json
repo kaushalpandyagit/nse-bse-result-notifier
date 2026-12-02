@@ -1873,7 +1873,7 @@
     "trigger_date": "2026-11-19",
     "ref_high": 17.69,
     "ref_low": 15.07,
-    "status": "Active"
+    "status": "Expired"
   },
   "KKCL": {
     "trigger_date": "2026-11-19",
@@ -2557,7 +2557,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 140.1,
     "ref_low": 132.52,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-02T03:46:26.666587",
+    "fno_low_breach_last_price": 132.02000427246094
   },
   "OBCL": {
     "trigger_date": "2026-12-01",
@@ -2593,7 +2599,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 74.0,
     "ref_low": 69.9,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-02T03:46:31.296404",
+    "fno_high_breach_last_price": 74.88999938964844
   },
   "MERCANTILE": {
     "trigger_date": "2026-12-01",
