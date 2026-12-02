@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-02T04:45:48.515664",
-    "custom_last_price": 102.5999984741211,
+    "custom_last_alert": "2026-12-02T07:01:01.315449",
+    "custom_last_price": 105.0999984741211,
     "session_date": "2026-12-02",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -234,11 +235,12 @@
     "spread_last_price": 4.229195088676671
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-02T05:17:38.812746",
-    "spread_last_price": 2.681159420289855,
+    "spread_last_alert": "2026-12-02T07:02:58.319573",
+    "spread_last_price": 4.198062915157005,
     "session_date": "2026-12-02",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_PRADPME": {
@@ -258,11 +260,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-02T04:47:58.319220",
-    "spread_last_price": 3.418803418803419,
+    "spread_last_alert": "2026-12-02T07:02:49.252369",
+    "spread_last_price": 4.265400101742789,
     "session_date": "2026-12-02",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -282,11 +285,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-02T05:03:01.449122",
-    "spread_last_price": 3.748254752443344,
+    "spread_last_alert": "2026-12-02T07:03:08.354791",
+    "spread_last_price": 3.1038556546020812,
     "session_date": "2026-12-02",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALAMINES": {
@@ -476,11 +480,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-02T03:46:11.698124",
-    "custom_last_price": 160.64999389648438,
+    "custom_last_alert": "2026-12-02T07:01:10.625682",
+    "custom_last_price": 159.0,
     "session_date": "2026-12-02",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {
