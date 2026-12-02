@@ -34636,7 +34636,12 @@
       "ag": 2.472245,
       "al": 5.073808,
       "last_close": 356.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T04:47:51.811279",
+      "rsi_bounce_last_price": 368.3999938964844
     },
     "MANALIPETC": {
       "mcap_cr": 1346.0,
@@ -36675,9 +36680,18 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-02",
-    "sent": {},
+    "sent": {
+      "INDIAGLYCO": {
+        "price": 291.55,
+        "at": "10:17"
+      },
+      "BPL": {
+        "price": 40.76,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-02",

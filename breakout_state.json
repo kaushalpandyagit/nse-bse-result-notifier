@@ -2,10 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-01T07:01:01.196393",
-    "custom_last_price": 106.5,
+    "custom_last_alert": "2026-12-02T04:45:48.515664",
+    "custom_last_price": 102.5999984741211,
     "session_date": "2026-12-02",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_AERON_price": {
     "alerted": false,
@@ -257,11 +259,11 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-01T07:02:51.629059",
-    "spread_last_price": 2.6293455759121835,
-    "session_date": "2026-12-01",
+    "spread_last_alert": "2026-12-02T04:47:58.319220",
+    "spread_last_price": 3.418803418803419,
+    "session_date": "2026-12-02",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_BALRAMCHIN": {
