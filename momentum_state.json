@@ -28524,7 +28524,12 @@
       "rsi_ema_200": 49.1728,
       "ag": 11.285787,
       "al": 15.170083,
-      "last_close": 1601.3
+      "last_close": 1601.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T05:30:47.648289",
+      "rsi_bounce_last_price": 1617.800048828125
     },
     "IMFA": {
       "mcap_cr": 5443.9692954,
