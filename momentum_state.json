@@ -26914,7 +26914,12 @@
       "rsi_ema_200": 54.1059,
       "ag": 1.870745,
       "al": 2.529552,
-      "last_close": 373.85
+      "last_close": 373.85,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T09:02:40.768441",
+      "rsi_bounce_last_price": 373.8999938964844
     },
     "CELLO": {
       "mcap_cr": 8537.751049099725,
@@ -29561,7 +29566,12 @@
       "rsi_ema_200": 52.085,
       "ag": 2.273575,
       "al": 3.72924,
-      "last_close": 277.8
+      "last_close": 277.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T09:02:42.310748",
+      "rsi_bounce_last_price": 278.75
     },
     "MASTEK": {
       "mcap_cr": 4543.396627589966,
