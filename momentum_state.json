@@ -31368,7 +31368,12 @@
       "rsi_ema_200": 51.0892,
       "ag": 4.809555,
       "al": 8.952216,
-      "last_close": 1000.6
+      "last_close": 1000.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T05:02:52.637880",
+      "rsi_bounce_last_price": 1017.4000244140625
     },
     "SUNFLAG": {
       "mcap_cr": 6727.591773845556,
@@ -32621,7 +32626,12 @@
       "ag": 3.83779,
       "al": 5.689862,
       "last_close": 750.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T05:02:54.429715",
+      "rsi_bounce_last_price": 756.9000244140625
     },
     "ALICON": {
       "mcap_cr": 1626.0,
@@ -33841,7 +33851,12 @@
       "ag": 2.376197,
       "al": 3.809373,
       "last_close": 242.01,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T05:02:57.113747",
+      "rsi_bounce_last_price": 251.5399932861328
     },
     "GANECOS": {
       "mcap_cr": 2340.0,
@@ -36691,7 +36706,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:32"
   },
   "gapup_try": {
     "date": "2026-12-02",

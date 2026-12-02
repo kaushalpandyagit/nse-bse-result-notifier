@@ -2545,7 +2545,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 113.75,
     "ref_low": 108.42,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-02T05:01:24.272971",
+    "fno_high_breach_last_price": 114.0
   },
   "AKASH": {
     "trigger_date": "2026-12-01",
@@ -2581,7 +2587,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 120.0,
     "ref_low": 116.99,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-02T05:01:27.002830",
+    "fno_low_breach_last_price": 116.05000305175781
   },
   "SURAJLTD": {
     "trigger_date": "2026-12-01",
