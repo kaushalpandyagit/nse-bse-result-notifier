@@ -27257,7 +27257,12 @@
       "rsi_ema_200": 52.2571,
       "ag": 2.125238,
       "al": 2.1783,
-      "last_close": 230.0
+      "last_close": 230.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:03:04.934462",
+      "rsi_bounce_last_price": 236.4499969482422
     },
     "CYIENT": {
       "mcap_cr": 12872.345820443115,
@@ -28772,7 +28777,12 @@
       "rsi_ema_200": 47.0635,
       "ag": 0.533627,
       "al": 0.83546,
-      "last_close": 60.54
+      "last_close": 60.54,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:03:06.407202",
+      "rsi_bounce_last_price": 60.939998626708984
     },
     "JAINREC": {
       "mcap_cr": 9740.04710015,
@@ -29468,7 +29478,12 @@
       "rsi_ema_200": 47.7007,
       "ag": 1.334185,
       "al": 1.976768,
-      "last_close": 149.77
+      "last_close": 149.77,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:03:08.156266",
+      "rsi_bounce_last_price": 150.3000030517578
     },
     "M&MFIN": {
       "mcap_cr": 39750.1984016564,
@@ -33986,7 +34001,12 @@
       "ag": 0.325531,
       "al": 0.498514,
       "last_close": 37.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:03:12.600070",
+      "rsi_bounce_last_price": 38.58000183105469
     },
     "GLOBAL": {
       "mcap_cr": 723.0,
@@ -34117,7 +34137,12 @@
       "ag": 4.74856,
       "al": 4.565835,
       "last_close": 430.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:03:14.057601",
+      "rsi_bounce_last_price": 433.0
     },
     "GUJAPOLLO": {
       "mcap_cr": 430.0,
@@ -36772,7 +36797,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:33"
   },
   "gapup_try": {
     "date": "2026-12-02",
