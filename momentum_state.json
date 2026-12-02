@@ -944,7 +944,11 @@
       "rsi_al": 13.47873,
       "rs_rank": 95.9,
       "session_date": "2026-12-02",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-02T06:16:14.149421",
+      "zanger_last_price": 1913.300048828125
     },
     "AFCONS": {
       "sma50": 231.9313998413086,
@@ -36728,7 +36732,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:18"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-02",
