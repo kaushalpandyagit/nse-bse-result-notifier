@@ -24710,7 +24710,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 4.4711,
       "rsi_al": 3.984276,
-      "rs_rank": 77.6
+      "rs_rank": 77.6,
+      "session_date": "2026-12-02",
+      "alert_slots": [
+        "H1"
+      ],
+      "vcp_breakout_last_alert": "2026-12-02T05:17:20.777685",
+      "vcp_breakout_last_price": 801.25,
+      "vcp_sent": true
     },
     "VOLTAMP": {
       "sma50": 10178.06,
@@ -36706,7 +36713,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:32"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-02",
