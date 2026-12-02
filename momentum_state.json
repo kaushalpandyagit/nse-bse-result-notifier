@@ -31412,7 +31412,12 @@
       "rsi_ema_200": 51.4232,
       "ag": 3.110924,
       "al": 4.591029,
-      "last_close": 364.45
+      "last_close": 364.45,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T07:47:09.903214",
+      "rsi_bounce_last_price": 374.75
     },
     "SUNTECK": {
       "mcap_cr": 4988.223768500518,
@@ -36767,7 +36772,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:47"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-12-02",
