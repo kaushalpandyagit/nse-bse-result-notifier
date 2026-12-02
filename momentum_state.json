@@ -33056,7 +33056,12 @@
       "ag": 3.122355,
       "al": 3.271384,
       "last_close": 288.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:17:24.546496",
+      "rsi_bounce_last_price": 290.5
     },
     "BHAGERIA": {
       "mcap_cr": 1565.0,
@@ -33229,7 +33234,12 @@
       "ag": 1.913186,
       "al": 1.6721,
       "last_close": 281.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:17:25.618724",
+      "rsi_bounce_last_price": 282.29998779296875
     },
     "CARRARO": {
       "mcap_cr": 2678.0,
@@ -34864,7 +34874,12 @@
       "ag": 4.253883,
       "al": 4.98208,
       "last_close": 454.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:17:28.408530",
+      "rsi_bounce_last_price": 454.8999938964844
     },
     "SHEETAL": {
       "mcap_cr": 472.0,
@@ -34934,7 +34949,12 @@
       "ag": 2.311302,
       "al": 2.319768,
       "last_close": 369.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T08:17:29.376050",
+      "rsi_bounce_last_price": 375.95001220703125
     },
     "WEALTH": {
       "mcap_cr": 881.0,
