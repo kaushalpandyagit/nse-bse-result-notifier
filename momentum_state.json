@@ -28834,7 +28834,12 @@
       "rsi_ema_200": 48.851,
       "ag": 2.459139,
       "al": 3.741965,
-      "last_close": 348.4
+      "last_close": 348.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T04:31:23.564545",
+      "rsi_bounce_last_price": 352.04998779296875
     },
     "JKTYRE": {
       "mcap_cr": 10650.856335810908,
