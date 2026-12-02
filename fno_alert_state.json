@@ -2593,7 +2593,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 60.5,
     "ref_low": 59.5,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-02T09:46:06.693166",
+    "fno_low_breach_last_price": 59.45000076293945
   },
   "KRITI": {
     "trigger_date": "2026-12-01",
