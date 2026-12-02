@@ -31433,7 +31433,12 @@
       "rsi_ema_200": 50.3646,
       "ag": 8.841396,
       "al": 8.190838,
-      "last_close": 642.95
+      "last_close": 642.95,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T07:17:15.068149",
+      "rsi_bounce_last_price": 650.8499755859375
     },
     "SUPRIYA": {
       "mcap_cr": 5347.679744245605,
@@ -36757,7 +36762,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:47"
   },
   "gapup_try": {
     "date": "2026-12-02",

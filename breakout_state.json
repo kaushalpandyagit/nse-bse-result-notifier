@@ -85,11 +85,12 @@
   "custom_alert_HINDWAREAP_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-02T03:46:04.851494",
-    "custom_last_price": 169.0,
+    "custom_last_alert": "2026-12-02T07:15:57.185068",
+    "custom_last_price": 167.0,
     "session_date": "2026-12-02",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_KAYNES_rsi": {
@@ -294,11 +295,11 @@
     ]
   },
   "arb_BALAMINES": {
-    "spread_last_alert": "2026-11-30T04:04:06.722699",
-    "spread_last_price": 3.8209892698246533,
-    "session_date": "2026-11-30",
+    "spread_last_alert": "2026-12-02T07:17:22.008838",
+    "spread_last_price": 3.129869706122042,
+    "session_date": "2026-12-02",
     "alert_slots": [
-      "H1"
+      "H2"
     ]
   },
   "arb_JSWHL": {
@@ -1076,6 +1077,24 @@
     "day_low": 156.0,
     "baseline_rsi": 67.46988431583111,
     "mcap_cr": 508.9022872558594,
+    "exchange": "NSE"
+  },
+  "GICL": {
+    "result_date": "2026-12-02T00:00:00",
+    "filed_at": "2026-12-02T12:35:53",
+    "day_high": 28.399999618530273,
+    "day_low": 27.75,
+    "baseline_rsi": 57.123814246415215,
+    "mcap_cr": 316.2717111,
+    "exchange": "NSE"
+  },
+  "SWARAJ": {
+    "result_date": "2026-12-02T00:00:00",
+    "filed_at": "2026-12-02T12:35:09",
+    "day_high": 439.8999938964844,
+    "day_low": 424.8999938964844,
+    "baseline_rsi": 75.15374293871585,
+    "mcap_cr": 1174.2607639835205,
     "exchange": "NSE"
   }
 }
