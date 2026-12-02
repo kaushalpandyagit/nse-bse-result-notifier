@@ -1323,7 +1323,13 @@
     "price_change_pct": 2.46,
     "deliv_pct": 73.2,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-02T04:16:17.253636",
+    "em_high_breach_last_price": 661.2999877929688
   },
   "SBIDEFETF": {
     "trigger_date": "2026-11-30",

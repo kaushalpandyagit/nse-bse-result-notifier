@@ -8295,7 +8295,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 16.551085,
       "rsi_al": 9.166387,
-      "rs_rank": 69.6
+      "rs_rank": 69.6,
+      "session_date": "2026-12-02",
+      "alert_slots": [
+        "H1"
+      ],
+      "vcp_breakout_last_alert": "2026-12-02T04:16:40.458637",
+      "vcp_breakout_last_price": 1682.0,
+      "vcp_sent": true
     },
     "GILLETTE": {
       "sma50": 7173.03,
@@ -28271,7 +28278,12 @@
       "rsi_ema_200": 50.6377,
       "ag": 1.832492,
       "al": 2.47684,
-      "last_close": 366.9
+      "last_close": 366.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T04:17:32.495916",
+      "rsi_bounce_last_price": 370.29998779296875
     },
     "HEXT": {
       "mcap_cr": 29400.7579489,
@@ -33118,7 +33130,12 @@
       "ag": 13.082587,
       "al": 18.344072,
       "last_close": 1672.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T04:17:36.108684",
+      "rsi_bounce_last_price": 1737.0
     },
     "CANTABIL": {
       "mcap_cr": 2145.0,
@@ -34422,7 +34439,12 @@
       "ag": 1.447744,
       "al": 1.588439,
       "last_close": 223.58,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T04:17:38.799168",
+      "rsi_bounce_last_price": 224.00999450683594
     },
     "KANORICHEM": {
       "mcap_cr": 737.0,
@@ -34651,7 +34673,12 @@
       "ag": 6.88637,
       "al": 6.533096,
       "last_close": 423.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T04:17:40.080841",
+      "rsi_bounce_last_price": 439.8999938964844
     },
     "MAWANASUG": {
       "mcap_cr": 548.0,
