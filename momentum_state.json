@@ -30534,7 +30534,12 @@
       "rsi_ema_200": 47.4795,
       "ag": 11.796427,
       "al": 23.453391,
-      "last_close": 2246.7
+      "last_close": 2246.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T06:32:32.197998",
+      "rsi_bounce_last_price": 2270.0
     },
     "RAYMONDLSL": {
       "mcap_cr": 3495.078553069226,
@@ -36732,7 +36737,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:02"
   },
   "gapup_try": {
     "date": "2026-12-02",
