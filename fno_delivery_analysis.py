@@ -23,6 +23,22 @@ import requests
 import pandas as pd
 
 from email_notifier import send_email
+try:      # chart link, S, forensic letter, A score beside a stock (patch_deals_tags.py)
+    import result_tag as _rt
+except Exception:
+    _rt = None
+
+
+def _deal_name(sym: str) -> str:
+    """<b>SYM</b> as the chart link plus S / forensic / A score; the bare bold name if anything fails."""
+    try:
+        if _rt is not None:
+            t = _rt.tag(sym, name_link=False)
+            if t:
+                return f'<b><a href="{_rt.LOCAL}{_rt.quote(sym)}">{_rt.html.escape(sym)}</a></b> {t}'
+    except Exception:
+        pass
+    return f"<b>{sym}</b>"
 
 try:
     import pytz
@@ -1025,7 +1041,7 @@ def main():
             qty_fmt = f"{int(deal['qty']):,}"
             val_cr = (deal['qty'] * deal['price']) / 10000000
             
-            lines.append(f"  {action_color} <b>{deal['symbol']}</b>: {deal['client']} "
+            lines.append(f"  {action_color} {_deal_name(deal['symbol'])}: {deal['client']} "
                          f"({qty_fmt} shrs @ ₹{deal['price']:.2f}) \u2014 <b>₹{val_cr:.2f} Cr</b> [{deal['deal_type']}]")
         
         sections.append("\n".join(lines))

@@ -18,6 +18,7 @@ Dual-Engine Fyers & Yahoo Finance Edition:
 - SETUP 7: Descending Trendline 3+ touches + Floor (floor bounce RR / trendline breakout).
 - SETUP 8: RSI Bounce (Chartink port: 4H RSI crossing above EMA of daily RSI, buyers > sellers).
 - Reversal lists (SETUP 9 / 9 intraday / 10): days with RSI < 35 in the fall, fewest first, 🟢 at 2 or fewer - patch_github_rsi35_rank.py.
+- Reversal SETUP 9: fall rule 1.7x (was 2x) - patch_github_reversal_fall17.py.
 - SETUP 11: Tight base breakout near the 52-week high (15-day range <=10%, volume, market filter) - patch_github_tight_breakout.py.
 - SETUP 10: Downtrend reversal, EARLY (first daily RSI close above 50 after an oversold bottom) - patch_github_reversal_early.py.
 - SETUP 9 INTRADAY: the SETUP 9 turn from 10:15 (strong candle) + held/faded check at 14:45 - patch_github_reversal_intraday.py.
@@ -2784,7 +2785,7 @@ def _gapup_quotes_yahoo(symbols: list) -> dict:
 # ----------------------------------------------------------------------
 # SETUP 9: DOWNTREND REVERSAL, HIGHER LOW (patch_github_reversal.py)
 # ----------------------------------------------------------------------
-REV_FALL_X = 2.0              # highest high of the year before the bottom >= 2x the bottom (a 50%+ fall)
+REV_FALL_X = 1.7              # highest high of the year before the bottom >= 1.7x the bottom (a 41%+ fall; was 2.0 - patch_github_reversal_fall17.py)
 REV_LOW_WINDOW = 60           # the bottom = lowest low of this many sessions ...
 REV_LOW_AGE = (8, 60)         # ... made this many sessions ago (today = 0)
 REV_RSI_OS = 30.0             # daily RSI at or under this within 3 sessions of the bottom
