@@ -33437,7 +33437,12 @@
       "ag": 4.802764,
       "al": 6.85683,
       "last_close": 627.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T06:47:42.084163",
+      "rsi_bounce_last_price": 631.9000244140625
     },
     "DENTALKART": {
       "mcap_cr": 851.0,
@@ -34111,7 +34116,12 @@
       "ag": 2.181198,
       "al": 3.581854,
       "last_close": 318.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T06:47:43.875594",
+      "rsi_bounce_last_price": 318.8999938964844
     },
     "GUJTHEM": {
       "mcap_cr": 4682.0,
@@ -34401,7 +34411,12 @@
       "ag": 3.493949,
       "al": 5.352693,
       "last_close": 316.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T06:47:45.315503",
+      "rsi_bounce_last_price": 328.04998779296875
     },
     "INNOVANA": {
       "mcap_cr": 595.0,
@@ -34523,7 +34538,12 @@
       "ag": 2.275726,
       "al": 2.696343,
       "last_close": 240.06,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T06:47:46.525272",
+      "rsi_bounce_last_price": 242.0
     },
     "KAVDEFENCE": {
       "mcap_cr": 432.0,
@@ -36737,7 +36757,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:02"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-02",

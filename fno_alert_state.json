@@ -2203,7 +2203,13 @@
     "trigger_date": "2026-11-25",
     "ref_high": 28.99,
     "ref_low": 26.3,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-02T06:46:02.265924",
+    "fno_high_breach_last_price": 29.1200008392334
   },
   "BENARAS": {
     "trigger_date": "2026-11-30",

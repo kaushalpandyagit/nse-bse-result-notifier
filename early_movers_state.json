@@ -1367,7 +1367,13 @@
     "price_change_pct": 2.5,
     "deliv_pct": 85.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-02T06:46:13.061996",
+    "em_low_breach_last_price": 450.0
   },
   "SAMBANDAM": {
     "trigger_date": "2026-12-01",
