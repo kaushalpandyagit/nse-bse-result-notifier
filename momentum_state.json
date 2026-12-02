@@ -33512,7 +33512,12 @@
       "ag": 2.063834,
       "al": 2.615117,
       "last_close": 400.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T05:48:02.629039",
+      "rsi_bounce_last_price": 403.95001220703125
     },
     "DODLA": {
       "mcap_cr": 5879.0,
@@ -34490,7 +34495,12 @@
       "ag": 1.408837,
       "al": 1.986969,
       "last_close": 161.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-02T05:48:05.244263",
+      "rsi_bounce_last_price": 167.0
     },
     "KANPRPLA": {
       "mcap_cr": 619.0,
@@ -36718,7 +36728,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:47"
+    "last_check": "11:18"
   },
   "gapup_try": {
     "date": "2026-12-02",
