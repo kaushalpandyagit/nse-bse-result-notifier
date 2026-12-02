@@ -1369,7 +1369,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 76.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-02T04:01:38.597059",
+    "em_low_breach_last_price": 119.12000274658203
   },
   "BIRLAMONEY": {
     "trigger_date": "2026-12-01",
@@ -1405,7 +1411,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 68.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-02T04:01:40.675734",
+    "em_low_breach_last_price": 637.9000244140625
   },
   "ALKEM": {
     "trigger_date": "2026-12-01",
@@ -1431,7 +1443,13 @@
     "price_change_pct": 2.42,
     "deliv_pct": 87.4,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-02",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-02T04:01:42.397038",
+    "em_high_breach_last_price": 966.5999755859375
   },
   "AKCAPIT": {
     "trigger_date": "2026-12-01",
