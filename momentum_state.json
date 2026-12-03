@@ -26816,7 +26816,12 @@
       "rsi_ema_200": 53.8725,
       "ag": 2.195183,
       "al": 2.509411,
-      "last_close": 377.05
+      "last_close": 377.05,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:47:22.666431",
+      "rsi_bounce_last_price": 380.0
     },
     "CELLO": {
       "mcap_cr": 8598.646658125,
@@ -30266,7 +30271,12 @@
       "rsi_ema_200": 50.9423,
       "ag": 3.888396,
       "al": 5.286247,
-      "last_close": 384.3
+      "last_close": 384.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:47:24.917881",
+      "rsi_bounce_last_price": 390.0
     },
     "PREMIERENE": {
       "mcap_cr": 37309.85763025,
@@ -32495,7 +32505,12 @@
       "ag": 0.162629,
       "al": 0.185574,
       "last_close": 201.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:47:26.564602",
+      "rsi_bounce_last_price": 201.9499969482422
     },
     "AGARWALEYE": {
       "mcap_cr": 17344.0,
@@ -33998,7 +34013,12 @@
       "ag": 1.777384,
       "al": 2.506981,
       "last_close": 242.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:47:28.630892",
+      "rsi_bounce_last_price": 243.9499969482422
     },
     "GOODLUCK": {
       "mcap_cr": 5434.0,
@@ -34447,7 +34467,12 @@
       "ag": 1.645461,
       "al": 2.362277,
       "last_close": 276.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:47:30.419627",
+      "rsi_bounce_last_price": 278.04998779296875
     },
     "INTLCONV": {
       "mcap_cr": 480.0,
@@ -36966,7 +36991,12 @@
       "ag": 5.141299,
       "al": 6.771468,
       "last_close": 530.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:47:33.238001",
+      "rsi_bounce_last_price": 531.75
     },
     "SHALPAINTS": {
       "mcap_cr": 1622.0,
@@ -43034,7 +43064,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:47"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-03",
