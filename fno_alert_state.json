@@ -1187,7 +1187,7 @@
     "trigger_date": "2026-11-20",
     "ref_high": 5.16,
     "ref_low": 4.01,
-    "status": "Active"
+    "status": "Expired"
   },
   "MEDICO": {
     "trigger_date": "2026-11-09",
@@ -1961,7 +1961,7 @@
     "trigger_date": "2026-11-20",
     "ref_high": 2.91,
     "ref_low": 2.3,
-    "status": "Active"
+    "status": "Expired"
   },
   "NITINSPIN": {
     "trigger_date": "2026-11-20",
@@ -2543,7 +2543,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 742.95,
     "ref_low": 695.1,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-03T03:46:12.269388",
+    "fno_high_breach_last_price": 747.8499755859375
   },
   "CAMPUS": {
     "trigger_date": "2026-12-02",
