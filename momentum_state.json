@@ -32655,7 +32655,12 @@
       "ag": 3.563662,
       "al": 5.4263,
       "last_close": 748.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:02:48.170135",
+      "rsi_bounce_last_price": 751.9000244140625
     },
     "ALICON": {
       "mcap_cr": 1649.0,
@@ -38173,7 +38178,12 @@
       "ag": 0.622671,
       "al": 0.723967,
       "last_close": 82.79,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:02:51.845641",
+      "rsi_bounce_last_price": 83.0
     },
     "VIVIANA": {
       "mcap_cr": 687.0,
