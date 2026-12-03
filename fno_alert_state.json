@@ -2711,7 +2711,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 104.59,
     "ref_low": 100.21,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T07:01:26.683383",
+    "fno_low_breach_last_price": 100.0999984741211
   },
   "ZENTEC": {
     "trigger_date": "2026-12-02",
