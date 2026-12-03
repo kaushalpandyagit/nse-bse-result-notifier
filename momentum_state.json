@@ -22946,7 +22946,12 @@
       "rsi_al": 3.248867,
       "rs_rank": 97.2,
       "session_date": "2026-12-03",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-03T08:47:15.739586",
+      "ema21_pullback_last_price": 690.3499755859375,
+      "ema21_sent": true
     },
     "THOMASCOOK": {
       "sma50": 104.26780044555665,
@@ -23955,10 +23960,13 @@
       "rs_rank": 94.2,
       "session_date": "2026-12-03",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "zanger_last_alert": "2026-12-03T06:31:07.473134",
-      "zanger_last_price": 196.97999572753906
+      "zanger_last_price": 196.97999572753906,
+      "vol_breakout_last_alert": "2026-12-03T08:47:19.326922",
+      "vol_breakout_last_price": 192.83999633789062
     },
     "USHAMART": {
       "sma50": 484.48499877929686,
@@ -29342,7 +29350,12 @@
       "rsi_ema_200": 54.0954,
       "ag": 1.970567,
       "al": 1.999212,
-      "last_close": 228.93
+      "last_close": 228.93,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:47:37.179251",
+      "rsi_bounce_last_price": 232.8000030517578
     },
     "LTFOODS": {
       "mcap_cr": 14089.7882028,
@@ -43219,7 +43232,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-03",

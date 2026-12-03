@@ -166,10 +166,12 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-02T08:45:58.642394",
-    "custom_last_price": 98.0,
+    "custom_last_alert": "2026-12-03T08:45:57.490688",
+    "custom_last_price": 95.8499984741211,
     "session_date": "2026-12-03",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_CIRCULAR_news": {
     "alerted": true,
