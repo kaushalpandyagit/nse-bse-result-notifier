@@ -30079,7 +30079,12 @@
       "rsi_ema_200": 50.3427,
       "ag": 3.184667,
       "al": 5.09733,
-      "last_close": 239.47
+      "last_close": 239.47,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:31:27.462142",
+      "rsi_bounce_last_price": 239.49000549316406
     },
     "PGEL": {
       "mcap_cr": 16758.07978009033,
@@ -33089,7 +33094,12 @@
       "ag": 2.337361,
       "al": 3.127833,
       "last_close": 142.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:31:29.504189",
+      "rsi_bounce_last_price": 143.0
     },
     "BOROLTD": {
       "mcap_cr": 3747.0,
