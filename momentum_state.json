@@ -33146,7 +33146,12 @@
       "ag": 1.038653,
       "al": 1.160529,
       "last_close": 147.03,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:47:23.866229",
+      "rsi_bounce_last_price": 147.72999572753906
     },
     "BLUSPRING": {
       "mcap_cr": 2400.0,
@@ -34968,7 +34973,12 @@
       "ag": 3.451087,
       "al": 3.852453,
       "last_close": 320.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:47:25.494981",
+      "rsi_bounce_last_price": 331.95001220703125
     },
     "KDDL": {
       "mcap_cr": 5851.0,
@@ -36111,7 +36121,12 @@
       "ag": 3.145588,
       "al": 3.949594,
       "last_close": 533.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:47:27.041288",
+      "rsi_bounce_last_price": 534.75
     },
     "OSWALGREEN": {
       "mcap_cr": 482.0,
