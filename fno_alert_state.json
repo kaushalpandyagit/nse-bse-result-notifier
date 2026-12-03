@@ -2555,7 +2555,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 215.5,
     "ref_low": 200.55,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T04:01:27.724977",
+    "fno_low_breach_last_price": 200.0
   },
   "UNIENTER": {
     "trigger_date": "2026-12-01",
@@ -2603,7 +2609,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 50.0,
     "ref_low": 47.19,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T04:01:29.612640",
+    "fno_low_breach_last_price": 46.650001525878906
   },
   "GANGESSECU": {
     "trigger_date": "2026-12-01",
