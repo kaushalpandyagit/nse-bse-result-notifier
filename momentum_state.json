@@ -36553,7 +36553,12 @@
       "ag": 15.528134,
       "al": 16.003024,
       "last_close": 1512.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:30:57.720636",
+      "rsi_bounce_last_price": 1512.800048828125
     },
     "RATNAVEER": {
       "mcap_cr": 3777.0,
