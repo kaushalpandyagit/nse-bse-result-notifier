@@ -1415,7 +1415,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 65.9,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-03T06:46:11.101232",
+    "em_low_breach_last_price": 18.0
   },
   "HBESD": {
     "trigger_date": "2026-12-02",

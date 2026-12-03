@@ -36505,7 +36505,12 @@
       "ag": 2.087843,
       "al": 2.881488,
       "last_close": 158.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T06:47:40.873354",
+      "rsi_bounce_last_price": 160.6999969482422
     },
     "REGAAL": {
       "mcap_cr": 975.0,
@@ -37193,7 +37198,12 @@
       "ag": 3.725704,
       "al": 3.769673,
       "last_close": 430.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T06:47:42.493139",
+      "rsi_bounce_last_price": 430.8999938964844
     },
     "SOLARA": {
       "mcap_cr": 3050.0,
@@ -43091,7 +43101,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:01"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-03",
