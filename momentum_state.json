@@ -31773,7 +31773,12 @@
       "rsi_ema_200": 53.4779,
       "ag": 7.280486,
       "al": 6.797893,
-      "last_close": 777.8
+      "last_close": 777.8,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T06:02:57.179975",
+      "rsi_bounce_last_price": 794.2000122070312
     },
     "TITAGARH": {
       "mcap_cr": 10287.05543988662,
@@ -43064,7 +43069,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:33"
   },
   "gapup_try": {
     "date": "2026-12-03",
