@@ -1389,7 +1389,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 79.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-03T05:16:11.967891",
+    "em_low_breach_last_price": 25.780000686645508
   },
   "EUROBOND": {
     "trigger_date": "2026-12-02",

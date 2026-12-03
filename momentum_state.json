@@ -32114,7 +32114,12 @@
       "rsi_ema_200": 47.7978,
       "ag": 3.515915,
       "al": 3.377785,
-      "last_close": 525.75
+      "last_close": 525.75,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:17:12.601510",
+      "rsi_bounce_last_price": 526.25
     },
     "WAAREERTL": {
       "mcap_cr": 7945.346125456036,
@@ -32976,7 +32981,12 @@
       "ag": 5.77295,
       "al": 6.051227,
       "last_close": 348.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:17:14.411956",
+      "rsi_bounce_last_price": 349.95001220703125
     },
     "BIL": {
       "mcap_cr": 1318.0,
@@ -43014,7 +43024,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-03",
