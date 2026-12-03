@@ -2681,7 +2681,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 12.77,
     "ref_low": 11.71,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T10:01:23.550392",
+    "fno_low_breach_last_price": 11.670000076293945
   },
   "AARNAV": {
     "trigger_date": "2026-12-02",
