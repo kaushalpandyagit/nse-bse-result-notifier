@@ -14012,7 +14012,11 @@
       "rsi_al": 1.999212,
       "rs_rank": 96.1,
       "session_date": "2026-12-03",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-03T09:16:48.459037",
+      "rsi_trendline_last_price": 232.1999969482422
     },
     "LTFOODS": {
       "sma50": 412.0069989013672,
@@ -17087,7 +17091,11 @@
       "rsi_al": 8.634625,
       "rs_rank": 98.1,
       "session_date": "2026-12-03",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-03T09:16:57.288901",
+      "rsi_high60_last_price": 1544.5
     },
     "PICCADIL": {
       "sma50": 570.6869946289063,
@@ -32814,7 +32822,12 @@
       "ag": 0.646547,
       "al": 0.989687,
       "last_close": 84.66,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:17:32.987229",
+      "rsi_bounce_last_price": 85.91999816894531
     },
     "ARIS": {
       "mcap_cr": 1205.0,
@@ -36168,7 +36181,12 @@
       "ag": 0.84221,
       "al": 0.876956,
       "last_close": 60.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:17:35.709497",
+      "rsi_bounce_last_price": 61.060001373291016
     },
     "PARAGMILK": {
       "mcap_cr": 4144.0,
@@ -37822,7 +37840,12 @@
       "ag": 14.977644,
       "al": 12.20492,
       "last_close": 1053.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:17:37.566041",
+      "rsi_bounce_last_price": 1057.800048828125
     },
     "TVSSRICHAK": {
       "mcap_cr": 3530.0,
@@ -38028,7 +38051,12 @@
       "ag": 5.879962,
       "al": 5.685002,
       "last_close": 808.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:17:38.825795",
+      "rsi_bounce_last_price": 815.8499755859375
     },
     "VASCONEQ": {
       "mcap_cr": 697.0,
@@ -41649,7 +41677,15 @@
     "WEBELSOLAR": "2026-12-01",
     "OSWALPUMPS": "2026-12-01",
     "INDIAGLYCO": "2026-12-02",
-    "EUREKAFORB": "2026-12-02"
+    "EUREKAFORB": "2026-12-02",
+    "PENINLAND": "2026-12-03",
+    "DHUNINV": "2026-12-03",
+    "THOMASCOOK": "2026-12-03",
+    "RMDRIP": "2026-12-03",
+    "TRITURBINE": "2026-12-03",
+    "DCXINDIA": "2026-12-03",
+    "INDOSTAR": "2026-12-03",
+    "SUMICHEM": "2026-12-03"
   },
   "early_universe": {
     "ABFRL": {
@@ -41919,7 +41955,8 @@
     }
   },
   "early_last": {
-    "TEAMLEASE": "2026-12-01"
+    "TEAMLEASE": "2026-12-01",
+    "JSLL": "2026-12-03"
   },
   "tight_universe": {
     "360ONE": {
@@ -43163,31 +43200,34 @@
     "AFFLE": "2026-11-30",
     "BOSCHLTD": "2026-11-30",
     "THELEELA": "2026-11-30",
-    "METROPOLIS": "2026-12-02"
+    "METROPOLIS": "2026-12-02",
+    "AUROPHARMA": "2026-12-03",
+    "UNOMINDA": "2026-12-03",
+    "KAPSTON": "2026-12-03"
   },
   "tight_scan": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "at": "14:47",
-    "set_up": 88,
-    "priced": 84,
+    "set_up": 133,
+    "priced": 125,
+    "src": "yahoo",
+    "hits": 3
+  },
+  "early_scan": {
+    "date": "2026-12-03",
+    "at": "14:47",
+    "set_up": 18,
+    "priced": 11,
     "src": "yahoo",
     "hits": 1
   },
-  "early_scan": {
-    "date": "2026-12-02",
-    "at": "14:47",
-    "set_up": 7,
-    "priced": 6,
-    "src": "yahoo",
-    "hits": 0
-  },
   "rev_scan": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "at": "14:47",
-    "set_up": 44,
-    "priced": 33,
+    "set_up": 184,
+    "priced": 164,
     "src": "yahoo",
-    "hits": 2
+    "hits": 8
   },
   "last_sector_report_date": "2026-12-03",
   "ipo_watch": {
@@ -43241,7 +43281,7 @@
         "at": "13:32"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
