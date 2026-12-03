@@ -2,10 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-02T07:01:01.315449",
-    "custom_last_price": 105.0999984741211,
+    "custom_last_alert": "2026-12-03T04:15:46.387205",
+    "custom_last_price": 100.0,
     "session_date": "2026-12-03",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_AERON_price": {
     "alerted": false,

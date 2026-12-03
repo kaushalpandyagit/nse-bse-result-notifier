@@ -2693,7 +2693,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 7500.0,
     "ref_low": 6938.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T04:16:09.865072",
+    "fno_low_breach_last_price": 6915.5
   },
   "TVTODAY": {
     "trigger_date": "2026-12-02",

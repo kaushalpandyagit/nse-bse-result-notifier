@@ -26328,7 +26328,12 @@
       "rsi_ema_200": 52.5839,
       "ag": 21.319391,
       "al": 21.708985,
-      "last_close": 1891.4
+      "last_close": 1891.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:39.917156",
+      "rsi_bounce_last_price": 1957.0
     },
     "AZAD": {
       "mcap_cr": 16701.485187911083,
@@ -26593,7 +26598,12 @@
       "rsi_ema_200": 52.628,
       "ag": 8.154429,
       "al": 12.516383,
-      "last_close": 650.65
+      "last_close": 650.65,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:41.182422",
+      "rsi_bounce_last_price": 657.2000122070312
     },
     "BORORENEW": {
       "mcap_cr": 6072.799923173807,
@@ -29124,7 +29134,12 @@
       "rsi_ema_200": 50.7038,
       "ag": 5.181769,
       "al": 5.232851,
-      "last_close": 1338.6
+      "last_close": 1338.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:43.708440",
+      "rsi_bounce_last_price": 1340.5
     },
     "KPITTECH": {
       "mcap_cr": 14286.484120811383,
@@ -30363,7 +30378,12 @@
       "rsi_ema_200": 53.1015,
       "ag": 2.646424,
       "al": 3.388045,
-      "last_close": 320.7
+      "last_close": 320.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:45.404651",
+      "rsi_bounce_last_price": 331.0
     },
     "RAILTEL": {
       "mcap_cr": 7837.315800997371,
@@ -32329,7 +32349,12 @@
       "ag": 7.990601,
       "al": 10.288164,
       "last_close": 865.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:47.309207",
+      "rsi_bounce_last_price": 898.0999755859375
     },
     "AARON": {
       "mcap_cr": 301.0,
@@ -33222,7 +33247,12 @@
       "ag": 3.340468,
       "al": 3.760554,
       "last_close": 286.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:48.955253",
+      "rsi_bounce_last_price": 290.0
     },
     "CORONA": {
       "mcap_cr": 13694.0,
@@ -33685,7 +33715,12 @@
       "ag": 0.731424,
       "al": 0.84525,
       "last_close": 46.77,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:50.616193",
+      "rsi_bounce_last_price": 47.29999923706055
     },
     "FILATEX": {
       "mcap_cr": 4978.0,
@@ -33830,7 +33865,12 @@
       "ag": 2.197527,
       "al": 2.51333,
       "last_close": 354.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:51.770095",
+      "rsi_bounce_last_price": 361.95001220703125
     },
     "GFLLIMITED": {
       "mcap_cr": 679.0,
@@ -35393,7 +35433,12 @@
       "ag": 1.909022,
       "al": 2.046217,
       "last_close": 215.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:54.856012",
+      "rsi_bounce_last_price": 215.91000366210938
     },
     "MODIS": {
       "mcap_cr": 892.0,
@@ -37722,7 +37767,12 @@
       "ag": 4.370534,
       "al": 6.900279,
       "last_close": 331.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:17:58.604869",
+      "rsi_bounce_last_price": 341.0
     },
     "VARROC": {
       "mcap_cr": 12501.0,
@@ -37904,7 +37954,12 @@
       "ag": 0.888954,
       "al": 1.087692,
       "last_close": 123.06,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:18:00.220011",
+      "rsi_bounce_last_price": 125.63999938964844
     },
     "VSSL": {
       "mcap_cr": 3677.0,
