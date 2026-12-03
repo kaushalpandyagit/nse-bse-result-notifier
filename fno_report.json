@@ -314,8 +314,52 @@
    {
     "at": "19:31",
     "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 03 Dec vs 02 Dec</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -104,018 (<i>Net Short</i>) | +1,135 (<i>Mild short-covering</i>)\n • <b>Index Calls:</b> -91,412 (<i>Net Short</i>) | +59,273 (<i>Heavy short-covering</i>)\n • <b>Index Puts:</b> 370,509 (<i>Heavily Long</i>) | +12,410 (<i>Mild fresh longs</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 85,784 (<i>Net Long</i>) | -3,009 (<i>Mild profit booking / unwind</i>)\n • <b>Index Calls:</b> 85,137 (<i>Net Long</i>) | -61,600 (<i>Heavy profit booking / unwind</i>)\n • <b>Index Puts:</b> -417,415 (<i>Heavily Short</i>) | -12,940 (<i>Mild fresh shorts</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money Futures flat</b>: Core positional futures stance unchanged.\n• <b>Call Shorts Reduced / Closed</b>: Overhead resistance loosened (often contract expiry effect).\n• <b>Smart Money added LONG Puts</b>: Accumulating downside payoff inventory.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nNo clear bias ⚖️ (signals disagree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>22.2% long</b>, -0.7 pp vs prev day — net short\n • FII futures flow today: -4,310 contracts (little change)\n • Nifty 5-session trend: -0.91%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n🔴 <i>Unavailable: NSE expiry list unavailable (status: 403)</i>\n"
+   },
+   {
+    "at": "19:55",
+    "text": "📈 <b>F&O + Delivery Analysis — 03 Dec 2026</b>"
+   },
+   {
+    "at": "19:55",
+    "text": "💎 <b>Smart Money / Ace Investor Deals</b>\n<i>Bulk & Block deals flagged today</i>\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=ACCORD\">ACCORD</a></b> <a href=\"https://www.screener.in/company/ACCORD/\">S</a> 🔴R <b>Q2</b> Std S▼▼ NP▲▼ E▲▼: MANOJ AGARWAL (57,000 shrs @ ₹87.55) — <b>₹0.50 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=CROMPTON\">CROMPTON</a></b> <a href=\"https://www.screener.in/company/CROMPTON/\">S</a> 🔴R A-23 <b>Q2</b> S▲▲ NP▼▲ E▼▲: BNP PARIBAS FINANCIAL MARKETS (12,321 shrs @ ₹194.40) — <b>₹0.24 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=SURAKSHA\">SURAKSHA</a></b> <a href=\"https://www.screener.in/company/SURAKSHA/\">S</a> 🟠W A-8 <b>Q2</b> S▲▲ NP▲▲ E▲▲: ADITYA BIRLA SUN LIFE ELSS TAX SAVER FUND (800,000 shrs @ ₹285.00) — <b>₹22.80 Cr</b> [Bulk]\n  🔴 SELL <b><a href=\"http://127.0.0.1:8000/?chart=CROMPTON\">CROMPTON</a></b> <a href=\"https://www.screener.in/company/CROMPTON/\">S</a> 🔴R A-23 <b>Q2</b> S▲▲ NP▼▲ E▼▲: BNP PARIBAS FINANCIAL MARKETS (3,981,452 shrs @ ₹197.31) — <b>₹78.56 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=IKS\">IKS</a></b> <a href=\"https://www.screener.in/company/IKS/\">S</a> 🟠W A-4 <b>Q2</b> S▲▲ NP▲▲ E▲▲: ABU DHABI INVESTMENT AUTHORITY (700,000 shrs @ ₹1628.00) — <b>₹113.96 Cr</b> [Block]"
+   },
+   {
+    "at": "19:55",
+    "text": "🌱 <b>High Delivery % — Early Movers</b> (>60% delivery, 2.0-2.5% move)\n<i>Kept tight to moves still early — beyond 2.5% the move is largely played out and risk/reward for a fresh entry is no longer favorable</i>\n  ODIGMA: price -2.5%, Delivery +94.2% (high delivery selling pressure)\n  TREJHARA: price -2.5%, Delivery +74.4% (high delivery selling pressure)\n  NILE: price +2.5%, Delivery +81.4% (high delivery buying interest)\n  BEARDSELL: price -2.5%, Delivery +72.5% (high delivery selling pressure)\n  LOTUSDEV: price +2.5%, Delivery +60.3% (high delivery buying interest)\n  TFL: price -2.4%, Delivery +90.1% (high delivery selling pressure)\n  USK: price +2.4%, Delivery +66.7% (high delivery buying interest)\n  TRANSCOR: price +2.4%, Delivery +90.3% (high delivery buying interest)\n  TECHNVISN: price +2.4%, Delivery +73.8% (high delivery buying interest)\n  STERTOOLS: price -2.4%, Delivery +64.3% (high delivery selling pressure)"
+   },
+   {
+    "at": "19:55",
+    "text": "🔍 <b>Unusual Volume, Minimal Price Move</b> (≥2.5x avg volume, ≤1.5% move, bulk/block deals + ETFs excluded)\n<i>High volume without a price move can signal quiet accumulation or distribution before the move shows up in price</i>\n  BLUECLOUDS: 14.3x avg volume\n  ISHANCH: 11.4x avg volume\n  RELIABLE: 5.6x avg volume\n  GUJAPOLLO: 5.1x avg volume\n  PALASHSECU: 4.7x avg volume\n  GENCON: 4.7x avg volume\n  DOLLEX: 4.5x avg volume\n  VITAL: 4.5x avg volume\n  INNOVANA: 4.1x avg volume\n  VMSTMT: 4.0x avg volume"
+   },
+   {
+    "at": "19:55",
+    "text": "🟢 <b>Long Buildup</b>\n<i>Price + OI both rising — commonly read as fresh long positioning (bullish)</i>\n  APARINDS: price +4.7%, OI +29.1%\n  ACUTAAS: price +1.6%, OI +11.5%"
+   },
+   {
+    "at": "19:55",
+    "text": "🔴 <b>Short Buildup</b>\n<i>Price falling + OI rising — commonly read as fresh short positioning (bearish)</i>\n  CUB: price -4.6%, OI +17.0%\n  KARURVYSYA: price -5.8%, OI +13.6%\n  CROMPTON: price -8.3%, OI +10.1%\n  MPHASIS: price -2.3%, OI +9.3%\n  NAVINFLUOR: price -1.2%, OI +6.9%"
+   },
+   {
+    "at": "19:56",
+    "text": "🟡 <b>Short Covering</b>\n<i>Price rising + OI falling — shorts being closed out (bullish reversal)</i>\n  FORTIS: price +8.5%, OI -9.0%\n  KAYNES: price +9.7%, OI -5.5%"
+   },
+   {
+    "at": "19:56",
+    "text": "🟠 <b>Long Unwinding</b>\n<i>Price falling + OI falling — longs being closed out (bearish reversal)</i>\n  (none)"
+   },
+   {
+    "at": "19:56",
+    "text": "🏦 <b>Margin & Position Flow Trends (₹ Cr)</b>\n<i>Total value of positions added vs paid down/closed</i>\n\n<b>Today's Flow (03 Dec):</b>\n🟢 <b>Added:</b> ₹5,551.1 Cr (142 stocks borrowed into)\n🔴 <b>Paid Down:</b> ₹1,421.4 Cr (76 stocks paid down)\n📊 <b>Net Daily:</b> ₹4,129.7 Cr\n\n<b>Month-to-Date (December):</b>\n🟢 <b>MTD Added:</b> ₹5,551.1 Cr\n🔴 <b>MTD Closed:</b> ₹1,421.4 Cr\n📊 <b>Total Owed (Net MTD):</b> ₹4,129.7 Cr\n\n📝 <i>In December alone, ₹1,421 crore worth of positions have been closed so far, compared with ₹5,551 crore added. On a daily basis, today saw a net addition of ₹4,130 crore.</i>"
+   },
+   {
+    "at": "19:56",
+    "text": "📊 <b>Put-Call Ratio</b>\nOverall Market PCR: 0.54\n<i>PCR &gt;1 = heavier downside hedging; PCR &lt;1 = heavier upside bets.</i>\nHighest PCR:\n  COROMANDEL: 2.04x avg volume\n  OBEROIRLTY: 1.45x avg volume\n  IOC: 1.14x avg volume\n  ANANDRATHI: 1.13x avg volume\n  JINDALSTEL: 1.13x avg volume\nLowest PCR:\n  CUB: 0.4x avg volume\n  DELHIVERY: 0.4x avg volume\n  ONGC: 0.4x avg volume\n  PREMIERENE: 0.38x avg volume\n  RADICO: 0.35x avg volume"
+   },
+   {
+    "at": "19:56",
+    "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 03 Dec vs 02 Dec</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -104,018 (<i>Net Short</i>) | +1,135 (<i>Mild short-covering</i>)\n • <b>Index Calls:</b> -91,412 (<i>Net Short</i>) | +59,273 (<i>Heavy short-covering</i>)\n • <b>Index Puts:</b> 370,509 (<i>Heavily Long</i>) | +12,410 (<i>Mild fresh longs</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 85,784 (<i>Net Long</i>) | -3,009 (<i>Mild profit booking / unwind</i>)\n • <b>Index Calls:</b> 85,137 (<i>Net Long</i>) | -61,600 (<i>Heavy profit booking / unwind</i>)\n • <b>Index Puts:</b> -417,415 (<i>Heavily Short</i>) | -12,940 (<i>Mild fresh shorts</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money Futures flat</b>: Core positional futures stance unchanged.\n• <b>Call Shorts Reduced / Closed</b>: Overhead resistance loosened (often contract expiry effect).\n• <b>Smart Money added LONG Puts</b>: Accumulating downside payoff inventory.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nNo clear bias ⚖️ (signals disagree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>22.2% long</b>, -0.7 pp vs prev day — net short\n • FII futures flow today: -4,310 contracts (little change)\n • Nifty 5-session trend: -0.91%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n🔴 <i>Unavailable: NSE expiry list unavailable (status: 403)</i>\n"
    }
   ]
  },
- "updated": "2026-12-03 19:31"
+ "updated": "2026-12-03 19:56"
 }
