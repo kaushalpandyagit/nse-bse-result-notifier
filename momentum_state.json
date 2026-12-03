@@ -23944,7 +23944,11 @@
       "rsi_al": 1.768555,
       "rs_rank": 94.2,
       "session_date": "2026-12-03",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-03T06:31:07.473134",
+      "zanger_last_price": 196.97999572753906
     },
     "USHAMART": {
       "sma50": 484.48499877929686,
@@ -35878,7 +35882,12 @@
       "ag": 5.124071,
       "al": 6.152632,
       "last_close": 334.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T06:31:41.129486",
+      "rsi_bounce_last_price": 345.79998779296875
     },
     "OPTIEMUS": {
       "mcap_cr": 6801.0,
@@ -43071,10 +43080,18 @@
       "DCXINDIA": {
         "price": 153.96,
         "at": "10:18"
+      },
+      "RMDRIP": {
+        "price": 18.39,
+        "at": "12:01"
+      },
+      "BFUTILITIE": {
+        "price": 476.6,
+        "at": "12:01"
       }
     },
     "followup": false,
-    "last_check": "11:33"
+    "last_check": "12:01"
   },
   "gapup_try": {
     "date": "2026-12-03",

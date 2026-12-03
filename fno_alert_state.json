@@ -2141,7 +2141,13 @@
     "trigger_date": "2026-11-25",
     "ref_high": 217.95,
     "ref_low": 193.73,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T06:29:48.876443",
+    "fno_low_breach_last_price": 193.72000122070312
   },
   "ZIMLAB": {
     "trigger_date": "2026-11-25",
@@ -2717,6 +2723,12 @@
     "trigger_date": "2026-12-02",
     "ref_high": 287.0,
     "ref_low": 270.3,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T06:30:00.845172",
+    "fno_low_breach_last_price": 270.0
   }
 }
