@@ -34224,7 +34224,12 @@
       "ag": 2.205482,
       "al": 1.790215,
       "last_close": 225.93,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T07:31:30.467379",
+      "rsi_bounce_last_price": 226.60000610351562
     },
     "HILINFRA": {
       "mcap_cr": 599.0,
@@ -34364,7 +34369,12 @@
       "ag": 0.273579,
       "al": 0.375457,
       "last_close": 36.09,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T07:31:31.753456",
+      "rsi_bounce_last_price": 37.0
     },
     "IMPAL": {
       "mcap_cr": 1271.0,
@@ -35391,7 +35401,12 @@
       "ag": 4.636433,
       "al": 5.852134,
       "last_close": 517.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T07:31:33.833049",
+      "rsi_bounce_last_price": 529.9000244140625
     },
     "MAWANASUG": {
       "mcap_cr": 606.0,
