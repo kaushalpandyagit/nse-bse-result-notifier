@@ -35148,7 +35148,12 @@
       "ag": 6.062556,
       "al": 5.607797,
       "last_close": 374.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T06:17:49.153256",
+      "rsi_bounce_last_price": 381.70001220703125
     },
     "MACPOWER": {
       "mcap_cr": 2187.0,
