@@ -33954,7 +33954,12 @@
       "ag": 5.431865,
       "al": 5.392731,
       "last_close": 547.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:48:15.667546",
+      "rsi_bounce_last_price": 549.5999755859375
     },
     "GODIGIT": {
       "mcap_cr": 22116.0,
@@ -37039,7 +37044,12 @@
       "ag": 0.306495,
       "al": 0.39033,
       "last_close": 41.31,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:48:20.603559",
+      "rsi_bounce_last_price": 41.4900016784668
     },
     "SILINV": {
       "mcap_cr": 489.0,
@@ -37184,7 +37194,12 @@
       "ag": 1.924025,
       "al": 2.936642,
       "last_close": 257.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:48:21.934876",
+      "rsi_bounce_last_price": 260.75
     },
     "SRHHYPOLTD": {
       "mcap_cr": 930.0,
@@ -37717,7 +37732,12 @@
       "ag": 2.041969,
       "al": 2.308016,
       "last_close": 138.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:48:24.178594",
+      "rsi_bounce_last_price": 142.49000549316406
     },
     "UNIVPHOTO": {
       "mcap_cr": 502.0,
@@ -42982,9 +43002,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-03",
-    "sent": {},
+    "sent": {
+      "DCXINDIA": {
+        "price": 153.96,
+        "at": "10:18"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-12-03",

@@ -84,10 +84,12 @@
   "custom_alert_HINDWAREAP_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-02T07:15:57.185068",
-    "custom_last_price": 167.0,
+    "custom_last_alert": "2026-12-03T04:45:55.741336",
+    "custom_last_price": 169.35000610351562,
     "session_date": "2026-12-03",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
@@ -288,11 +290,8 @@
   "arb_DHUNINV": {
     "spread_last_alert": "2026-12-02T07:03:08.354791",
     "spread_last_price": 3.1038556546020812,
-    "session_date": "2026-12-02",
-    "alert_slots": [
-      "H1",
-      "H2"
-    ]
+    "session_date": "2026-12-03",
+    "alert_slots": []
   },
   "arb_BALAMINES": {
     "spread_last_alert": "2026-12-02T07:17:22.008838",

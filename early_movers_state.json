@@ -1373,7 +1373,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 82.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-03T04:46:20.828407",
+    "em_high_breach_last_price": 455.1499938964844
   },
   "GROWWRAIL": {
     "trigger_date": "2026-12-02",
