@@ -26511,7 +26511,12 @@
       "rsi_ema_200": 42.7127,
       "ag": 0.191507,
       "al": 0.218955,
-      "last_close": 30.72
+      "last_close": 30.72,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:41.982884",
+      "rsi_bounce_last_price": 30.739999771118164
     },
     "BIRET": {
       "mcap_cr": 21866.531017281,
@@ -29384,7 +29389,12 @@
       "rsi_ema_200": 47.6723,
       "ag": 1.349601,
       "al": 1.83557,
-      "last_close": 151.32
+      "last_close": 151.32,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:43.794026",
+      "rsi_bounce_last_price": 153.97000122070312
     },
     "M&MFIN": {
       "mcap_cr": 39465.327138,
@@ -31353,7 +31363,12 @@
       "rsi_ema_200": 51.0053,
       "ag": 5.601731,
       "al": 8.312772,
-      "last_close": 1016.5
+      "last_close": 1016.5,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:45.554021",
+      "rsi_bounce_last_price": 1017.0
     },
     "SUNFLAG": {
       "mcap_cr": 6999.723250322779,
@@ -33259,7 +33274,12 @@
       "ag": 0.151336,
       "al": 0.252396,
       "last_close": 27.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:47.578143",
+      "rsi_bounce_last_price": 27.760000228881836
     },
     "CONSOFINVT": {
       "mcap_cr": 1037.0,
@@ -33334,7 +33354,12 @@
       "ag": 1.849337,
       "al": 2.892267,
       "last_close": 341.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:48.716762",
+      "rsi_bounce_last_price": 341.95001220703125
     },
     "CSLFINANCE": {
       "mcap_cr": 534.0,
@@ -34440,7 +34465,12 @@
       "ag": 2.035307,
       "al": 2.102621,
       "last_close": 228.06,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:50.399373",
+      "rsi_bounce_last_price": 229.97999572753906
     },
     "INDORAMA": {
       "mcap_cr": 1970.0,
@@ -34826,7 +34856,12 @@
       "ag": 2.18246,
       "al": 2.503747,
       "last_close": 241.03,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:51.590169",
+      "rsi_bounce_last_price": 241.8800048828125
     },
     "KAPSTON": {
       "mcap_cr": 1641.0,
@@ -38029,7 +38064,12 @@
       "ag": 1.459219,
       "al": 2.49825,
       "last_close": 294.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:02:53.886188",
+      "rsi_bounce_last_price": 299.6000061035156
     },
     "VINDHYATEL": {
       "mcap_cr": 2999.0,
@@ -43137,10 +43177,14 @@
       "THOMASCOOK": {
         "price": 134.51,
         "at": "13:17"
+      },
+      "EMUDHRA": {
+        "price": 389.3,
+        "at": "13:32"
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-03",
