@@ -17914,7 +17914,12 @@
       "rsi_al": 10.986529,
       "rs_rank": 96.8,
       "session_date": "2026-12-03",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-03T08:16:53.741215",
+      "ema21_pullback_last_price": 1651.699951171875,
+      "ema21_sent": true
     },
     "QPOWER": {
       "sma50": 1496.19400390625,
@@ -33677,7 +33682,12 @@
       "ag": 4.322959,
       "al": 4.411323,
       "last_close": 789.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:17:28.275364",
+      "rsi_bounce_last_price": 795.0
     },
     "EMAMIPAP": {
       "mcap_cr": 675.0,
@@ -35629,7 +35639,12 @@
       "ag": 1.261499,
       "al": 1.569952,
       "last_close": 88.17,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:17:30.142087",
+      "rsi_bounce_last_price": 89.25
     },
     "MONTECARLO": {
       "mcap_cr": 996.0,
@@ -35853,7 +35868,12 @@
       "ag": 8.333795,
       "al": 10.830331,
       "last_close": 608.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:17:31.523091",
+      "rsi_bounce_last_price": 612.4500122070312
     },
     "NRL": {
       "mcap_cr": 1360.0,
@@ -36439,7 +36459,12 @@
       "ag": 3.939792,
       "al": 5.196497,
       "last_close": 402.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:17:32.439141",
+      "rsi_bounce_last_price": 404.3500061035156
     },
     "RACLGEAR": {
       "mcap_cr": 2074.0,
@@ -36645,7 +36670,12 @@
       "ag": 4.905921,
       "al": 6.682413,
       "last_close": 598.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T08:17:33.360353",
+      "rsi_bounce_last_price": 598.4500122070312
     },
     "RML": {
       "mcap_cr": 3372.0,
@@ -43184,7 +43214,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:32"
+    "last_check": "13:47"
   },
   "gapup_try": {
     "date": "2026-12-03",

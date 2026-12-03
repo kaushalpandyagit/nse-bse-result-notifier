@@ -2687,7 +2687,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 42.0,
     "ref_low": 35.31,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-03T08:16:05.700510",
+    "fno_low_breach_last_price": 34.5
   },
   "PALREDTEC": {
     "trigger_date": "2026-12-02",
