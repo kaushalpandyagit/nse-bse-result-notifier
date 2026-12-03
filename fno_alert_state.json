@@ -256,12 +256,10 @@
     "fno_high_breach_last_price": 1106.0
   },
   "PALASHSECU": {
-    "trigger_date": "2026-10-28",
-    "ref_high": 79.8,
-    "ref_low": 77.11,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-10-29T03:51:15.229847",
-    "fno_high_breach_last_price": 77.6500015258789
+    "trigger_date": "2026-12-03",
+    "ref_high": 81.99,
+    "ref_low": 78.64,
+    "status": "Active"
   },
   "ITCHOTELS": {
     "trigger_date": "2026-10-27",
@@ -746,16 +744,10 @@
     "fno_low_breach_last_price": 127.62999725341797
   },
   "VMSTMT": {
-    "trigger_date": "2026-11-03",
-    "ref_high": 43.99,
-    "ref_low": 42.46,
-    "status": "Breached High",
-    "session_date": "2026-11-04",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-11-04T03:46:18.656098",
-    "fno_high_breach_last_price": 42.86000061035156
+    "trigger_date": "2026-12-03",
+    "ref_high": 39.2,
+    "ref_low": 37.51,
+    "status": "Active"
   },
   "JYOTHYLAB": {
     "trigger_date": "2026-11-04",
@@ -1868,10 +1860,10 @@
     "fno_low_breach_last_price": 230.0
   },
   "BLUECLOUDS": {
-    "trigger_date": "2026-11-19",
-    "ref_high": 17.69,
-    "ref_low": 15.07,
-    "status": "Expired"
+    "trigger_date": "2026-12-03",
+    "ref_high": 17.43,
+    "ref_low": 15.1,
+    "status": "Active"
   },
   "KKCL": {
     "trigger_date": "2026-11-19",
@@ -2738,15 +2730,45 @@
     "status": "Active"
   },
   "INNOVANA": {
-    "trigger_date": "2026-12-02",
-    "ref_high": 287.0,
-    "ref_low": 270.3,
-    "status": "Breached Low",
-    "session_date": "2026-12-03",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-12-03T06:30:00.845172",
-    "fno_low_breach_last_price": 270.0
+    "trigger_date": "2026-12-03",
+    "ref_high": 279.9,
+    "ref_low": 267.35,
+    "status": "Active"
+  },
+  "ISHANCH": {
+    "trigger_date": "2026-12-03",
+    "ref_high": 38.44,
+    "ref_low": 33.75,
+    "status": "Active"
+  },
+  "RELIABLE": {
+    "trigger_date": "2026-12-03",
+    "ref_high": 128.0,
+    "ref_low": 115.2,
+    "status": "Active"
+  },
+  "GUJAPOLLO": {
+    "trigger_date": "2026-12-03",
+    "ref_high": 323.7,
+    "ref_low": 319.1,
+    "status": "Active"
+  },
+  "DOLLEX": {
+    "trigger_date": "2026-12-03",
+    "ref_high": 41.8,
+    "ref_low": 40.1,
+    "status": "Active"
+  },
+  "GENCON": {
+    "trigger_date": "2026-12-03",
+    "ref_high": 25.8,
+    "ref_low": 25.11,
+    "status": "Active"
+  },
+  "VITAL": {
+    "trigger_date": "2026-12-03",
+    "ref_high": 53.69,
+    "ref_low": 49.0,
+    "status": "Active"
   }
 }
