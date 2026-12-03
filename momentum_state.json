@@ -34417,7 +34417,12 @@
       "ag": 0.19841,
       "al": 0.334195,
       "last_close": 28.01,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T09:31:18.275464",
+      "rsi_bounce_last_price": 28.040000915527344
     },
     "IGPL": {
       "mcap_cr": 1632.0,
