@@ -969,7 +969,13 @@
     "price_change_pct": 2.46,
     "deliv_pct": 82.4,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-03T04:30:12.334803",
+    "em_low_breach_last_price": 77.4000015258789
   },
   "DHATRE": {
     "trigger_date": "2026-11-27",
@@ -1423,7 +1429,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 65.6,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-03",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-03T04:30:14.399969",
+    "em_high_breach_last_price": 436.3999938964844
   },
   "GATECHDVR": {
     "trigger_date": "2026-12-02",

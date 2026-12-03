@@ -34431,7 +34431,12 @@
       "ag": 0.33458,
       "al": 0.427644,
       "last_close": 75.49,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:31:40.560640",
+      "rsi_bounce_last_price": 75.5
     },
     "IOLCP": {
       "mcap_cr": 5128.0,
@@ -34633,7 +34638,12 @@
       "ag": 1.306237,
       "al": 1.475584,
       "last_close": 106.29,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:31:41.661922",
+      "rsi_bounce_last_price": 107.51000213623047
     },
     "JSWHL": {
       "mcap_cr": 12289.0,
@@ -34900,7 +34910,12 @@
       "ag": 4.437235,
       "al": 4.785017,
       "last_close": 438.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:31:43.013330",
+      "rsi_bounce_last_price": 446.70001220703125
     },
     "KOPRAN": {
       "mcap_cr": 1291.0,
@@ -36991,7 +37006,12 @@
       "ag": 0.71928,
       "al": 0.749142,
       "last_close": 51.14,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T04:31:45.440622",
+      "rsi_bounce_last_price": 51.970001220703125
     },
     "SHRINGARMS": {
       "mcap_cr": 2366.0,
