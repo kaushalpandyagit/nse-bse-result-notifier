@@ -33107,7 +33107,12 @@
       "ag": 16.148116,
       "al": 17.033781,
       "last_close": 1728.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-03T05:02:28.938825",
+      "rsi_bounce_last_price": 1733.0
     },
     "CANTABIL": {
       "mcap_cr": 2145.0,

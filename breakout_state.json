@@ -288,10 +288,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-02T07:03:08.354791",
-    "spread_last_price": 3.1038556546020812,
+    "spread_last_alert": "2026-12-03T05:02:46.660660",
+    "spread_last_price": 2.915082382762991,
     "session_date": "2026-12-03",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "arb_BALAMINES": {
     "spread_last_alert": "2026-12-02T07:17:22.008838",
@@ -1114,6 +1116,15 @@
     "day_low": 698.25,
     "baseline_rsi": 53.755674710780426,
     "mcap_cr": 28565.7462405,
+    "exchange": "NSE"
+  },
+  "HFCL": {
+    "result_date": "2026-12-03T00:00:00",
+    "filed_at": "2026-12-03T10:24:20",
+    "day_high": 180.39999389648438,
+    "day_low": 176.0,
+    "baseline_rsi": 38.01773207312127,
+    "mcap_cr": 27521.79291305382,
     "exchange": "NSE"
   }
 }
