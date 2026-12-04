@@ -2757,7 +2757,13 @@
     "trigger_date": "2026-12-03",
     "ref_high": 323.7,
     "ref_low": 319.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-04T04:01:22.892665",
+    "fno_low_breach_last_price": 318.0
   },
   "DOLLEX": {
     "trigger_date": "2026-12-03",
