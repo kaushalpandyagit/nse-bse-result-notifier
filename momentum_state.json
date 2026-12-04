@@ -166,7 +166,11 @@
       "rsi_al": 5.632088,
       "rs_rank": 95.9,
       "session_date": "2026-12-04",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-04T09:16:14.206543",
+      "rsi_high60_last_price": 1094.300048828125
     },
     "AAVAS": {
       "sma50": 1166.3179931640625,
@@ -1164,7 +1168,11 @@
       "rsi_al": 4.621175,
       "rs_rank": 93.7,
       "session_date": "2026-12-04",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-04T09:16:17.629292",
+      "rsi_high60_last_price": 850.5999755859375
     },
     "ALKYLAMINE": {
       "sma50": 1696.45400390625,
@@ -4085,7 +4093,11 @@
       "rsi_al": 31.739492,
       "rs_rank": 92.2,
       "session_date": "2026-12-04",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-04T09:16:26.729876",
+      "rsi_trendline_last_price": 2568.199951171875
     },
     "CASTROLIND": {
       "sma50": 193.75359954833985,
@@ -14008,7 +14020,11 @@
       "rsi_al": 1.999212,
       "rs_rank": 96.1,
       "session_date": "2026-12-04",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-04T09:16:53.731129",
+      "rsi_trendline_last_price": 231.60000610351562
     },
     "LTFOODS": {
       "sma50": 411.64799926757814,
@@ -29102,7 +29118,12 @@
       "rsi_ema_200": 50.4873,
       "ag": 4.467954,
       "al": 6.640571,
-      "last_close": 1307.6
+      "last_close": 1307.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:17:31.960101",
+      "rsi_bounce_last_price": 1308.0
     },
     "KPITTECH": {
       "mcap_cr": 14042.840427497766,
@@ -30684,7 +30705,12 @@
       "rsi_ema_200": 51.3524,
       "ag": 0.314609,
       "al": 0.367419,
-      "last_close": 43.99
+      "last_close": 43.99,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:17:33.481068",
+      "rsi_bounce_last_price": 45.189998626708984
     },
     "SAILIFE": {
       "mcap_cr": 39169.3451946,
@@ -33894,7 +33920,12 @@
       "ag": 2.11199,
       "al": 2.333807,
       "last_close": 355.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:17:35.381573",
+      "rsi_bounce_last_price": 358.29998779296875
     },
     "GFLLIMITED": {
       "mcap_cr": 679.0,
@@ -34982,7 +35013,12 @@
       "ag": 1.913733,
       "al": 3.331262,
       "last_close": 152.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:17:37.059706",
+      "rsi_bounce_last_price": 153.88999938964844
     },
     "PARAGMILK": {
       "mcap_cr": 4497.0,
@@ -37001,7 +37037,8 @@
     "TRITURBINE": "2026-12-03",
     "DCXINDIA": "2026-12-03",
     "INDOSTAR": "2026-12-03",
-    "SUMICHEM": "2026-12-03"
+    "SUMICHEM": "2026-12-03",
+    "SPMLINFRA": "2026-12-04"
   },
   "early_universe": {
     "ABFRL": {
@@ -38135,31 +38172,34 @@
     "METROPOLIS": "2026-12-02",
     "AUROPHARMA": "2026-12-03",
     "UNOMINDA": "2026-12-03",
-    "KAPSTON": "2026-12-03"
+    "KAPSTON": "2026-12-03",
+    "PETRONET": "2026-12-04",
+    "RBLBANK": "2026-12-04",
+    "GROWW": "2026-12-04"
   },
   "tight_scan": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "at": "14:47",
-    "set_up": 133,
-    "priced": 125,
+    "set_up": 110,
+    "priced": 105,
     "src": "yahoo",
     "hits": 3
   },
   "early_scan": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "at": "14:47",
-    "set_up": 18,
-    "priced": 11,
+    "set_up": 8,
+    "priced": 6,
     "src": "yahoo",
-    "hits": 1
+    "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "at": "14:47",
-    "set_up": 184,
-    "priced": 164,
+    "set_up": 96,
+    "priced": 83,
     "src": "yahoo",
-    "hits": 8
+    "hits": 1
   },
   "last_sector_report_date": "2026-12-04",
   "ipo_watch": {
@@ -38213,7 +38253,7 @@
         "at": "13:32"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {

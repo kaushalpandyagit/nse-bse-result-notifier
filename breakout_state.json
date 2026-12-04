@@ -91,11 +91,12 @@
   "custom_alert_HINDWAREAP_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T03:45:59.928317",
-    "custom_last_price": 176.44000244140625,
+    "custom_last_alert": "2026-12-04T09:15:54.650409",
+    "custom_last_price": 178.4199981689453,
     "session_date": "2026-12-04",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_KAYNES_rsi": {
