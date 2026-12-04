@@ -31227,7 +31227,12 @@
       "rsi_ema_200": 51.1688,
       "ag": 5.573037,
       "al": 7.719002,
-      "last_close": 1021.7
+      "last_close": 1021.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T06:17:27.602540",
+      "rsi_bounce_last_price": 1028.800048828125
     },
     "SUNFLAG": {
       "mcap_cr": 7027.657594754443,
@@ -38098,7 +38103,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:18"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-04",
