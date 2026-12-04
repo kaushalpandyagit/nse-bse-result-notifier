@@ -14175,7 +14175,12 @@
       "rsi_al": 21.475926,
       "rs_rank": 91.8,
       "session_date": "2026-12-04",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-04T07:30:42.978708",
+      "ema21_pullback_last_price": 2340.5,
+      "ema21_sent": true
     },
     "LXCHEM": {
       "sma50": 165.67400115966797,
@@ -28648,7 +28653,12 @@
       "rsi_ema_200": 51.6135,
       "ag": 1.270179,
       "al": 2.017917,
-      "last_close": 123.64
+      "last_close": 123.64,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T07:31:24.748947",
+      "rsi_bounce_last_price": 126.83000183105469
     },
     "JAYNECOIND": {
       "mcap_cr": 9068.15254145097,
