@@ -11124,7 +11124,11 @@
       "rsi_al": 16.206343,
       "rs_rank": 93.9,
       "session_date": "2026-12-04",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-04T07:01:58.780186",
+      "zanger_last_price": 2350.39990234375
     },
     "INOXWIND": {
       "sma50": 63.31179985046387,
@@ -16569,10 +16573,13 @@
       "rs_rank": 97.2,
       "session_date": "2026-12-04",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "zanger_last_alert": "2026-12-04T04:02:20.889570",
-      "zanger_last_price": 1520.800048828125
+      "zanger_last_price": 1520.800048828125,
+      "vol_breakout_last_alert": "2026-12-04T07:02:14.159373",
+      "vol_breakout_last_price": 1540.5
     },
     "PARKHOSPS": {
       "sma50": 248.744599609375,
@@ -30091,7 +30098,12 @@
       "rsi_ema_200": 52.9434,
       "ag": 7.438914,
       "al": 8.392072,
-      "last_close": 1131.0
+      "last_close": 1131.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T07:02:47.894854",
+      "rsi_bounce_last_price": 1171.5999755859375
     },
     "PNCINFRA": {
       "mcap_cr": 2962.5143635384943,

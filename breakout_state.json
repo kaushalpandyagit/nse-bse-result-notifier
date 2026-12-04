@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T03:45:55.137008",
-    "custom_last_price": 99.9000015258789,
+    "custom_last_alert": "2026-12-04T07:01:03.838785",
+    "custom_last_price": 101.55000305175781,
     "session_date": "2026-12-04",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -289,11 +290,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-04T04:03:18.259808",
-    "spread_last_price": 3.939393939393939,
+    "spread_last_alert": "2026-12-04T07:02:55.987804",
+    "spread_last_price": 3.4245669865263526,
     "session_date": "2026-12-04",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALAMINES": {
@@ -410,11 +412,12 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-12-04T06:02:49.182389",
-    "spread_last_price": 2.793792927608786,
+    "spread_last_alert": "2026-12-04T07:03:15.177426",
+    "spread_last_price": 3.482144219534738,
     "session_date": "2026-12-04",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AVL": {
