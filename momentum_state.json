@@ -34918,7 +34918,12 @@
       "ag": 0.301475,
       "al": 0.264964,
       "last_close": 26.34,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T08:02:46.208786",
+      "rsi_bounce_last_price": 26.479999542236328
     },
     "MVGJL": {
       "mcap_cr": 750.0,
@@ -38157,10 +38162,14 @@
       "SAMMAANCAP": {
         "price": 121.76,
         "at": "10:18"
+      },
+      "SPMLINFRA": {
+        "price": 136.24,
+        "at": "13:32"
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-04",
