@@ -32826,7 +32826,12 @@
       "ag": 0.662603,
       "al": 0.750788,
       "last_close": 104.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:31:39.527342",
+      "rsi_bounce_last_price": 104.98999786376953
     },
     "BGRENERGY": {
       "mcap_cr": 2090.0,
@@ -33490,7 +33495,12 @@
       "ag": 0.683894,
       "al": 0.902536,
       "last_close": 110.84,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:31:41.379531",
+      "rsi_bounce_last_price": 111.36000061035156
     },
     "EMKAY": {
       "mcap_cr": 730.0,
