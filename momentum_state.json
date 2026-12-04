@@ -27135,7 +27135,12 @@
       "rsi_ema_200": 47.0565,
       "ag": 1.770478,
       "al": 2.995578,
-      "last_close": 290.0
+      "last_close": 290.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:47:21.054773",
+      "rsi_bounce_last_price": 299.1499938964844
     },
     "CUB": {
       "mcap_cr": 21936.028822451462,
@@ -32476,7 +32481,12 @@
       "ag": 0.158156,
       "al": 0.172318,
       "last_close": 201.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:47:23.463756",
+      "rsi_bounce_last_price": 201.4199981689453
     },
     "AGARWALEYE": {
       "mcap_cr": 18291.0,
@@ -33325,7 +33335,12 @@
       "ag": 1.510896,
       "al": 1.46137,
       "last_close": 226.98,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:47:24.641555",
+      "rsi_bounce_last_price": 228.5
     },
     "CYIENTDLM": {
       "mcap_cr": 6835.0,
