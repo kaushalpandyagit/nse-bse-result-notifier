@@ -15787,7 +15787,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 155.733484,
       "rsi_al": 102.498278,
-      "rs_rank": 86.1
+      "rs_rank": 86.1,
+      "session_date": "2026-12-04",
+      "alert_slots": [
+        "H1"
+      ],
+      "vcp_breakout_last_alert": "2026-12-04T04:16:54.987140",
+      "vcp_breakout_last_price": 21960.0,
+      "vcp_sent": true
     },
     "NEWGEN": {
       "sma50": 453.1789996337891,
@@ -29084,7 +29091,12 @@
       "rsi_ema_200": 51.294,
       "ag": 3.453822,
       "al": 2.996298,
-      "last_close": 412.55
+      "last_close": 412.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:17:29.443072",
+      "rsi_bounce_last_price": 415.70001220703125
     },
     "KRN": {
       "mcap_cr": 6852.521447099243,
@@ -32931,7 +32943,12 @@
       "ag": 2.040519,
       "al": 2.359872,
       "last_close": 145.53,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:17:32.177181",
+      "rsi_bounce_last_price": 148.69000244140625
     },
     "BODALCHEM": {
       "mcap_cr": 1740.0,
@@ -33071,7 +33088,12 @@
       "ag": 0.138346,
       "al": 0.230229,
       "last_close": 27.67,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:17:33.176807",
+      "rsi_bounce_last_price": 27.709999084472656
     },
     "CONSOFINVT": {
       "mcap_cr": 1036.0,
@@ -34259,7 +34281,12 @@
       "ag": 0.310682,
       "al": 0.437098,
       "last_close": 74.93,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:17:35.127583",
+      "rsi_bounce_last_price": 75.29000091552734
     },
     "IOLCP": {
       "mcap_cr": 5128.0,
@@ -34974,7 +35001,12 @@
       "ag": 0.952211,
       "al": 1.154285,
       "last_close": 122.83,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:17:36.643092",
+      "rsi_bounce_last_price": 124.5
     },
     "VSSL": {
       "mcap_cr": 3677.0,
@@ -35058,7 +35090,12 @@
       "ag": 0.378312,
       "al": 0.502231,
       "last_close": 55.98,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:17:37.636062",
+      "rsi_bounce_last_price": 56.380001068115234
     },
     "YUKEN": {
       "mcap_cr": 1364.0,
