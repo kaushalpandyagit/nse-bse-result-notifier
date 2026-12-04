@@ -32916,7 +32916,12 @@
       "ag": 7.568911,
       "al": 7.886862,
       "last_close": 647.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T05:31:27.010333",
+      "rsi_bounce_last_price": 649.5
     },
     "BLKASHYAP": {
       "mcap_cr": 1198.0,
@@ -33347,7 +33352,12 @@
       "ag": 4.174034,
       "al": 5.622052,
       "last_close": 488.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T05:31:28.375944",
+      "rsi_bounce_last_price": 499.0
     },
     "DIFFNKG": {
       "mcap_cr": 1666.0,
@@ -33674,7 +33684,12 @@
       "ag": 0.422791,
       "al": 0.638763,
       "last_close": 62.11,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T05:31:29.606081",
+      "rsi_bounce_last_price": 62.70000076293945
     },
     "FMGOETZE": {
       "mcap_cr": 2400.0,
@@ -38068,7 +38083,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "11:01"
   },
   "gapup_try": {
     "date": "2026-12-04",
