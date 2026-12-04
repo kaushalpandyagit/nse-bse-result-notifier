@@ -68,10 +68,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-02T08:29:49.184766",
-    "custom_last_price": 114.30999755859375,
+    "custom_last_alert": "2026-12-04T05:01:06.818367",
+    "custom_last_price": 115.98999786376953,
     "session_date": "2026-12-04",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_GPIL_news": {
     "alerted": false,
@@ -124,10 +126,12 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-03T04:29:51.896128",
-    "custom_last_price": 180.10000610351562,
+    "custom_last_alert": "2026-12-04T05:01:09.479679",
+    "custom_last_price": 182.5,
     "session_date": "2026-12-04",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
     "alerted": false,

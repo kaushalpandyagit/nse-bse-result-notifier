@@ -2775,7 +2775,13 @@
     "trigger_date": "2026-12-03",
     "ref_high": 41.8,
     "ref_low": 40.1,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-04T05:01:26.769092",
+    "fno_high_breach_last_price": 41.81999969482422
   },
   "GENCON": {
     "trigger_date": "2026-12-03",

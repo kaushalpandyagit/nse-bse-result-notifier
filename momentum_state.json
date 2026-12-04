@@ -26806,7 +26806,12 @@
       "rsi_ema_200": 48.7795,
       "ag": 0.237998,
       "al": 0.217905,
-      "last_close": 32.46
+      "last_close": 32.46,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T05:02:57.594569",
+      "rsi_bounce_last_price": 32.81999969482422
     },
     "CENTUM": {
       "mcap_cr": 6183.400426919824,
@@ -38058,7 +38063,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-04",
