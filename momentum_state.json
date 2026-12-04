@@ -30879,7 +30879,12 @@
       "rsi_ema_200": 50.691,
       "ag": 1.316899,
       "al": 1.816626,
-      "last_close": 172.88
+      "last_close": 172.88,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T05:17:37.706531",
+      "rsi_bounce_last_price": 173.36000061035156
     },
     "SHILCTECH": {
       "mcap_cr": 3680.6556018603515,

@@ -2745,7 +2745,13 @@
     "trigger_date": "2026-12-03",
     "ref_high": 279.9,
     "ref_low": 267.35,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-04T05:16:14.548928",
+    "fno_low_breach_last_price": 266.0
   },
   "ISHANCH": {
     "trigger_date": "2026-12-03",
