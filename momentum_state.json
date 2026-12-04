@@ -32036,7 +32036,12 @@
       "rsi_ema_200": 45.8649,
       "ag": 0.696212,
       "al": 0.819442,
-      "last_close": 134.56
+      "last_close": 134.56,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:48:11.827666",
+      "rsi_bounce_last_price": 135.3699951171875
     },
     "WEBELSOLAR": {
       "mcap_cr": 2870.6889828865587,
@@ -32967,7 +32972,12 @@
       "ag": 2.170407,
       "al": 3.152273,
       "last_close": 138.63,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:48:13.892634",
+      "rsi_bounce_last_price": 142.60000610351562
     },
     "BOROLTD": {
       "mcap_cr": 3747.0,
@@ -34277,7 +34287,12 @@
       "ag": 3.292996,
       "al": 4.615332,
       "last_close": 320.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T04:48:15.928190",
+      "rsi_bounce_last_price": 325.70001220703125
     },
     "INTLCONV": {
       "mcap_cr": 480.0,
@@ -38036,9 +38051,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-04",
-    "sent": {},
+    "sent": {
+      "SAMMAANCAP": {
+        "price": 121.76,
+        "at": "10:18"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-12-04",

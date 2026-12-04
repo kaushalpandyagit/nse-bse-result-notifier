@@ -2781,7 +2781,13 @@
     "trigger_date": "2026-12-03",
     "ref_high": 25.8,
     "ref_low": 25.11,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-04T04:46:21.708263",
+    "fno_low_breach_last_price": 25.020000457763672
   },
   "VITAL": {
     "trigger_date": "2026-12-03",

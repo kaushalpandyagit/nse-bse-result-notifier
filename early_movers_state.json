@@ -1421,7 +1421,13 @@
     "price_change_pct": 2.43,
     "deliv_pct": 73.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-04T04:46:25.960896",
+    "em_low_breach_last_price": 3635.0
   },
   "STERTOOLS": {
     "trigger_date": "2026-12-03",
