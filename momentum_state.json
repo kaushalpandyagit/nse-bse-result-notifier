@@ -26316,7 +26316,12 @@
       "rsi_ema_200": 52.2951,
       "ag": 19.960858,
       "al": 20.158343,
-      "last_close": 1893.7
+      "last_close": 1893.7,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:02:44.528169",
+      "rsi_bounce_last_price": 1896.0
     },
     "AZAD": {
       "mcap_cr": 16381.15911195,
@@ -29715,7 +29720,12 @@
       "rsi_ema_200": 43.507,
       "ag": 0.182645,
       "al": 0.265892,
-      "last_close": 24.42
+      "last_close": 24.42,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:02:46.533311",
+      "rsi_bounce_last_price": 24.780000686645508
     },
     "NEULANDLAB": {
       "mcap_cr": 27776.709685,
@@ -34043,7 +34053,12 @@
       "ag": 1.309297,
       "al": 2.181968,
       "last_close": 263.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T09:02:48.810839",
+      "rsi_bounce_last_price": 265.75
     },
     "GTPL": {
       "mcap_cr": 593.0,
