@@ -2079,7 +2079,7 @@
     "trigger_date": "2026-11-24",
     "ref_high": 175.0,
     "ref_low": 161.5,
-    "status": "Active"
+    "status": "Expired"
   },
   "DJML": {
     "trigger_date": "2026-11-24",
@@ -2307,7 +2307,13 @@
     "trigger_date": "2026-11-26",
     "ref_high": 66.5,
     "ref_low": 64.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-04T03:46:13.420753",
+    "fno_low_breach_last_price": 63.70000076293945
   },
   "GMBREW": {
     "trigger_date": "2026-11-26",
