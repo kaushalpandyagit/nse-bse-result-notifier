@@ -128,11 +128,12 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T05:01:09.479679",
-    "custom_last_price": 182.5,
+    "custom_last_alert": "2026-12-04T08:46:03.343309",
+    "custom_last_price": 179.0,
     "session_date": "2026-12-04",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
@@ -477,11 +478,11 @@
     ]
   },
   "arb_TATAINVEST": {
-    "spread_last_alert": "2026-12-01T04:17:50.893036",
-    "spread_last_price": 2.5839412846129926,
-    "session_date": "2026-12-01",
+    "spread_last_alert": "2026-12-04T08:47:25.358586",
+    "spread_last_price": 2.9140282773533253,
+    "session_date": "2026-12-04",
     "alert_slots": [
-      "H1"
+      "H2"
     ]
   },
   "custom_alert_BSE:DESCO_price": {

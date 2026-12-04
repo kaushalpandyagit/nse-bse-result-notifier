@@ -14622,7 +14622,12 @@
       "rsi_al": 1.184328,
       "rs_rank": 98.1,
       "session_date": "2026-12-04",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-04T08:46:48.446564",
+      "ema21_pullback_last_price": 194.64999389648438,
+      "ema21_sent": true
     },
     "MEDPLUS": {
       "sma50": 619.7930041503906,
@@ -33640,7 +33645,12 @@
       "ag": 0.491079,
       "al": 0.529871,
       "last_close": 42.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T08:47:17.338050",
+      "rsi_bounce_last_price": 42.650001525878906
     },
     "ESCONET": {
       "mcap_cr": 450.0,
@@ -34512,7 +34522,12 @@
       "ag": 4.063924,
       "al": 7.371253,
       "last_close": 507.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T08:47:18.620077",
+      "rsi_bounce_last_price": 519.0999755859375
     },
     "KAMATHOTEL": {
       "mcap_cr": 664.0,
@@ -38184,7 +38199,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-04",
