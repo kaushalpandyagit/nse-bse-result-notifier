@@ -29218,7 +29218,12 @@
       "rsi_ema_200": 50.9392,
       "ag": 0.753678,
       "al": 0.961772,
-      "last_close": 81.66
+      "last_close": 81.66,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T06:31:12.482433",
+      "rsi_bounce_last_price": 82.27999877929688
     },
     "LLOYDSENT": {
       "mcap_cr": 9022.745013175403,
@@ -33274,7 +33279,12 @@
       "ag": 1.247936,
       "al": 1.182364,
       "last_close": 145.07,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T06:31:14.631689",
+      "rsi_bounce_last_price": 145.97000122070312
     },
     "DBOL": {
       "mcap_cr": 1076.0,

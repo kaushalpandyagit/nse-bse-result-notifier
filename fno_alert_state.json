@@ -2403,7 +2403,13 @@
     "trigger_date": "2026-11-27",
     "ref_high": 168.18,
     "ref_low": 157.5,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-04T06:29:53.744532",
+    "fno_low_breach_last_price": 157.35000610351562
   },
   "SHERVANI": {
     "trigger_date": "2026-11-27",
