@@ -30715,7 +30715,12 @@
       "rsi_ema_200": 48.8002,
       "ag": 1.868074,
       "al": 2.143461,
-      "last_close": 201.2
+      "last_close": 201.2,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T06:48:08.306945",
+      "rsi_bounce_last_price": 203.0800018310547
     },
     "SARDAEN": {
       "mcap_cr": 16320.538304973541,
@@ -33457,7 +33462,12 @@
       "ag": 21.174897,
       "al": 25.233294,
       "last_close": 1843.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T06:48:09.980731",
+      "rsi_bounce_last_price": 1847.5
     },
     "DVL": {
       "mcap_cr": 1017.0,
@@ -38113,7 +38123,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:18"
   },
   "gapup_try": {
     "date": "2026-12-04",
