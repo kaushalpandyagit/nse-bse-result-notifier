@@ -2418,16 +2418,10 @@
     "fno_low_breach_last_price": 157.35000610351562
   },
   "SHERVANI": {
-    "trigger_date": "2026-11-27",
-    "ref_high": 330.0,
-    "ref_low": 310.0,
-    "status": "Breached Low",
-    "session_date": "2026-11-30",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-30T06:46:13.490041",
-    "fno_low_breach_last_price": 291.6000061035156
+    "trigger_date": "2026-12-04",
+    "ref_high": 361.5,
+    "ref_low": 308.4,
+    "status": "Active"
   },
   "TREEHOUSE": {
     "trigger_date": "2026-11-27",
@@ -2817,6 +2811,60 @@
     "trigger_date": "2026-12-03",
     "ref_high": 53.69,
     "ref_low": 49.0,
+    "status": "Active"
+  },
+  "SRGHFL": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 103.1,
+    "ref_low": 98.15,
+    "status": "Active"
+  },
+  "SIMPLXREA": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 113.49,
+    "ref_low": 112.36,
+    "status": "Active"
+  },
+  "BEEKAY": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 395.05,
+    "ref_low": 386.9,
+    "status": "Active"
+  },
+  "ASIANTILES": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 45.42,
+    "ref_low": 39.0,
+    "status": "Active"
+  },
+  "MUFIN": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 136.0,
+    "ref_low": 123.33,
+    "status": "Active"
+  },
+  "GREENPLY": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 269.75,
+    "ref_low": 259.4,
+    "status": "Active"
+  },
+  "BENGALASM": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 5712.0,
+    "ref_low": 5603.5,
+    "status": "Active"
+  },
+  "MAGNUM": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 18.8,
+    "ref_low": 18.22,
+    "status": "Active"
+  },
+  "SECURKLOUD": {
+    "trigger_date": "2026-12-04",
+    "ref_high": 11.49,
+    "ref_low": 10.2,
     "status": "Active"
   }
 }
