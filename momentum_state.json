@@ -32481,7 +32481,12 @@
       "ag": 3.309115,
       "al": 5.252993,
       "last_close": 745.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T06:02:45.818651",
+      "rsi_bounce_last_price": 748.4500122070312
     },
     "ALICON": {
       "mcap_cr": 1649.0,

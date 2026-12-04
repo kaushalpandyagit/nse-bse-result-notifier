@@ -1319,7 +1319,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 80.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-04",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-04T06:01:26.267351",
+    "em_low_breach_last_price": 4536.5
   },
   "SONATSOFTW": {
     "trigger_date": "2026-12-02",
