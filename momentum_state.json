@@ -28710,7 +28710,12 @@
       "rsi_ema_200": 48.9901,
       "ag": 2.697773,
       "al": 3.474682,
-      "last_close": 354.2
+      "last_close": 354.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T08:17:25.951576",
+      "rsi_bounce_last_price": 354.3500061035156
     },
     "JKTYRE": {
       "mcap_cr": 10836.802542532047,
@@ -34178,7 +34183,12 @@
       "ag": 2.047948,
       "al": 1.745914,
       "last_close": 224.76,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T08:17:28.466401",
+      "rsi_bounce_last_price": 225.17999267578125
     },
     "HILINFRA": {
       "mcap_cr": 631.0,
@@ -38169,7 +38179,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:32"
+    "last_check": "13:47"
   },
   "gapup_try": {
     "date": "2026-12-04",
