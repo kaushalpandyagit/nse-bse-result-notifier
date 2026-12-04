@@ -33785,7 +33785,12 @@
       "ag": 2.931161,
       "al": 3.461971,
       "last_close": 432.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-04T08:31:18.123981",
+      "rsi_bounce_last_price": 437.75
     },
     "FROG": {
       "mcap_cr": 461.0,
