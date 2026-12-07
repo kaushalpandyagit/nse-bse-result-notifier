@@ -1257,7 +1257,13 @@
     "price_change_pct": 2.43,
     "deliv_pct": 90.3,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-07T05:16:11.491147",
+    "em_low_breach_last_price": 22.0
   },
   "TECHNVISN": {
     "trigger_date": "2026-12-03",

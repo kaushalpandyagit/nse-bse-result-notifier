@@ -32762,7 +32762,12 @@
       "ag": 4.132891,
       "al": 3.904486,
       "last_close": 209.59,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:17:15.633019",
+      "rsi_bounce_last_price": 218.0
     },
     "AMRUTANJAN": {
       "mcap_cr": 1610.0,
@@ -37305,7 +37310,12 @@
       "ag": 1.139952,
       "al": 1.70077,
       "last_close": 117.09,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:17:19.569405",
+      "rsi_bounce_last_price": 117.4800033569336
     },
     "STEELCAS": {
       "mcap_cr": 3644.0,
@@ -37981,7 +37991,12 @@
       "ag": 1.023202,
       "al": 1.199968,
       "last_close": 137.99,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:17:20.833062",
+      "rsi_bounce_last_price": 139.19000244140625
     },
     "VIDHIING": {
       "mcap_cr": 1484.0,
@@ -38197,7 +38212,12 @@
       "ag": 10.549386,
       "al": 12.229601,
       "last_close": 1046.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:17:21.941836",
+      "rsi_bounce_last_price": 1053.9000244140625
     },
     "ZIMLAB": {
       "mcap_cr": 831.0,
@@ -42479,10 +42499,14 @@
       "JWL": {
         "price": 209.31,
         "at": "10:18"
+      },
+      "VESUVIUS": {
+        "price": 369.8,
+        "at": "10:47"
       }
     },
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-07",
