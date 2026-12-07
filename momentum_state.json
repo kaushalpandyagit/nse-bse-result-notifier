@@ -1166,7 +1166,11 @@
       "rsi_al": 4.291091,
       "rs_rank": 94.0,
       "session_date": "2026-12-07",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-07T08:46:16.090125",
+      "zanger_last_price": 866.0
     },
     "ALKYLAMINE": {
       "sma50": 1682.6860034179688,
@@ -42682,7 +42686,7 @@
       }
     },
     "followup": false,
-    "last_check": "14:01"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-07",
