@@ -14172,7 +14172,12 @@
       "rsi_al": 23.13332,
       "rs_rank": 91.4,
       "session_date": "2026-12-07",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-07T04:30:50.120031",
+      "ema21_pullback_last_price": 2343.60009765625,
+      "ema21_sent": true
     },
     "LXCHEM": {
       "sma50": 165.1230014038086,
@@ -27913,7 +27918,12 @@
       "rsi_ema_200": 46.3325,
       "ag": 0.409416,
       "al": 0.760218,
-      "last_close": 86.37
+      "last_close": 86.37,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:35.940483",
+      "rsi_bounce_last_price": 89.45999908447266
     },
     "GNFC": {
       "mcap_cr": 6516.81929105,
@@ -29038,7 +29048,12 @@
       "rsi_ema_200": 46.255,
       "ag": 33.073685,
       "al": 51.27818,
-      "last_close": 2747.0
+      "last_close": 2747.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:37.464415",
+      "rsi_bounce_last_price": 2750.0
     },
     "KEC": {
       "mcap_cr": 7607.995675048828,
@@ -30015,7 +30030,12 @@
       "rsi_ema_200": 54.8126,
       "ag": 0.34107,
       "al": 0.569721,
-      "last_close": 72.38
+      "last_close": 72.38,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:38.903102",
+      "rsi_bounce_last_price": 72.5
     },
     "PARADEEP": {
       "mcap_cr": 14577.708242160033,
@@ -31065,7 +31085,12 @@
       "rsi_ema_200": 52.9403,
       "ag": 28.525421,
       "al": 34.369419,
-      "last_close": 4216.5
+      "last_close": 4216.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:40.197793",
+      "rsi_bounce_last_price": 4223.5
     },
     "SHYAMMETL": {
       "mcap_cr": 37654.40473706822,
@@ -31390,7 +31415,12 @@
       "rsi_ema_200": 50.5327,
       "ag": 7.279792,
       "al": 6.753644,
-      "last_close": 645.1
+      "last_close": 645.1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:41.436302",
+      "rsi_bounce_last_price": 660.2999877929688
     },
     "SUPREMEIND": {
       "mcap_cr": 39959.59680656689,
@@ -33054,7 +33084,12 @@
       "ag": 5.603779,
       "al": 6.126418,
       "last_close": 343.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:43.272333",
+      "rsi_bounce_last_price": 347.04998779296875
     },
     "BIL": {
       "mcap_cr": 1405.0,
@@ -33484,7 +33519,12 @@
       "ag": 0.354159,
       "al": 0.338332,
       "last_close": 42.97,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:44.477665",
+      "rsi_bounce_last_price": 43.33000183105469
     },
     "DHAMPURSUG": {
       "mcap_cr": 1274.0,
@@ -36491,7 +36531,12 @@
       "ag": 1.702438,
       "al": 2.391417,
       "last_close": 157.88,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:47.620014",
+      "rsi_bounce_last_price": 161.5
     },
     "REGAAL": {
       "mcap_cr": 961.0,
@@ -37052,7 +37097,12 @@
       "ag": 5.116057,
       "al": 4.235848,
       "last_close": 451.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:49.169373",
+      "rsi_bounce_last_price": 454.0
     },
     "SIMPLEXINF": {
       "mcap_cr": 2371.0,
@@ -37684,7 +37734,12 @@
       "ag": 3.478184,
       "al": 4.213074,
       "last_close": 481.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:51.244633",
+      "rsi_bounce_last_price": 481.95001220703125
     },
     "UNIECOM": {
       "mcap_cr": 956.0,
@@ -37872,7 +37927,12 @@
       "ag": 28.573196,
       "al": 27.63824,
       "last_close": 3561.3999,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:31:52.566146",
+      "rsi_bounce_last_price": 3642.199951171875
     },
     "VHLTD": {
       "mcap_cr": 1049.0,
@@ -40644,17 +40704,17 @@
       "lo_date": "2026-10-26",
       "hi": 93.88,
       "hi_date": "2025-11-17",
-      "b": 62.62,
-      "b_date": "2026-11-11",
-      "hl": 58.0,
-      "hl_date": "2026-11-25",
-      "hl_age": 8,
-      "prev_high": 58.8,
-      "prev_close": 58.29,
-      "tv20_lakh": 113.9,
-      "rsi_low": 21.5,
-      "os35": 15,
-      "os35_wave": 41,
+      "b": 447.0,
+      "b_date": "2026-11-26",
+      "hl": 414.3,
+      "hl_date": "2026-12-01",
+      "hl_age": 4,
+      "prev_high": 421.0,
+      "prev_close": 418.95,
+      "tv20_lakh": 280.5,
+      "rsi_low": 21.1,
+      "os35": 23,
+      "os35_wave": 54,
       "x": 1
     },
     "SPMLINFRA": {
@@ -40673,42 +40733,6 @@
       "rsi_low": 22.5,
       "os35": 31,
       "os35_wave": 58,
-      "x": 1
-    },
-    "SHAH": {
-      "lo": 2.2,
-      "lo_date": "2026-10-30",
-      "hi": 5.88,
-      "hi_date": "2026-05-07",
-      "b": 3.01,
-      "b_date": "2026-11-05",
-      "hl": 2.51,
-      "hl_date": "2026-12-03",
-      "hl_age": 2,
-      "prev_high": 2.7,
-      "prev_close": 2.6,
-      "tv20_lakh": 27.0,
-      "rsi_low": 27.7,
-      "os35": 13,
-      "os35_wave": 45,
-      "x": 1
-    },
-    "SPIC": {
-      "lo": 53.83,
-      "lo_date": "2026-10-26",
-      "hi": 93.88,
-      "hi_date": "2025-11-17",
-      "b": 447.0,
-      "b_date": "2026-11-26",
-      "hl": 414.3,
-      "hl_date": "2026-12-01",
-      "hl_age": 4,
-      "prev_high": 421.0,
-      "prev_close": 418.95,
-      "tv20_lakh": 280.5,
-      "rsi_low": 21.1,
-      "os35": 23,
-      "os35_wave": 54,
       "x": 1
     },
     "STARCEMENT": {
