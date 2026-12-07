@@ -25359,7 +25359,12 @@
       "rsi_al": 5.02546,
       "rs_rank": 92.2,
       "session_date": "2026-12-07",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-07T06:31:12.388263",
+      "ema21_pullback_last_price": 1095.5,
+      "ema21_sent": true
     },
     "ZAGGLE": {
       "sma50": 164.6816000366211,
@@ -26372,7 +26377,12 @@
       "rsi_ema_200": 44.0756,
       "ag": 0.873748,
       "al": 1.173412,
-      "last_close": 165.47
+      "last_close": 165.47,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:31:26.288384",
+      "rsi_bounce_last_price": 166.1300048828125
     },
     "AXISCADES": {
       "mcap_cr": 8075.9651232,
@@ -31206,7 +31216,12 @@
       "rsi_ema_200": 57.6636,
       "ag": 14.222854,
       "al": 15.291726,
-      "last_close": 893.45
+      "last_close": 893.45,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:31:29.321047",
+      "rsi_bounce_last_price": 929.25
     },
     "SMLMAH": {
       "mcap_cr": 7188.2833725,
@@ -31271,7 +31286,12 @@
       "rsi_ema_200": 48.5343,
       "ag": 1.396879,
       "al": 2.049337,
-      "last_close": 180.01
+      "last_close": 180.01,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:31:30.529908",
+      "rsi_bounce_last_price": 183.41000366210938
     },
     "SPLPETRO": {
       "mcap_cr": 12843.2236586,
@@ -33635,7 +33655,12 @@
       "ag": 1.79836,
       "al": 2.213711,
       "last_close": 401.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:31:32.493854",
+      "rsi_bounce_last_price": 402.25
     },
     "DODLA": {
       "mcap_cr": 6348.0,
@@ -35903,7 +35928,12 @@
       "ag": 23.276837,
       "al": 31.735046,
       "last_close": 2686.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:31:35.263881",
+      "rsi_bounce_last_price": 2786.89990234375
     },
     "NINSYS": {
       "mcap_cr": 2033.0,
@@ -37262,7 +37292,12 @@
       "ag": 5.582316,
       "al": 7.703847,
       "last_close": 613.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:31:37.366340",
+      "rsi_bounce_last_price": 628.4000244140625
     },
     "SOUTHWEST": {
       "mcap_cr": 521.0,
