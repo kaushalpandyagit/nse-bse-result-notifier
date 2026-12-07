@@ -33498,7 +33498,12 @@
       "ag": 1.383681,
       "al": 1.28863,
       "last_close": 227.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T08:31:09.232841",
+      "rsi_bounce_last_price": 230.0
     },
     "CYIENTDLM": {
       "mcap_cr": 6835.0,
@@ -34338,7 +34343,12 @@
       "ag": 3.193908,
       "al": 4.686721,
       "last_close": 337.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T08:31:10.595185",
+      "rsi_bounce_last_price": 339.70001220703125
     },
     "GULFOILLUB": {
       "mcap_cr": 5695.0,
@@ -42672,7 +42682,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:33"
+    "last_check": "14:01"
   },
   "gapup_try": {
     "date": "2026-12-07",
