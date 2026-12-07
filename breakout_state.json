@@ -112,7 +112,7 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T03:46:05.210484",
+    "custom_last_alert": "2026-12-07T04:04:25.331007",
     "custom_last_price": 57.880001068115234,
     "session_date": "2026-12-07",
     "alert_slots": [
@@ -160,7 +160,7 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T03:46:10.281408",
+    "custom_last_alert": "2026-12-07T04:04:30.935054",
     "custom_last_price": 98.3499984741211,
     "session_date": "2026-12-07",
     "alert_slots": [
@@ -1083,10 +1083,10 @@
   "AJMERA": {
     "result_date": "2026-12-07T00:00:00",
     "filed_at": "2026-12-05T16:08:38",
-    "day_high": 151.4600067138672,
-    "day_low": 150.92999267578125,
-    "baseline_rsi": 58.12312714766174,
-    "mcap_cr": 2970.236601312561,
+    "day_high": 152.13999938964844,
+    "day_low": 148.5500030517578,
+    "baseline_rsi": 54.90542652676773,
+    "mcap_cr": 2923.3994408072663,
     "exchange": "NSE"
   },
   "ESFL": {
@@ -1101,19 +1101,19 @@
   "IGCL": {
     "result_date": "2026-12-07T00:00:00",
     "filed_at": "2026-12-05T16:08:57",
-    "day_high": 60.4900016784668,
-    "day_low": 60.4900016784668,
-    "baseline_rsi": 49.864056599715425,
-    "mcap_cr": 382.441968464938,
+    "day_high": 60.7599983215332,
+    "day_low": 60.0,
+    "baseline_rsi": 49.075857169234574,
+    "mcap_cr": 380.6716801486702,
     "exchange": "NSE"
   },
   "JKSHAH": {
     "result_date": "2026-12-07T00:00:00",
     "filed_at": "2026-12-03T17:54:17",
-    "day_high": 190.25,
-    "day_low": 187.7100067138672,
+    "day_high": 192.0,
+    "day_low": 185.2100067138672,
     "baseline_rsi": null,
-    "mcap_cr": 1836.03825525,
+    "mcap_cr": 1795.2160004520722,
     "exchange": "NSE"
   },
   "NITYAS": {
@@ -1122,7 +1122,7 @@
     "day_high": 63.189998626708984,
     "day_low": 61.52000045776367,
     "baseline_rsi": 41.90161687592664,
-    "mcap_cr": 355.35034016000003,
+    "mcap_cr": 368.4240144864258,
     "exchange": "NSE"
   },
   "PARACABLES": {
@@ -1131,7 +1131,7 @@
     "day_high": 61.779998779296875,
     "day_low": 59.709999084472656,
     "baseline_rsi": 47.61730339870309,
-    "mcap_cr": 1976.0550754677658,
+    "mcap_cr": 1958.046313058883,
     "exchange": "NSE"
   },
   "PVP": {
@@ -1140,7 +1140,7 @@
     "day_high": 43.29999923706055,
     "day_low": 41.41999816894531,
     "baseline_rsi": 41.84598885379848,
-    "mcap_cr": 1103.8511878652207,
+    "mcap_cr": 1097.0807358671138,
     "exchange": "NSE"
   }
 }
