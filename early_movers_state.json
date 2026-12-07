@@ -1,19 +1,13 @@
 {
   "LAMBODHARA": {
-    "trigger_date": "2026-11-25",
-    "ref_high": 129.49,
-    "ref_low": 121.5,
-    "ref_close": 122.16,
-    "price_change_pct": -2.48,
-    "deliv_pct": 65.6,
+    "trigger_date": "2026-12-07",
+    "ref_high": 129.5,
+    "ref_low": 125.56,
+    "ref_close": 126.45,
+    "price_change_pct": -2.43,
+    "deliv_pct": 67.7,
     "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-11-27",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-11-27T06:01:20.533323",
-    "em_low_breach_last_price": 121.01000213623047
+    "status": "Active"
   },
   "ANNAPURNA": {
     "trigger_date": "2026-11-24",
@@ -296,20 +290,14 @@
     "em_low_breach_last_price": 28.06999969482422
   },
   "ADVIKCA": {
-    "trigger_date": "2026-12-02",
+    "trigger_date": "2026-12-07",
     "ref_high": 0.84,
-    "ref_low": 0.82,
+    "ref_low": 0.81,
     "ref_close": 0.83,
     "price_change_pct": 2.47,
-    "deliv_pct": 82.5,
+    "deliv_pct": 63.0,
     "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-03",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-03T08:46:12.654572",
-    "em_low_breach_last_price": 0.8199999928474426
+    "status": "Active"
   },
   "PRITIKAUTO": {
     "trigger_date": "2026-11-25",
@@ -1440,5 +1428,85 @@
     ],
     "em_high_breach_last_alert": "2026-12-07T06:01:27.302493",
     "em_high_breach_last_price": 1679.9000244140625
+  },
+  "NAHARPOLY": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 236.27,
+    "ref_low": 220.36,
+    "ref_close": 230.36,
+    "price_change_pct": -2.5,
+    "deliv_pct": 71.3,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SIMPLEXINF": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 304.25,
+    "ref_low": 291.0,
+    "ref_close": 293.75,
+    "price_change_pct": -2.49,
+    "deliv_pct": 68.5,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SBFC": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 82.56,
+    "ref_low": 79.4,
+    "ref_close": 80.01,
+    "price_change_pct": -2.49,
+    "deliv_pct": 60.2,
+    "direction": "down",
+    "status": "Active"
+  },
+  "MURUDCERA": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 26.93,
+    "ref_low": 25.64,
+    "ref_close": 26.42,
+    "price_change_pct": 2.48,
+    "deliv_pct": 99.1,
+    "direction": "up",
+    "status": "Active"
+  },
+  "KDGREEN": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 43.39,
+    "ref_low": 41.0,
+    "ref_close": 42.53,
+    "price_change_pct": 2.48,
+    "deliv_pct": 85.8,
+    "direction": "up",
+    "status": "Active"
+  },
+  "SHRADHA": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 25.0,
+    "ref_low": 23.33,
+    "ref_close": 23.63,
+    "price_change_pct": -2.48,
+    "deliv_pct": 77.6,
+    "direction": "down",
+    "status": "Active"
+  },
+  "PARIN": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 669.85,
+    "ref_low": 625.0,
+    "ref_close": 660.1,
+    "price_change_pct": 2.45,
+    "deliv_pct": 90.8,
+    "direction": "up",
+    "status": "Active"
+  },
+  "IVZSILVER": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 16.3,
+    "ref_low": 15.6,
+    "ref_close": 15.93,
+    "price_change_pct": 2.44,
+    "deliv_pct": 65.0,
+    "direction": "up",
+    "status": "Active"
   }
 }

@@ -114,12 +114,10 @@
     "fno_high_breach_last_price": 51.15999984741211
   },
   "GLOBECIVIL": {
-    "trigger_date": "2026-10-23",
-    "ref_high": 37.24,
-    "ref_low": 35.2,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-10-26T03:49:54.006977",
-    "fno_high_breach_last_price": 37.290000915527344
+    "trigger_date": "2026-12-07",
+    "ref_high": 37.5,
+    "ref_low": 35.0,
+    "status": "Active"
   },
   "MGL": {
     "trigger_date": "2026-10-23",
@@ -370,12 +368,10 @@
     "status": "Active"
   },
   "ONESOURCE": {
-    "trigger_date": "2026-10-28",
-    "ref_high": 1642.9,
-    "ref_low": 1560.0,
-    "status": "Breached Low",
-    "fno_low_breach_last_alert": "2026-10-30T04:26:39.090042",
-    "fno_low_breach_last_price": 1563.300048828125
+    "trigger_date": "2026-12-07",
+    "ref_high": 1452.8,
+    "ref_low": 1336.7,
+    "status": "Active"
   },
   "RHL": {
     "trigger_date": "2026-10-28",
@@ -1098,16 +1094,10 @@
     "fno_low_breach_last_price": 142.0
   },
   "NTCIND": {
-    "trigger_date": "2026-11-10",
-    "ref_high": 149.0,
-    "ref_low": 135.99,
-    "status": "Breached Low",
-    "session_date": "2026-11-18",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-11-18T08:01:19.750476",
-    "fno_low_breach_last_price": 135.0
+    "trigger_date": "2026-12-07",
+    "ref_high": 141.0,
+    "ref_low": 133.65,
+    "status": "Active"
   },
   "ARIHANT": {
     "trigger_date": "2026-11-10",
@@ -2112,16 +2102,10 @@
     "fno_high_breach_last_price": 261.0
   },
   "MIIL": {
-    "trigger_date": "2026-11-24",
-    "ref_high": 664.85,
-    "ref_low": 638.25,
-    "status": "Breached Low",
-    "session_date": "2026-11-25",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-11-25T09:01:19.622935",
-    "fno_low_breach_last_price": 638.0499877929688
+    "trigger_date": "2026-12-07",
+    "ref_high": 725.0,
+    "ref_low": 710.0,
+    "status": "Active"
   },
   "GSS": {
     "trigger_date": "2026-11-24",
@@ -2914,5 +2898,41 @@
     ],
     "fno_low_breach_last_alert": "2026-12-07T04:46:09.142262",
     "fno_low_breach_last_price": 10.010000228881836
+  },
+  "GVPTECH": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 6.49,
+    "ref_low": 6.0,
+    "status": "Active"
+  },
+  "TTKPRESTIG": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 513.05,
+    "ref_low": 489.7,
+    "status": "Active"
+  },
+  "ELECTHERM": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 685.0,
+    "ref_low": 641.0,
+    "status": "Active"
+  },
+  "BLUECOAST": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 24.45,
+    "ref_low": 20.5,
+    "status": "Active"
+  },
+  "MADHAV": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 33.44,
+    "ref_low": 31.62,
+    "status": "Active"
+  },
+  "KMSUGAR": {
+    "trigger_date": "2026-12-07",
+    "ref_high": 38.1,
+    "ref_low": 36.01,
+    "status": "Active"
   }
 }

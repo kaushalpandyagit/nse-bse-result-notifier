@@ -449,7 +449,53 @@
     "at": "19:56",
     "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 04 Dec vs 03 Dec</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -93,670 (<i>Net Short</i>) | +10,348 (<i>Mild short-covering</i>)\n • <b>Index Calls:</b> 36,611 (<i>Neutral / Flat</i>) | +128,023 (<i>Aggressive fresh longs</i>)\n • <b>Index Puts:</b> 267,142 (<i>Heavily Long</i>) | -103,367 (<i>Aggressive profit booking / unwind</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 72,406 (<i>Net Long</i>) | -13,378 (<i>Mild profit booking / unwind</i>)\n • <b>Index Calls:</b> -45,954 (<i>Neutral / Flat</i>) | -131,091 (<i>Aggressive fresh shorts</i>)\n • <b>Index Puts:</b> -313,318 (<i>Heavily Short</i>) | +104,097 (<i>Aggressive short-covering</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money COVERED Short Futures</b>: Short-covering momentum detected.\n• <b>Call Shorts Reduced / Closed</b>: Overhead resistance loosened (often contract expiry effect).\n• <b>Smart Money BOOKED Put Profits</b>: Downside hedges trimmed.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nBullish lean 🟢 (trend + FII futures flow agree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>24.1% long</b>, +1.9 pp vs prev day — net short\n • FII futures flow today: +5,308 contracts (little change)\n • Nifty 5-session trend: +0.36%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n<i>Underlying: 25,698.9 | Expiry: 08-Dec-2026</i>\n• <b>Immediate Ceiling (Fresh CE Wall):</b> 26,200\n• <b>Macro Resistance (Max CE OI):</b> 27,000\n• <b>Immediate Floor (Fresh PE Wall):</b> 25,500\n• <b>Macro Support (Max PE OI):</b> 25,000\n• <b>PCR (OI):</b> 0.9 (<i>bearish call writing</i>)\n• <b>Max Pain (08-Dec-2026):</b> 25,700 (<i>spot -0.0% away — expiry-day magnet</i>)\n\n📌 <b>Strategic Takeaway:</b>\nMonitor <b>26,200</b> for resistance and <b>25,500</b> for support.\n"
    }
+  ],
+  "2026-12-07": [
+   {
+    "at": "19:31",
+    "text": "📈 <b>F&O + Delivery Analysis — 07 Dec 2026</b>"
+   },
+   {
+    "at": "19:31",
+    "text": "💎 <b>Smart Money / Ace Investor Deals</b>\n<i>Bulk & Block deals flagged today</i>\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=ENNATURE\">ENNATURE</a></b> <a href=\"https://www.screener.in/company/ENNATURE/\">S</a> 🟢C <b>Q2</b> Std S▼▲ NP▲▲ E▼▲: ZAKI ABBAS NASSER (235,000 shrs @ ₹208.70) — <b>₹4.90 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=GLOBAL\">GLOBAL</a></b> <a href=\"https://www.screener.in/company/GLOBAL/\">S</a> 🔴R A+0 <b>Q2</b> S▲▲ NP▲▲ E▲▲: PANKAJ PRASOON AND (HUF) (270,000 shrs @ ₹138.65) — <b>₹3.74 Cr</b> [Bulk]\n  🔴 SELL <b><a href=\"http://127.0.0.1:8000/?chart=ENNATURE\">ENNATURE</a></b> <a href=\"https://www.screener.in/company/ENNATURE/\">S</a> 🟢C <b>Q2</b> Std S▼▲ NP▲▲ E▼▲: 360 ONE SPECIAL OPPORTUNITIES FUND - SERIES 12 (160,290 shrs @ ₹208.07) — <b>₹3.34 Cr</b> [Bulk]"
+   },
+   {
+    "at": "19:31",
+    "text": "🌱 <b>High Delivery % — Early Movers</b> (>60% delivery, 2.0-2.5% move)\n<i>Kept tight to moves still early — beyond 2.5% the move is largely played out and risk/reward for a fresh entry is no longer favorable</i>\n  NAHARPOLY: price -2.5%, Delivery +71.3% (high delivery selling pressure)\n  SIMPLEXINF: price -2.5%, Delivery +68.5% (high delivery selling pressure)\n  SBFC: price -2.5%, Delivery +60.2% (high delivery selling pressure)\n  MURUDCERA: price +2.5%, Delivery +99.1% (high delivery buying interest)\n  KDGREEN: price +2.5%, Delivery +85.8% (high delivery buying interest)\n  SHRADHA: price -2.5%, Delivery +77.6% (high delivery selling pressure)\n  ADVIKCA: price +2.5%, Delivery +63.0% (high delivery buying interest)\n  PARIN: price +2.5%, Delivery +90.8% (high delivery buying interest)\n  IVZSILVER: price +2.4%, Delivery +65.0% (high delivery buying interest)\n  LAMBODHARA: price -2.4%, Delivery +67.7% (high delivery selling pressure)"
+   },
+   {
+    "at": "19:31",
+    "text": "🔍 <b>Unusual Volume, Minimal Price Move</b> (≥2.5x avg volume, ≤1.5% move, bulk/block deals + ETFs excluded)\n<i>High volume without a price move can signal quiet accumulation or distribution before the move shows up in price</i>\n  GVPTECH: 6.6x avg volume\n  GLOBECIVIL: 5.7x avg volume\n  TTKPRESTIG: 5.7x avg volume\n  NTCIND: 5.4x avg volume\n  ELECTHERM: 5.3x avg volume\n  ONESOURCE: 4.8x avg volume\n  BLUECOAST: 4.1x avg volume\n  MIIL: 4.0x avg volume\n  MADHAV: 3.9x avg volume\n  KMSUGAR: 3.8x avg volume"
+   },
+   {
+    "at": "19:31",
+    "text": "🟢 <b>Long Buildup</b>\n<i>Price + OI both rising — commonly read as fresh long positioning (bullish)</i>\n  ACUTAAS: price +3.7%, OI +38.1%\n  TATAELXSI: price +6.6%, OI +15.4%\n  LTM: price +4.8%, OI +6.6%\n  KALYANKJIL: price +1.8%, OI +5.8%\n  MANAPPURAM: price +0.9%, OI +5.4%"
+   },
+   {
+    "at": "19:31",
+    "text": "🔴 <b>Short Buildup</b>\n<i>Price falling + OI rising — commonly read as fresh short positioning (bearish)</i>\n  APARINDS: price -1.4%, OI +11.5%\n  PIDILITIND: price -1.1%, OI +5.2%"
+   },
+   {
+    "at": "19:31",
+    "text": "🟡 <b>Short Covering</b>\n<i>Price rising + OI falling — shorts being closed out (bullish reversal)</i>\n  KARURVYSYA: price +6.4%, OI -5.7%\n  DIXON: price +7.0%, OI -5.3%"
+   },
+   {
+    "at": "19:31",
+    "text": "🟠 <b>Long Unwinding</b>\n<i>Price falling + OI falling — longs being closed out (bearish reversal)</i>\n  (none)"
+   },
+   {
+    "at": "19:31",
+    "text": "🏦 <b>Margin & Position Flow Trends (₹ Cr)</b>\n<i>Total value of positions added vs paid down/closed</i>\n\n<b>Today's Flow (07 Dec):</b>\n🟢 <b>Added:</b> ₹4,651.2 Cr (143 stocks borrowed into)\n🔴 <b>Paid Down:</b> ₹1,703.5 Cr (75 stocks paid down)\n📊 <b>Net Daily:</b> ₹2,947.8 Cr\n\n<b>Month-to-Date (December):</b>\n🟢 <b>MTD Added:</b> ₹4,651.2 Cr\n🔴 <b>MTD Closed:</b> ₹1,703.5 Cr\n📊 <b>Total Owed (Net MTD):</b> ₹2,947.8 Cr\n\n📝 <i>In December alone, ₹1,703 crore worth of positions have been closed so far, compared with ₹4,651 crore added. On a daily basis, today saw a net addition of ₹2,948 crore.</i>"
+   },
+   {
+    "at": "19:31",
+    "text": "📊 <b>Put-Call Ratio</b>\nOverall Market PCR: 0.54\n<i>PCR &gt;1 = heavier downside hedging; PCR &lt;1 = heavier upside bets.</i>\nHighest PCR:\n  COROMANDEL: 1.59x avg volume\n  LODHA: 1.28x avg volume\n  OBEROIRLTY: 1.14x avg volume\n  ANANDRATHI: 1.12x avg volume\n  IOC: 1.11x avg volume\nLowest PCR:\n  GODFRYPHLP: 0.4x avg volume\n  VBL: 0.4x avg volume\n  SHREECEM: 0.39x avg volume\n  CUB: 0.38x avg volume\n  PREMIERENE: 0.31x avg volume"
+   },
+   {
+    "at": "19:31",
+    "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 07 Dec vs 04 Dec</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -90,658 (<i>Net Short</i>) | +3,012 (<i>Mild short-covering</i>)\n • <b>Index Calls:</b> -792 (<i>Neutral / Flat</i>) | -37,403 (<i>Moderate fresh shorts</i>)\n • <b>Index Puts:</b> 235,516 (<i>Heavily Long</i>) | -31,626 (<i>Moderate profit booking / unwind</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 69,827 (<i>Net Long</i>) | -2,579 (<i>Mild profit booking / unwind</i>)\n • <b>Index Calls:</b> -8,646 (<i>Neutral / Flat</i>) | +37,308 (<i>Moderate short-covering</i>)\n • <b>Index Puts:</b> -283,471 (<i>Heavily Short</i>) | +29,847 (<i>Moderate short-covering</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money Futures flat</b>: Core positional futures stance unchanged.\n• <b>Aggressive Call Writing Added</b>: Upper levels are heavily capped.\n• <b>Smart Money BOOKED Put Profits</b>: Downside hedges trimmed.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nNo clear bias ⚖️ (signals disagree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>24.2% long</b>, +0.1 pp vs prev day — net short\n • FII futures flow today: +388 contracts (little change)\n • Nifty 5-session trend: -0.88%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n📅 <b>TOMORROW'S EXPIRY (Nifty (Weekly)):</b>\n⚖ No extreme option writing detected by Smart Money.\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n<i>Underlying: 25,921.2 | Expiry: 08-Dec-2026</i>\n• <b>Immediate Ceiling (Fresh CE Wall):</b> 26,200\n• <b>Macro Resistance (Max CE OI):</b> 26,000\n• <b>Immediate Floor (Fresh PE Wall):</b> 25,750\n• <b>Macro Support (Max PE OI):</b> 25,700\n• <b>PCR (OI):</b> 1.28 (<i>bullish put writing</i>)\n• <b>Max Pain (08-Dec-2026):</b> 25,800 (<i>spot +0.5% away — expiry-day magnet</i>)\n\n📌 <b>Strategic Takeaway:</b>\nMonitor <b>26,200</b> for resistance and <b>25,750</b> for support.\n"
+   }
   ]
  },
- "updated": "2026-12-04 19:56"
+ "updated": "2026-12-07 19:31"
 }
