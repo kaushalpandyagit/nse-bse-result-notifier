@@ -2151,7 +2151,7 @@
     "trigger_date": "2026-11-25",
     "ref_high": 164.39,
     "ref_low": 139.6,
-    "status": "Active"
+    "status": "Expired"
   },
   "BRIGADE": {
     "trigger_date": "2026-11-25",
@@ -2229,13 +2229,13 @@
     "trigger_date": "2026-11-25",
     "ref_high": 174.12,
     "ref_low": 164.99,
-    "status": "Active"
+    "status": "Expired"
   },
   "RAJOOENG": {
     "trigger_date": "2026-11-25",
     "ref_high": 57.79,
     "ref_low": 53.12,
-    "status": "Active"
+    "status": "Expired"
   },
   "LIBAS": {
     "trigger_date": "2026-11-25",
@@ -2823,7 +2823,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 113.49,
     "ref_low": 112.36,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-07T03:46:31.324152",
+    "fno_low_breach_last_price": 111.80000305175781
   },
   "BEEKAY": {
     "trigger_date": "2026-12-04",

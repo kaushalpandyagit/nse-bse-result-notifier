@@ -1287,7 +1287,13 @@
     "price_change_pct": 2.48,
     "deliv_pct": 96.9,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-07T03:46:44.049238",
+    "em_high_breach_last_price": 21.729999542236328
   },
   "ORBTEXP": {
     "trigger_date": "2026-12-04",
@@ -1297,7 +1303,13 @@
     "price_change_pct": 2.47,
     "deliv_pct": 69.9,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-07T03:46:45.567901",
+    "em_high_breach_last_price": 266.2300109863281
   },
   "KOTYARK": {
     "trigger_date": "2026-12-04",
@@ -1357,7 +1369,13 @@
     "price_change_pct": 2.41,
     "deliv_pct": 79.2,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-07T03:46:48.451426",
+    "em_high_breach_last_price": 30.75
   },
   "NITTAGELA": {
     "trigger_date": "2026-12-04",
