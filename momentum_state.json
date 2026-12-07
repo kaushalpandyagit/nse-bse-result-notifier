@@ -34764,7 +34764,12 @@
       "ag": 3.896703,
       "al": 3.414384,
       "last_close": 663.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T08:17:30.309824",
+      "rsi_bounce_last_price": 663.6500244140625
     },
     "JAGRAN": {
       "mcap_cr": 1369.0,
@@ -37794,7 +37799,12 @@
       "ag": 14.202537,
       "al": 13.767321,
       "last_close": 2009.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T08:17:32.266290",
+      "rsi_bounce_last_price": 2014.4000244140625
     },
     "TIRUPATIFL": {
       "mcap_cr": 937.0,
