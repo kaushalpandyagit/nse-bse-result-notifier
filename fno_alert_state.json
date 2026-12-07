@@ -2151,7 +2151,7 @@
     "trigger_date": "2026-11-25",
     "ref_high": 164.39,
     "ref_low": 139.6,
-    "status": "Active"
+    "status": "Expired"
   },
   "BRIGADE": {
     "trigger_date": "2026-11-25",
@@ -2229,13 +2229,13 @@
     "trigger_date": "2026-11-25",
     "ref_high": 174.12,
     "ref_low": 164.99,
-    "status": "Active"
+    "status": "Expired"
   },
   "RAJOOENG": {
     "trigger_date": "2026-11-25",
     "ref_high": 57.79,
     "ref_low": 53.12,
-    "status": "Active"
+    "status": "Expired"
   },
   "LIBAS": {
     "trigger_date": "2026-11-25",
@@ -2715,7 +2715,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 40.67,
     "ref_low": 37.25,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-07T04:04:49.244666",
+    "fno_high_breach_last_price": 42.790000915527344
   },
   "MTARTECH": {
     "trigger_date": "2026-12-02",
@@ -2823,7 +2829,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 113.49,
     "ref_low": 112.36,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-07T04:04:53.664020",
+    "fno_low_breach_last_price": 111.80000305175781
   },
   "BEEKAY": {
     "trigger_date": "2026-12-04",
