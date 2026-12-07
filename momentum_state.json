@@ -30149,7 +30149,12 @@
       "rsi_ema_200": 50.5632,
       "ag": 3.220384,
       "al": 4.980078,
-      "last_close": 235.88
+      "last_close": 235.88,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:02:52.670169",
+      "rsi_bounce_last_price": 237.89999389648438
     },
     "PGEL": {
       "mcap_cr": 16128.647815045166,
@@ -42546,7 +42551,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-07",

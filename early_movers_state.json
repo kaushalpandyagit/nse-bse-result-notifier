@@ -1253,7 +1253,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 66.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-07T06:01:23.788608",
+    "em_low_breach_last_price": 18.0
   },
   "TRANSCOR": {
     "trigger_date": "2026-12-03",
@@ -1363,7 +1369,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 80.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-07T06:01:25.529566",
+    "em_low_breach_last_price": 7.150000095367432
   },
   "BIL": {
     "trigger_date": "2026-12-04",
@@ -1409,6 +1421,12 @@
     "price_change_pct": 2.4,
     "deliv_pct": 71.4,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-07T06:01:27.302493",
+    "em_high_breach_last_price": 1679.9000244140625
   }
 }
