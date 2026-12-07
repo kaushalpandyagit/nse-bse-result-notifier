@@ -30578,7 +30578,12 @@
       "rsi_ema_200": 53.1376,
       "ag": 2.809221,
       "al": 4.936568,
-      "last_close": 310.2
+      "last_close": 310.2,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:02:23.166708",
+      "rsi_bounce_last_price": 321.6000061035156
     },
     "REFEX": {
       "mcap_cr": 2919.9631100791853,
@@ -33801,7 +33806,12 @@
       "ag": 0.459945,
       "al": 0.740995,
       "last_close": 83.22,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:02:25.238913",
+      "rsi_bounce_last_price": 84.38999938964844
     },
     "ETHOSLTD": {
       "mcap_cr": 7481.0,
@@ -34817,7 +34827,12 @@
       "ag": 0.44518,
       "al": 0.691165,
       "last_close": 72.42,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:02:26.643919",
+      "rsi_bounce_last_price": 72.76000213623047
     },
     "KABRAEXTRU": {
       "mcap_cr": 2923.0,
@@ -35801,7 +35816,12 @@
       "ag": 1.185792,
       "al": 1.026496,
       "last_close": 126.91,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:02:28.307469",
+      "rsi_bounce_last_price": 128.00999450683594
     },
     "NAHARPOLY": {
       "mcap_cr": 577.0,
@@ -36990,7 +37010,12 @@
       "ag": 4.288859,
       "al": 6.277482,
       "last_close": 520.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:02:29.975185",
+      "rsi_bounce_last_price": 539.0999755859375
     },
     "SHALPAINTS": {
       "mcap_cr": 1622.0,

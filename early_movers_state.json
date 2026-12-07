@@ -1195,7 +1195,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 74.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-07T05:01:19.898369",
+    "em_low_breach_last_price": 117.0
   },
   "NILE": {
     "trigger_date": "2026-12-03",
@@ -1329,7 +1335,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 88.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-07T05:01:21.581654",
+    "em_high_breach_last_price": 370.8500061035156
   },
   "AAKASH": {
     "trigger_date": "2026-12-04",
