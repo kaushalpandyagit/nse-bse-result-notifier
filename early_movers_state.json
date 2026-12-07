@@ -1343,7 +1343,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 66.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-07T07:01:27.369366",
+    "em_low_breach_last_price": 35.540000915527344
   },
   "VESUVIUS": {
     "trigger_date": "2026-12-04",
@@ -1385,7 +1391,13 @@
     "price_change_pct": 2.43,
     "deliv_pct": 61.3,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-07T07:01:28.433689",
+    "em_high_breach_last_price": 1065.800048828125
   },
   "PSUBANK": {
     "trigger_date": "2026-12-04",

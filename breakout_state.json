@@ -84,11 +84,12 @@
   "custom_alert_HINDWAREAP_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T04:22:47.368149",
-    "custom_last_price": 181.82000732421875,
+    "custom_last_alert": "2026-12-07T07:01:06.291465",
+    "custom_last_price": 180.0,
     "session_date": "2026-12-07",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_KAYNES_rsi": {
@@ -114,11 +115,12 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T04:04:25.331007",
-    "custom_last_price": 57.880001068115234,
+    "custom_last_alert": "2026-12-07T07:01:08.286713",
+    "custom_last_price": 59.689998626708984,
     "session_date": "2026-12-07",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
@@ -264,11 +266,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-07T04:26:07.358330",
-    "spread_last_price": 2.555408834219499,
+    "spread_last_alert": "2026-12-07T07:03:11.705306",
+    "spread_last_price": 5.105636557802503,
     "session_date": "2026-12-07",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -280,11 +283,12 @@
     ]
   },
   "arb_JPOLYINVST": {
-    "spread_last_alert": "2026-12-07T05:47:43.107956",
-    "spread_last_price": 2.7818379461651346,
+    "spread_last_alert": "2026-12-07T07:02:56.854787",
+    "spread_last_price": 2.9148703107282308,
     "session_date": "2026-12-07",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_DHUNINV": {
@@ -484,11 +488,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T04:45:52.686362",
-    "custom_last_price": 151.60000610351562,
+    "custom_last_alert": "2026-12-07T07:01:12.552105",
+    "custom_last_price": 159.0,
     "session_date": "2026-12-07",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {

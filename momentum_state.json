@@ -16793,10 +16793,11 @@
       "rs_rank": 93.3,
       "session_date": "2026-12-07",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
-      "zanger_last_alert": "2026-12-07T04:24:28.504009",
-      "zanger_last_price": 490.6000061035156
+      "zanger_last_alert": "2026-12-07T07:02:11.065103",
+      "zanger_last_price": 496.1000061035156
     },
     "PFIZER": {
       "sma50": 3828.9239794921873,
@@ -29224,7 +29225,12 @@
       "rsi_ema_200": 50.6994,
       "ag": 4.555963,
       "al": 6.166244,
-      "last_close": 1313.3
+      "last_close": 1313.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T07:02:46.011756",
+      "rsi_bounce_last_price": 1319.800048828125
     },
     "KPITTECH": {
       "mcap_cr": 14805.076640697765,
@@ -33178,7 +33184,12 @@
       "ag": 13.023558,
       "al": 12.718717,
       "last_close": 1038.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T07:02:47.999049",
+      "rsi_bounce_last_price": 1067.199951171875
     },
     "BIRLACABLE": {
       "mcap_cr": 871.0,
@@ -36885,7 +36896,12 @@
       "ag": 5.255292,
       "al": 4.902708,
       "last_close": 561.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T07:02:51.277318",
+      "rsi_bounce_last_price": 573.1500244140625
     },
     "SANDESH": {
       "mcap_cr": 718.0,
