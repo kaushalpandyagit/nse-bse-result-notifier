@@ -26887,7 +26887,12 @@
       "rsi_ema_200": 49.3458,
       "ag": 23.324368,
       "al": 23.8087,
-      "last_close": 3464.2
+      "last_close": 3464.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T09:31:18.283405",
+      "rsi_bounce_last_price": 3512.0
     },
     "CEIGALL": {
       "mcap_cr": 6540.521718897418,
@@ -28776,7 +28781,12 @@
       "rsi_ema_200": 48.2959,
       "ag": 1.32258,
       "al": 1.947475,
-      "last_close": 274.1
+      "last_close": 274.1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T09:31:19.595765",
+      "rsi_bounce_last_price": 277.5
     },
     "JAMNAAUTO": {
       "mcap_cr": 4951.708151843021,
@@ -29516,7 +29526,12 @@
       "rsi_ema_200": 53.3045,
       "ag": 11.203906,
       "al": 16.854954,
-      "last_close": 1802.0
+      "last_close": 1802.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T09:31:20.884100",
+      "rsi_bounce_last_price": 1823.9000244140625
     },
     "MANYAVAR": {
       "mcap_cr": 11925.386839235327,
@@ -37427,7 +37442,12 @@
       "ag": 44.712117,
       "al": 49.0666,
       "last_close": 3997.8999,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T09:31:24.086894",
+      "rsi_bounce_last_price": 4009.89990234375
     },
     "SPORTKING": {
       "mcap_cr": 3410.0,
