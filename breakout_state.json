@@ -280,9 +280,9 @@
     ]
   },
   "arb_JPOLYINVST": {
-    "spread_last_alert": "2026-11-20T04:03:47.406650",
-    "spread_last_price": 3.7934890901199494,
-    "session_date": "2026-11-20",
+    "spread_last_alert": "2026-12-07T05:47:43.107956",
+    "spread_last_price": 2.7818379461651346,
+    "session_date": "2026-12-07",
     "alert_slots": [
       "H1"
     ]
@@ -1235,6 +1235,42 @@
     "day_low": 152.1300048828125,
     "baseline_rsi": 46.10534040415256,
     "mcap_cr": 1484.005964682251,
+    "exchange": "NSE"
+  },
+  "AFIL": {
+    "result_date": "2026-12-07T00:00:00",
+    "filed_at": "2026-12-07T11:01:48",
+    "day_high": 8.899999618530273,
+    "day_low": 8.649999618530273,
+    "baseline_rsi": 62.02287569636821,
+    "mcap_cr": 388.82061367034913,
+    "exchange": "NSE"
+  },
+  "CLEAN": {
+    "result_date": "2026-12-07T00:00:00",
+    "filed_at": "2026-12-07T11:00:56",
+    "day_high": 685.4000244140625,
+    "day_low": 669.0,
+    "baseline_rsi": 39.580456800350426,
+    "mcap_cr": 7160.892652375,
+    "exchange": "NSE"
+  },
+  "COALINDIA": {
+    "result_date": "2026-12-07T00:00:00",
+    "filed_at": "2026-12-07T11:00:04",
+    "day_high": 391.20001220703125,
+    "day_low": 388.1499938964844,
+    "baseline_rsi": 47.00110216127065,
+    "mcap_cr": 240469.6668424017,
+    "exchange": "NSE"
+  },
+  "RATNAVEER": {
+    "result_date": "2026-12-07T00:00:00",
+    "filed_at": "2026-12-07T11:12:26",
+    "day_high": 491.95001220703125,
+    "day_low": 471.79998779296875,
+    "baseline_rsi": 76.40117119889706,
+    "mcap_cr": 3963.002349449158,
     "exchange": "NSE"
   }
 }

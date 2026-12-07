@@ -29666,7 +29666,12 @@
       "rsi_ema_200": 50.3036,
       "ag": 1.015072,
       "al": 1.706666,
-      "last_close": 161.41
+      "last_close": 161.41,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:47:16.565479",
+      "rsi_bounce_last_price": 164.4199981689453
     },
     "MSTCLTD": {
       "mcap_cr": 4520.0319140625,
@@ -30526,7 +30531,12 @@
       "rsi_ema_200": 46.9776,
       "ag": 10.784204,
       "al": 19.682723,
-      "last_close": 2246.7
+      "last_close": 2246.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:47:17.856439",
+      "rsi_bounce_last_price": 2269.39990234375
     },
     "RAYMONDLSL": {
       "mcap_cr": 3311.447822277887,
@@ -33086,7 +33096,12 @@
       "ag": 0.578469,
       "al": 0.715679,
       "last_close": 103.97,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:47:19.615235",
+      "rsi_bounce_last_price": 105.19999694824219
     },
     "BGRENERGY": {
       "mcap_cr": 2090.0,
@@ -36347,7 +36362,12 @@
       "ag": 0.690157,
       "al": 1.079847,
       "last_close": 81.11,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:47:21.957964",
+      "rsi_bounce_last_price": 82.47000122070312
     },
     "PRIMESECU": {
       "mcap_cr": 1094.0,
@@ -36464,7 +36484,12 @@
       "ag": 3.535795,
       "al": 4.542951,
       "last_close": 401.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:47:23.077339",
+      "rsi_bounce_last_price": 402.8500061035156
     },
     "RACLGEAR": {
       "mcap_cr": 2074.0,
@@ -42521,7 +42546,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:47"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-07",
