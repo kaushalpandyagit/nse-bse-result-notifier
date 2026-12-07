@@ -32020,7 +32020,12 @@
       "rsi_ema_200": 50.7351,
       "ag": 3.166043,
       "al": 4.428548,
-      "last_close": 449.8
+      "last_close": 449.8,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:31:29.149925",
+      "rsi_bounce_last_price": 452.0
     },
     "UTIAMC": {
       "mcap_cr": 10839.922837698725,
@@ -32316,7 +32321,12 @@
       "rsi_ema_200": 51.6913,
       "ag": 5.058242,
       "al": 5.086689,
-      "last_close": 683.5
+      "last_close": 683.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:31:30.129897",
+      "rsi_bounce_last_price": 696.2000122070312
     },
     "WHIRLPOOL": {
       "mcap_cr": 10253.894659254114,
@@ -34588,7 +34598,12 @@
       "ag": 1.349592,
       "al": 2.340024,
       "last_close": 269.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T05:31:31.934768",
+      "rsi_bounce_last_price": 275.0
     },
     "INTLCONV": {
       "mcap_cr": 480.0,

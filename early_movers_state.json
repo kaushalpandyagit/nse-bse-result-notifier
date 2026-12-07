@@ -1149,7 +1149,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 66.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-07T05:30:04.258053",
+    "em_high_breach_last_price": 0.4300000071525574
   },
   "KICL": {
     "trigger_date": "2026-12-04",
