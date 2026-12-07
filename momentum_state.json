@@ -15800,7 +15800,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 156.831423,
       "rsi_al": 88.378618,
-      "rs_rank": 87.5
+      "rs_rank": 87.5,
+      "session_date": "2026-12-07",
+      "alert_slots": [
+        "H2"
+      ],
+      "vcp_breakout_last_alert": "2026-12-07T09:16:47.641792",
+      "vcp_breakout_last_price": 22315.0,
+      "vcp_sent": true
     },
     "NEWGEN": {
       "sma50": 449.8,
@@ -30901,7 +30908,12 @@
       "rsi_ema_200": 48.7295,
       "ag": 1.918212,
       "al": 1.990357,
-      "last_close": 203.77
+      "last_close": 203.77,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T09:17:18.138359",
+      "rsi_bounce_last_price": 205.8699951171875
     },
     "SARDAEN": {
       "mcap_cr": 16239.491043026459,
@@ -41232,7 +41244,12 @@
     "DCXINDIA": "2026-12-03",
     "INDOSTAR": "2026-12-03",
     "SUMICHEM": "2026-12-03",
-    "SPMLINFRA": "2026-12-04"
+    "SPMLINFRA": "2026-12-04",
+    "MUTHOOTFIN": "2026-12-07",
+    "KPITTECH": "2026-12-07",
+    "INTELLECT": "2026-12-07",
+    "JWL": "2026-12-07",
+    "BORANA": "2026-12-07"
   },
   "early_universe": {
     "ABFRL": {
@@ -41415,7 +41432,8 @@
   },
   "early_last": {
     "TEAMLEASE": "2026-12-01",
-    "JSLL": "2026-12-03"
+    "JSLL": "2026-12-03",
+    "NEWGEN": "2026-12-07"
   },
   "tight_universe": {
     "360ONE": {
@@ -42605,31 +42623,35 @@
     "KAPSTON": "2026-12-03",
     "PETRONET": "2026-12-04",
     "RBLBANK": "2026-12-04",
-    "GROWW": "2026-12-04"
+    "GROWW": "2026-12-04",
+    "GAIL": "2026-12-07",
+    "DRREDDY": "2026-12-07",
+    "CIPLA": "2026-12-07",
+    "NEULANDLAB": "2026-12-07"
   },
   "tight_scan": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "at": "14:47",
-    "set_up": 110,
-    "priced": 105,
+    "set_up": 128,
+    "priced": 120,
     "src": "yahoo",
-    "hits": 3
+    "hits": 4
   },
   "early_scan": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "at": "14:47",
-    "set_up": 8,
-    "priced": 6,
-    "src": "yahoo",
-    "hits": 0
-  },
-  "rev_scan": {
-    "date": "2026-12-04",
-    "at": "14:47",
-    "set_up": 96,
-    "priced": 83,
+    "set_up": 12,
+    "priced": 9,
     "src": "yahoo",
     "hits": 1
+  },
+  "rev_scan": {
+    "date": "2026-12-07",
+    "at": "14:47",
+    "set_up": 157,
+    "priced": 131,
+    "src": "yahoo",
+    "hits": 5
   },
   "last_sector_report_date": "2026-12-04",
   "ipo_watch": {
@@ -42695,7 +42717,7 @@
         "at": "10:47"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
