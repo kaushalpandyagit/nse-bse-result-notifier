@@ -82,10 +82,12 @@
   "custom_alert_HINDWAREAP_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T09:15:54.650409",
-    "custom_last_price": 178.4199981689453,
+    "custom_last_alert": "2026-12-07T04:22:47.368149",
+    "custom_last_price": 181.82000732421875,
     "session_date": "2026-12-07",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
@@ -120,10 +122,12 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T08:46:03.343309",
-    "custom_last_price": 179.0,
+    "custom_last_alert": "2026-12-07T04:22:50.240459",
+    "custom_last_price": 177.1999969482422,
     "session_date": "2026-12-07",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
     "alerted": false,
@@ -258,11 +262,11 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-04T07:47:52.021175",
-    "spread_last_price": 2.668215693867778,
-    "session_date": "2026-12-04",
+    "spread_last_alert": "2026-12-07T04:26:07.358330",
+    "spread_last_price": 2.555408834219499,
+    "session_date": "2026-12-07",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -404,12 +408,11 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-12-04T07:03:15.177426",
-    "spread_last_price": 3.482144219534738,
-    "session_date": "2026-12-04",
+    "spread_last_alert": "2026-12-07T04:26:28.875676",
+    "spread_last_price": 2.8446389496717726,
+    "session_date": "2026-12-07",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_AVL": {

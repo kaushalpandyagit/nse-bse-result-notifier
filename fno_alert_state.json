@@ -2715,7 +2715,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 40.67,
     "ref_low": 37.25,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-07T04:23:06.199763",
+    "fno_high_breach_last_price": 42.790000915527344
   },
   "MTARTECH": {
     "trigger_date": "2026-12-02",
@@ -2769,7 +2775,13 @@
     "trigger_date": "2026-12-03",
     "ref_high": 128.0,
     "ref_low": 115.2,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-07T04:23:08.675868",
+    "fno_high_breach_last_price": 128.6999969482422
   },
   "GUJAPOLLO": {
     "trigger_date": "2026-12-03",
@@ -2817,7 +2829,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 103.1,
     "ref_low": 98.15,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-07T04:23:10.593764",
+    "fno_low_breach_last_price": 97.0999984741211
   },
   "SIMPLXREA": {
     "trigger_date": "2026-12-04",
