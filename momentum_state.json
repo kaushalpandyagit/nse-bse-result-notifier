@@ -29235,7 +29235,12 @@
       "rsi_ema_200": 51.5509,
       "ag": 3.363756,
       "al": 2.815686,
-      "last_close": 414.45
+      "last_close": 414.45,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:47:57.527027",
+      "rsi_bounce_last_price": 415.0
     },
     "KRN": {
       "mcap_cr": 6754.988143148486,
@@ -32878,7 +32883,12 @@
       "ag": 3.091713,
       "al": 2.553297,
       "last_close": 329.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:48:00.842647",
+      "rsi_bounce_last_price": 331.5
     },
     "ASAHISONG": {
       "mcap_cr": 432.0,
@@ -38021,7 +38031,12 @@
       "ag": 0.560229,
       "al": 0.673457,
       "last_close": 82.24,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T04:48:06.337165",
+      "rsi_bounce_last_price": 82.5
     },
     "VIVIANA": {
       "mcap_cr": 693.0,
@@ -42423,9 +42438,26 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-07",
-    "sent": {},
+    "sent": {
+      "MUTHOOTFIN": {
+        "price": 2558.5,
+        "at": "10:18"
+      },
+      "KPITTECH": {
+        "price": 541.65,
+        "at": "10:18"
+      },
+      "INTELLECT": {
+        "price": 552.5,
+        "at": "10:18"
+      },
+      "JWL": {
+        "price": 209.31,
+        "at": "10:18"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-12-07",
