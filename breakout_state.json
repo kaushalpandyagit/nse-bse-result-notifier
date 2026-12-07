@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T04:29:43.964934",
-    "custom_last_price": 100.0999984741211,
+    "custom_last_alert": "2026-12-07T07:46:08.050559",
+    "custom_last_price": 101.94999694824219,
     "session_date": "2026-12-07",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -1322,6 +1323,15 @@
     "day_low": 156.0,
     "baseline_rsi": 59.03363865617613,
     "mcap_cr": 171.48246361501464,
+    "exchange": "NSE"
+  },
+  "INTELLECT": {
+    "result_date": "2026-12-07T00:00:00",
+    "filed_at": "2026-12-07T13:07:05",
+    "day_high": 599.4500122070312,
+    "day_low": 531.8499755859375,
+    "baseline_rsi": 56.72432824523932,
+    "mcap_cr": 8364.830209,
     "exchange": "NSE"
   }
 }
