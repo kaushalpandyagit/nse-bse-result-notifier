@@ -36915,7 +36915,12 @@
       "ag": 4.538033,
       "al": 7.136997,
       "last_close": 941.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T07:17:26.313743",
+      "rsi_bounce_last_price": 954.0
     },
     "SANGAMIND": {
       "mcap_cr": 3618.0,
@@ -36943,7 +36948,12 @@
       "ag": 0.482651,
       "al": 0.652088,
       "last_close": 88.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T07:17:27.391196",
+      "rsi_bounce_last_price": 90.25
     },
     "SARVESHWAR": {
       "mcap_cr": 417.0,
@@ -37552,7 +37562,12 @@
       "ag": 5.169991,
       "al": 8.343319,
       "last_close": 722.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T07:17:28.813419",
+      "rsi_bounce_last_price": 730.7000122070312
     },
     "SWANDEF": {
       "mcap_cr": 15070.0,
@@ -42617,7 +42632,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:18"
+    "last_check": "12:47"
   },
   "gapup_try": {
     "date": "2026-12-07",
