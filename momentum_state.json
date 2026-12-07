@@ -12672,7 +12672,11 @@
       "rsi_al": 6.799189,
       "rs_rank": 98.3,
       "session_date": "2026-12-07",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-07T09:46:50.727961",
+      "rsi_high60_last_price": 1188.4000244140625
     },
     "KAJARIACER": {
       "sma50": 1193.1959936523438,
@@ -38350,7 +38354,12 @@
       "ag": 25.228351,
       "al": 26.36792,
       "last_close": 2218.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T09:47:38.256297",
+      "rsi_bounce_last_price": 2220.0
     },
     "WINDMACHIN": {
       "mcap_cr": 3041.0,
