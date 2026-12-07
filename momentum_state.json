@@ -33822,7 +33822,12 @@
       "ag": 4.098647,
       "al": 5.895472,
       "last_close": 765.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T08:03:46.242236",
+      "rsi_bounce_last_price": 785.0
     },
     "EMAMIPAP": {
       "mcap_cr": 676.0,
@@ -36626,7 +36631,12 @@
       "ag": 2.340884,
       "al": 3.190671,
       "last_close": 508.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T08:03:48.919027",
+      "rsi_bounce_last_price": 508.54998779296875
     },
     "RANEHOLDIN": {
       "mcap_cr": 2170.0,
@@ -42652,7 +42662,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:33"
   },
   "gapup_try": {
     "date": "2026-12-07",
