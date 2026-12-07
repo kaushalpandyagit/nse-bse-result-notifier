@@ -36475,7 +36475,12 @@
       "ag": 0.595565,
       "al": 0.827666,
       "last_close": 42.39,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:17:56.175120",
+      "rsi_bounce_last_price": 42.4900016784668
     },
     "QUADFUTURE": {
       "mcap_cr": 1612.0,
@@ -37810,7 +37815,12 @@
       "ag": 0.982727,
       "al": 1.864689,
       "last_close": 164.28,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:17:58.107529",
+      "rsi_bounce_last_price": 166.4499969482422
     },
     "UNICHEMLAB": {
       "mcap_cr": 3384.0,
@@ -42551,7 +42561,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-07",

@@ -2331,7 +2331,13 @@
     "trigger_date": "2026-11-26",
     "ref_high": 198.0,
     "ref_low": 185.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-07",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-07T06:16:00.158185",
+    "fno_high_breach_last_price": 201.0
   },
   "KSB": {
     "trigger_date": "2026-11-26",
