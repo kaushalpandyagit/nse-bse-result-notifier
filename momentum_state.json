@@ -27850,7 +27850,12 @@
       "rsi_ema_200": 48.1175,
       "ag": 0.691048,
       "al": 1.519128,
-      "last_close": 134.39
+      "last_close": 134.39,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-07T06:48:08.101999",
+      "rsi_bounce_last_price": 137.57000732421875
     },
     "GALLANTT": {
       "mcap_cr": 13196.861581307403,
@@ -42596,7 +42601,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:18"
   },
   "gapup_try": {
     "date": "2026-12-07",
