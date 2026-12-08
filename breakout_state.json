@@ -25,10 +25,12 @@
   "custom_alert_BASILIC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T09:01:05.832494",
-    "custom_last_price": 137.25,
+    "custom_last_alert": "2026-12-08T08:45:46.349478",
+    "custom_last_price": 140.5,
     "session_date": "2026-12-08",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BEACON_price": {
     "alerted": false,
@@ -150,10 +152,12 @@
   "custom_alert_SPCL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T09:01:13.802499",
-    "custom_last_price": 44.79999923706055,
+    "custom_last_alert": "2026-12-08T08:45:54.410515",
+    "custom_last_price": 43.20000076293945,
     "session_date": "2026-12-08",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_SSEGL_price": {
     "alerted": false,
@@ -162,10 +166,12 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T04:04:30.935054",
-    "custom_last_price": 98.3499984741211,
+    "custom_last_alert": "2026-12-08T08:45:56.075201",
+    "custom_last_price": 96.3499984741211,
     "session_date": "2026-12-08",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_CIRCULAR_news": {
     "alerted": true,
@@ -363,10 +369,12 @@
   "custom_alert_BASILIC_open_change_rs": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T09:01:05.217449",
-    "custom_last_price": 137.25,
+    "custom_last_alert": "2026-12-08T08:45:45.660446",
+    "custom_last_price": 140.5,
     "session_date": "2026-12-08",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
@@ -1394,6 +1402,15 @@
     "day_low": 185.5,
     "baseline_rsi": 45.59248754552995,
     "mcap_cr": 782.4471153868134,
+    "exchange": "NSE"
+  },
+  "BKMINDST": {
+    "result_date": "2026-12-07T00:00:00",
+    "filed_at": "2026-12-04T19:54:49",
+    "day_high": 45.0,
+    "day_low": 45.0,
+    "baseline_rsi": 0.0,
+    "mcap_cr": 95.5575,
     "exchange": "NSE"
   }
 }
