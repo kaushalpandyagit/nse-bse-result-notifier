@@ -2897,7 +2897,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 269.75,
     "ref_low": 259.4,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-08T07:46:15.338066",
+    "fno_low_breach_last_price": 259.20001220703125
   },
   "BENGALASM": {
     "trigger_date": "2026-12-04",
