@@ -32465,7 +32465,12 @@
       "ag": 8.511515,
       "al": 8.549016,
       "last_close": 893.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T06:02:58.243479",
+      "rsi_bounce_last_price": 897.9000244140625
     },
     "AARON": {
       "mcap_cr": 301.0,
@@ -34149,7 +34154,12 @@
       "ag": 1.59555,
       "al": 2.447346,
       "last_close": 239.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T06:03:00.577782",
+      "rsi_bounce_last_price": 240.3000030517578
     },
     "GOODLUCK": {
       "mcap_cr": 5124.0,
@@ -37892,7 +37902,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:18"
+    "last_check": "11:33"
   },
   "gapup_try": {
     "date": "2026-12-08",
