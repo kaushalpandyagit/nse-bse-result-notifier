@@ -29082,7 +29082,12 @@
       "rsi_ema_200": 46.255,
       "ag": 33.073685,
       "al": 51.27818,
-      "last_close": 2747.0
+      "last_close": 2747.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T05:47:57.114906",
+      "rsi_bounce_last_price": 2750.800048828125
     },
     "KEC": {
       "mcap_cr": 7654.580675048828,
@@ -37880,9 +37885,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-08",
-    "sent": {},
+    "sent": {
+      "SBICARD": {
+        "price": 569.5,
+        "at": "11:18"
+      }
+    },
     "followup": false,
-    "last_check": "11:01"
+    "last_check": "11:18"
   },
   "gapup_try": {
     "date": "2026-12-08",
