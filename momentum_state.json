@@ -31101,7 +31101,12 @@
       "rsi_ema_200": 52.9403,
       "ag": 28.525421,
       "al": 34.369419,
-      "last_close": 4216.5
+      "last_close": 4216.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:47:35.790562",
+      "rsi_bounce_last_price": 4222.39990234375
     },
     "SHYAMMETL": {
       "mcap_cr": 38169.41767526821,
@@ -31670,7 +31675,12 @@
       "rsi_ema_200": 47.9713,
       "ag": 13.702957,
       "al": 18.222482,
-      "last_close": 1591.9
+      "last_close": 1591.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:47:37.135493",
+      "rsi_bounce_last_price": 1593.5999755859375
     },
     "TEJASNET": {
       "mcap_cr": 7426.3922222119445,
@@ -32291,7 +32301,12 @@
       "rsi_ema_200": 52.9452,
       "ag": 5.567451,
       "al": 6.156562,
-      "last_close": 619.4
+      "last_close": 619.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:47:38.598270",
+      "rsi_bounce_last_price": 639.9500122070312
     },
     "WEWORK": {
       "mcap_cr": 9913.369098825,
@@ -33114,7 +33129,12 @@
       "ag": 6.526255,
       "al": 7.349896,
       "last_close": 639.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:47:40.616282",
+      "rsi_bounce_last_price": 650.9000244140625
     },
     "BLKASHYAP": {
       "mcap_cr": 1198.0,
@@ -33911,7 +33931,12 @@
       "ag": 12.06061,
       "al": 15.294986,
       "last_close": 1095.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:47:42.242079",
+      "rsi_bounce_last_price": 1129.0
     },
     "GANDHAR": {
       "mcap_cr": 2477.0,
@@ -37822,7 +37847,7 @@
     "date": "2026-12-08",
     "sent": {},
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-08",
