@@ -30165,7 +30165,12 @@
       "rsi_ema_200": 50.4401,
       "ag": 2.990356,
       "al": 4.839358,
-      "last_close": 232.87
+      "last_close": 232.87,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T06:31:02.968448",
+      "rsi_bounce_last_price": 237.9499969482422
     },
     "PGEL": {
       "mcap_cr": 16382.427059954834,
@@ -33197,7 +33202,12 @@
       "ag": 0.938941,
       "al": 1.00066,
       "last_close": 147.66,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T06:31:04.885402",
+      "rsi_bounce_last_price": 150.13999938964844
     },
     "BLUSPRING": {
       "mcap_cr": 2143.0,
@@ -37904,10 +37914,18 @@
       "SBICARD": {
         "price": 569.5,
         "at": "11:18"
+      },
+      "WSI": {
+        "price": 70.11,
+        "at": "12:01"
+      },
+      "AFCONS": {
+        "price": 234.15,
+        "at": "12:01"
       }
     },
     "followup": false,
-    "last_check": "11:33"
+    "last_check": "12:01"
   },
   "gapup_try": {
     "date": "2026-12-08",
