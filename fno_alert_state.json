@@ -2753,7 +2753,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 2010.0,
     "ref_low": 1908.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-08T04:29:54.558066",
+    "fno_low_breach_last_price": 1905.5
   },
   "INNOVANA": {
     "trigger_date": "2026-12-03",
@@ -2945,6 +2951,12 @@
     "trigger_date": "2026-12-07",
     "ref_high": 38.1,
     "ref_low": 36.01,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-08T04:30:00.481856",
+    "fno_low_breach_last_price": 35.75
   }
 }

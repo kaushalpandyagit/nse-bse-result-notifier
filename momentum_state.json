@@ -28490,7 +28490,12 @@
       "rsi_ema_200": 46.7913,
       "ag": 1.055578,
       "al": 1.054516,
-      "last_close": 147.09
+      "last_close": 147.09,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:31:02.510320",
+      "rsi_bounce_last_price": 147.44000244140625
     },
     "IIFL": {
       "mcap_cr": 23528.2186563,
@@ -32654,7 +32659,12 @@
       "ag": 2.949694,
       "al": 4.595693,
       "last_close": 745.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:31:05.624938",
+      "rsi_bounce_last_price": 750.0
     },
     "ALICON": {
       "mcap_cr": 1649.0,
@@ -33380,7 +33390,12 @@
       "ag": 1.383681,
       "al": 1.28863,
       "last_close": 227.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:31:07.252414",
+      "rsi_bounce_last_price": 228.9499969482422
     },
     "CYIENTDLM": {
       "mcap_cr": 6835.0,
@@ -34102,7 +34117,12 @@
       "ag": 0.825245,
       "al": 0.778823,
       "last_close": 115.49,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:31:08.582352",
+      "rsi_bounce_last_price": 115.5
     },
     "GREENPLY": {
       "mcap_cr": 3399.0,
@@ -34725,7 +34745,12 @@
       "ag": 1.702095,
       "al": 1.964336,
       "last_close": 298.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:31:10.122018",
+      "rsi_bounce_last_price": 299.3999938964844
     },
     "RGL": {
       "mcap_cr": 1595.0,

@@ -1465,7 +1465,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 68.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-08T04:30:02.723044",
+    "em_low_breach_last_price": 290.8500061035156
   },
   "SBFC": {
     "trigger_date": "2026-12-07",
