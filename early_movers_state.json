@@ -271,7 +271,13 @@
     "price_change_pct": -2.47,
     "deliv_pct": 72.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-08T05:30:02.806119",
+    "em_low_breach_last_price": 26.110000610351562
   },
   "INDTERRAIN": {
     "trigger_date": "2026-11-24",
