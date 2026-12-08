@@ -116,20 +116,14 @@
     "status": "Expired"
   },
   "WINDMACHIN": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 325.0,
-    "ref_low": 305.45,
-    "ref_close": 321.2,
-    "price_change_pct": 2.47,
-    "deliv_pct": 63.9,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-11-23T03:46:33.591502",
-    "em_high_breach_last_price": 348.6499938964844
+    "trigger_date": "2026-12-08",
+    "ref_high": 294.35,
+    "ref_low": 283.0,
+    "ref_close": 284.9,
+    "price_change_pct": -2.5,
+    "deliv_pct": 61.9,
+    "direction": "down",
+    "status": "Active"
   },
   "GLOBE": {
     "trigger_date": "2026-11-20",
@@ -376,20 +370,14 @@
     "em_low_breach_last_price": 10.479999542236328
   },
   "MUTHOOTCAP": {
-    "trigger_date": "2026-11-25",
-    "ref_high": 193.99,
-    "ref_low": 187.33,
-    "ref_close": 191.99,
-    "price_change_pct": 2.49,
-    "deliv_pct": 89.0,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-11-26",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-11-26T03:46:24.207780",
-    "em_high_breach_last_price": 194.0
+    "trigger_date": "2026-12-08",
+    "ref_high": 198.0,
+    "ref_low": 188.05,
+    "ref_close": 189.32,
+    "price_change_pct": -2.45,
+    "deliv_pct": 72.6,
+    "direction": "down",
+    "status": "Active"
   },
   "XCHANGING": {
     "trigger_date": "2026-11-25",
@@ -536,20 +524,14 @@
     "em_high_breach_last_price": 44.68000030517578
   },
   "INCREDIBLE": {
-    "trigger_date": "2026-11-26",
-    "ref_high": 29.98,
-    "ref_low": 29.16,
-    "ref_close": 29.88,
-    "price_change_pct": 2.47,
-    "deliv_pct": 86.7,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-11-27",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-11-27T03:46:22.407925",
-    "em_high_breach_last_price": 30.170000076293945
+    "trigger_date": "2026-12-08",
+    "ref_high": 29.95,
+    "ref_low": 29.21,
+    "ref_close": 29.22,
+    "price_change_pct": -2.44,
+    "deliv_pct": 91.4,
+    "direction": "down",
+    "status": "Active"
   },
   "GILLANDERS": {
     "trigger_date": "2026-11-26",
@@ -568,20 +550,14 @@
     "em_low_breach_last_price": 89.11000061035156
   },
   "PRIMESECU": {
-    "trigger_date": "2026-11-26",
-    "ref_high": 310.4,
-    "ref_low": 295.35,
-    "ref_close": 297.25,
-    "price_change_pct": -2.46,
-    "deliv_pct": 92.8,
+    "trigger_date": "2026-12-08",
+    "ref_high": 310.5,
+    "ref_low": 299.25,
+    "ref_close": 300.05,
+    "price_change_pct": -2.45,
+    "deliv_pct": 69.5,
     "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-11-27",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-11-27T05:30:04.404693",
-    "em_low_breach_last_price": 295.25
+    "status": "Active"
   },
   "SADBHAV": {
     "trigger_date": "2026-11-26",
@@ -1578,6 +1554,66 @@
     "ref_close": 15.93,
     "price_change_pct": 2.44,
     "deliv_pct": 65.0,
+    "direction": "up",
+    "status": "Active"
+  },
+  "BRIGHTOUTD": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 376.0,
+    "ref_low": 339.15,
+    "ref_close": 343.6,
+    "price_change_pct": -2.5,
+    "deliv_pct": 84.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "RPPINFRA": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 46.93,
+    "ref_low": 45.05,
+    "ref_close": 45.43,
+    "price_change_pct": -2.49,
+    "deliv_pct": 73.3,
+    "direction": "down",
+    "status": "Active"
+  },
+  "GANESHCP": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 175.73,
+    "ref_low": 169.5,
+    "ref_close": 169.69,
+    "price_change_pct": -2.49,
+    "deliv_pct": 77.9,
+    "direction": "down",
+    "status": "Active"
+  },
+  "CHOLAFIN": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 1781.6,
+    "ref_low": 1717.1,
+    "ref_close": 1759.5,
+    "price_change_pct": 2.49,
+    "deliv_pct": 63.6,
+    "direction": "up",
+    "status": "Active"
+  },
+  "3IINFOLTD": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 17.7,
+    "ref_low": 16.75,
+    "ref_close": 16.89,
+    "price_change_pct": -2.48,
+    "deliv_pct": 77.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "HONDAPOWER": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 1946.0,
+    "ref_low": 1866.2,
+    "ref_close": 1923.2,
+    "price_change_pct": 2.44,
+    "deliv_pct": 63.6,
     "direction": "up",
     "status": "Active"
   }

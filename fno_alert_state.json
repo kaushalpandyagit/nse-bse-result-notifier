@@ -788,16 +788,10 @@
     "fno_low_breach_last_price": 490.3999938964844
   },
   "GLOBALE": {
-    "trigger_date": "2026-11-04",
-    "ref_high": 10.94,
-    "ref_low": 9.86,
-    "status": "Breached High",
-    "session_date": "2026-11-05",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-11-05T03:46:36.855101",
-    "fno_high_breach_last_price": 10.989999771118164
+    "trigger_date": "2026-12-08",
+    "ref_high": 10.8,
+    "ref_low": 10.2,
+    "status": "Active"
   },
   "RUSTOMJEE": {
     "trigger_date": "2026-11-04",
@@ -1106,9 +1100,9 @@
     "fno_low_breach_last_price": 142.0
   },
   "NTCIND": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 141.0,
-    "ref_low": 133.65,
+    "trigger_date": "2026-12-08",
+    "ref_high": 138.0,
+    "ref_low": 135.0,
     "status": "Active"
   },
   "ARIHANT": {
@@ -2994,5 +2988,53 @@
     ],
     "fno_low_breach_last_alert": "2026-12-08T04:30:00.481856",
     "fno_low_breach_last_price": 35.75
+  },
+  "MUKTAARTS": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 47.99,
+    "ref_low": 47.3,
+    "status": "Active"
+  },
+  "SOMICONVEY": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 80.0,
+    "ref_low": 77.09,
+    "status": "Active"
+  },
+  "JUNIPER": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 205.5,
+    "ref_low": 194.51,
+    "status": "Active"
+  },
+  "TRUALT": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 304.2,
+    "ref_low": 295.55,
+    "status": "Active"
+  },
+  "RSDFIN": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 94.99,
+    "ref_low": 82.32,
+    "status": "Active"
+  },
+  "BUTTERFLY": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 595.9,
+    "ref_low": 578.25,
+    "status": "Active"
+  },
+  "PRECAM": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 112.89,
+    "ref_low": 103.02,
+    "status": "Active"
+  },
+  "SAYAJIHOTL": {
+    "trigger_date": "2026-12-08",
+    "ref_high": 320.0,
+    "ref_low": 299.0,
+    "status": "Active"
   }
 }
