@@ -2909,7 +2909,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 5712.0,
     "ref_low": 5603.5,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-08T08:16:09.620752",
+    "fno_high_breach_last_price": 5770.0
   },
   "MAGNUM": {
     "trigger_date": "2026-12-04",
@@ -2933,7 +2939,13 @@
     "trigger_date": "2026-12-07",
     "ref_high": 6.49,
     "ref_low": 6.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-08T08:16:11.555113",
+    "fno_low_breach_last_price": 5.989999771118164
   },
   "TTKPRESTIG": {
     "trigger_date": "2026-12-07",

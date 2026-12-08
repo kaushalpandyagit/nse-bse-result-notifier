@@ -32583,7 +32583,12 @@
       "ag": 0.685359,
       "al": 0.878713,
       "last_close": 116.12,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T08:17:54.426800",
+      "rsi_bounce_last_price": 116.19999694824219
     },
     "AEROENTER": {
       "mcap_cr": 1448.0,
@@ -34424,7 +34429,12 @@
       "ag": 4.161274,
       "al": 4.703746,
       "last_close": 401.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T08:17:56.207843",
+      "rsi_bounce_last_price": 406.75
     },
     "HMAAGRO": {
       "mcap_cr": 2101.0,
@@ -37955,7 +37965,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:32"
+    "last_check": "13:47"
   },
   "gapup_try": {
     "date": "2026-12-08",
