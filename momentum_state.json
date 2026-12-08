@@ -23216,7 +23216,11 @@
       "rsi_al": 3.389709,
       "rs_rank": 90.3,
       "session_date": "2026-12-08",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-08T07:18:02.921852",
+      "zanger_last_price": 589.9500122070312
     },
     "TIMETECHNO": {
       "sma50": 182.43859954833985,
@@ -37940,7 +37944,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:48"
   },
   "gapup_try": {
     "date": "2026-12-08",
