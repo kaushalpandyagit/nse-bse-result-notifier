@@ -1491,7 +1491,13 @@
     "price_change_pct": 2.48,
     "deliv_pct": 99.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-08T05:16:17.628290",
+    "em_high_breach_last_price": 26.93000030517578
   },
   "KDGREEN": {
     "trigger_date": "2026-12-07",
