@@ -3104,10 +3104,11 @@
       "rs_rank": 91.2,
       "session_date": "2026-12-08",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
-      "zanger_last_alert": "2026-12-08T04:16:32.442606",
-      "zanger_last_price": 2518.699951171875
+      "zanger_last_alert": "2026-12-08T08:01:37.386878",
+      "zanger_last_price": 2487.89990234375
     },
     "BHARATCOAL": {
       "sma50": 31.212799911499022,
@@ -34132,7 +34133,12 @@
       "ag": 8.999852,
       "al": 7.66065,
       "last_close": 1658.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T08:02:48.390138",
+      "rsi_bounce_last_price": 1662.0
     },
     "GLOBAL": {
       "mcap_cr": 729.0,
@@ -34793,7 +34799,12 @@
       "ag": 0.370536,
       "al": 0.407316,
       "last_close": 55.06,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T08:02:50.228978",
+      "rsi_bounce_last_price": 55.7599983215332
     },
     "RAMCOSYS": {
       "mcap_cr": 2187.0,
@@ -37944,7 +37955,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-08",
