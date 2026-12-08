@@ -2105,7 +2105,13 @@
     "trigger_date": "2026-12-07",
     "ref_high": 725.0,
     "ref_low": 710.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-08T04:16:03.251439",
+    "fno_high_breach_last_price": 745.25
   },
   "GSS": {
     "trigger_date": "2026-11-24",

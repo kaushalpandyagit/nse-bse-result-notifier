@@ -3103,7 +3103,11 @@
       "rsi_al": 12.456598,
       "rs_rank": 91.2,
       "session_date": "2026-12-08",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-08T04:16:32.442606",
+      "zanger_last_price": 2518.699951171875
     },
     "BHARATCOAL": {
       "sma50": 31.212799911499022,
@@ -26782,7 +26786,12 @@
       "rsi_ema_200": 48.6299,
       "ag": 2.776152,
       "al": 3.395454,
-      "last_close": 504.8
+      "last_close": 504.8,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:03.970749",
+      "rsi_bounce_last_price": 507.6000061035156
     },
     "CAPLIPOINT": {
       "mcap_cr": 15693.375498461719,
@@ -27390,7 +27399,12 @@
       "rsi_ema_200": 57.6168,
       "ag": 4.658446,
       "al": 3.734008,
-      "last_close": 373.55
+      "last_close": 373.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:05.817438",
+      "rsi_bounce_last_price": 373.6499938964844
     },
     "DOMS": {
       "mcap_cr": 14252.6557096,
@@ -31373,7 +31387,12 @@
       "rsi_ema_200": 51.4808,
       "ag": 5.23242,
       "al": 6.801691,
-      "last_close": 1024.8
+      "last_close": 1024.8,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:10.723189",
+      "rsi_bounce_last_price": 1037.300048828125
     },
     "SUNFLAG": {
       "mcap_cr": 7028.558472,
@@ -33005,7 +33024,12 @@
       "ag": 0.578469,
       "al": 0.715679,
       "last_close": 103.97,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:13.188642",
+      "rsi_bounce_last_price": 104.0
     },
     "BGRENERGY": {
       "mcap_cr": 2090.0,
@@ -33033,7 +33057,12 @@
       "ag": 5.603779,
       "al": 6.126418,
       "last_close": 343.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:14.500101",
+      "rsi_bounce_last_price": 352.1000061035156
     },
     "BIL": {
       "mcap_cr": 1405.0,
@@ -33131,7 +33160,12 @@
       "ag": 2.088615,
       "al": 2.718032,
       "last_close": 141.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:16.400440",
+      "rsi_bounce_last_price": 146.97999572753906
     },
     "BOROLTD": {
       "mcap_cr": 3747.0,
@@ -33501,7 +33535,12 @@
       "ag": 3.599039,
       "al": 5.759066,
       "last_close": 475.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:17.915938",
+      "rsi_bounce_last_price": 495.0
     },
     "DIFFNKG": {
       "mcap_cr": 1666.0,
@@ -33768,7 +33807,12 @@
       "ag": 1.356808,
       "al": 2.275988,
       "last_close": 356.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:19.872378",
+      "rsi_bounce_last_price": 357.0
     },
     "FILATEX": {
       "mcap_cr": 5213.0,
@@ -34292,7 +34336,12 @@
       "ag": 0.169748,
       "al": 0.138676,
       "last_close": 24.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:21.496283",
+      "rsi_bounce_last_price": 24.34000015258789
     },
     "HUBTOWN": {
       "mcap_cr": 3393.0,
@@ -34531,7 +34580,12 @@
       "ag": 2.823634,
       "al": 3.748653,
       "last_close": 528.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T04:18:23.011383",
+      "rsi_bounce_last_price": 529.5999755859375
     },
     "PATELRMART": {
       "mcap_cr": 791.0,
