@@ -491,11 +491,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-08T03:46:05.425913",
-    "custom_last_price": 155.89999389648438,
+    "custom_last_alert": "2026-12-08T09:16:07.598883",
+    "custom_last_price": 153.0,
     "session_date": "2026-12-08",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {
@@ -1411,6 +1412,15 @@
     "day_low": 45.0,
     "baseline_rsi": 0.0,
     "mcap_cr": 95.5575,
+    "exchange": "NSE"
+  },
+  "KAMOPAINTS": {
+    "result_date": "2026-12-08T00:00:00",
+    "filed_at": "2026-12-08T14:42:10",
+    "day_high": 4.150000095367432,
+    "day_low": 3.809999942779541,
+    "baseline_rsi": 44.14607070423431,
+    "mcap_cr": 139.32000656127929,
     "exchange": "NSE"
   }
 }

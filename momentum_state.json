@@ -12667,7 +12667,11 @@
       "rsi_al": 6.799189,
       "rs_rank": 98.7,
       "session_date": "2026-12-08",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-08T09:17:19.858450",
+      "rsi_high60_last_price": 1185.9000244140625
     },
     "KAJARIACER": {
       "sma50": 1193.1959936523438,
@@ -23221,7 +23225,9 @@
         "H2"
       ],
       "zanger_last_alert": "2026-12-08T07:18:02.921852",
-      "zanger_last_price": 589.9500122070312
+      "zanger_last_price": 589.9500122070312,
+      "rsi_high60_last_alert": "2026-12-08T09:18:04.197383",
+      "rsi_high60_last_price": 591.75
     },
     "TIMETECHNO": {
       "sma50": 182.43859954833985,
@@ -36735,7 +36741,9 @@
     "KPITTECH": "2026-12-07",
     "INTELLECT": "2026-12-07",
     "JWL": "2026-12-07",
-    "BORANA": "2026-12-07"
+    "BORANA": "2026-12-07",
+    "SBICARD": "2026-12-08",
+    "AFCONS": "2026-12-08"
   },
   "early_universe": {
     "ABFRL": {
@@ -37880,31 +37888,33 @@
     "GAIL": "2026-12-07",
     "DRREDDY": "2026-12-07",
     "CIPLA": "2026-12-07",
-    "NEULANDLAB": "2026-12-07"
+    "NEULANDLAB": "2026-12-07",
+    "STARHEALTH": "2026-12-08",
+    "ASAHIINDIA": "2026-12-08"
   },
   "tight_scan": {
-    "date": "2026-12-07",
-    "at": "14:47",
-    "set_up": 128,
-    "priced": 120,
+    "date": "2026-12-08",
+    "at": "14:48",
+    "set_up": 115,
+    "priced": 105,
     "src": "yahoo",
-    "hits": 4
+    "hits": 2
   },
   "early_scan": {
-    "date": "2026-12-07",
-    "at": "14:47",
-    "set_up": 12,
-    "priced": 9,
+    "date": "2026-12-08",
+    "at": "14:48",
+    "set_up": 5,
+    "priced": 3,
     "src": "yahoo",
-    "hits": 1
+    "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-07",
-    "at": "14:47",
-    "set_up": 157,
-    "priced": 131,
+    "date": "2026-12-08",
+    "at": "14:48",
+    "set_up": 88,
+    "priced": 72,
     "src": "yahoo",
-    "hits": 5
+    "hits": 2
   },
   "last_sector_report_date": "2026-12-08",
   "ipo_watch": {
@@ -37974,7 +37984,7 @@
         "at": "12:01"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
