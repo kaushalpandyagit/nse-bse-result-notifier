@@ -7,7 +7,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 67.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-08T10:01:36.980687",
+    "em_low_breach_last_price": 125.22000122070312
   },
   "ANNAPURNA": {
     "trigger_date": "2026-11-24",
@@ -1239,7 +1245,13 @@
     "price_change_pct": 2.45,
     "deliv_pct": 60.3,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-08T10:01:38.853650",
+    "em_low_breach_last_price": 226.0
   },
   "TFL": {
     "trigger_date": "2026-12-03",
