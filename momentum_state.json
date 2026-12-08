@@ -17894,7 +17894,12 @@
       "rsi_al": 9.758286,
       "rs_rank": 97.2,
       "session_date": "2026-12-08",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-08T09:47:14.958688",
+      "ema21_pullback_last_price": 1668.5999755859375,
+      "ema21_sent": true
     },
     "QPOWER": {
       "sma50": 1504.8180053710937,
@@ -25802,7 +25807,12 @@
       "rsi_ema_200": 45.9718,
       "ag": 2.270278,
       "al": 2.919123,
-      "last_close": 420.75
+      "last_close": 420.75,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T09:47:48.911540",
+      "rsi_bounce_last_price": 423.5
     },
     "AARTIIND": {
       "mcap_cr": 16357.822252379516,
@@ -28804,7 +28814,12 @@
       "rsi_ema_200": 47.9131,
       "ag": 0.438482,
       "al": 0.67208,
-      "last_close": 60.52
+      "last_close": 60.52,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T09:47:51.030491",
+      "rsi_bounce_last_price": 60.400001525878906
     },
     "JAINREC": {
       "mcap_cr": 9615.815996486333,
