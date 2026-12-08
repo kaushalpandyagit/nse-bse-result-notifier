@@ -957,7 +957,13 @@
     "price_change_pct": 2.46,
     "deliv_pct": 66.5,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-08T03:46:26.204856",
+    "em_low_breach_last_price": 111.55000305175781
   },
   "AMJLAND": {
     "trigger_date": "2026-12-01",
@@ -1153,7 +1159,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 76.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-08T03:46:27.478039",
+    "em_high_breach_last_price": 4698.0
   },
   "SONATSOFTW": {
     "trigger_date": "2026-12-02",
@@ -1395,7 +1407,13 @@
     "price_change_pct": 2.42,
     "deliv_pct": 92.4,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-08T03:46:29.453254",
+    "em_high_breach_last_price": 97.47000122070312
   },
   "GRANDOAK": {
     "trigger_date": "2026-12-04",
@@ -1487,7 +1505,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 77.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-08T03:46:31.472819",
+    "em_low_breach_last_price": 23.200000762939453
   },
   "PARIN": {
     "trigger_date": "2026-12-07",
@@ -1497,7 +1521,13 @@
     "price_change_pct": 2.45,
     "deliv_pct": 90.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-08T03:46:32.739611",
+    "em_high_breach_last_price": 676.0
   },
   "IVZSILVER": {
     "trigger_date": "2026-12-07",
