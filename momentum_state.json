@@ -23042,7 +23042,12 @@
       "rsi_al": 4.106039,
       "rs_rank": 96.6,
       "session_date": "2026-12-08",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-08T06:17:06.800048",
+      "ema21_pullback_last_price": 694.0499877929688,
+      "ema21_sent": true
     },
     "THOMASCOOK": {
       "sma50": 106.47920059204101,
