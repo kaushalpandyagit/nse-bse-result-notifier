@@ -2909,7 +2909,13 @@
     "trigger_date": "2026-12-07",
     "ref_high": 513.05,
     "ref_low": 489.7,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-08",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-08T04:01:17.771912",
+    "fno_high_breach_last_price": 514.4500122070312
   },
   "ELECTHERM": {
     "trigger_date": "2026-12-07",
