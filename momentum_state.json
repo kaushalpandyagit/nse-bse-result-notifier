@@ -33155,7 +33155,12 @@
       "ag": 2.925561,
       "al": 5.456525,
       "last_close": 271.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T07:02:49.457157",
+      "rsi_bounce_last_price": 277.75
     },
     "BLISSGVS": {
       "mcap_cr": 6907.0,
@@ -33188,7 +33193,12 @@
       "ag": 0.515607,
       "al": 0.636169,
       "last_close": 52.37,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T07:02:50.716688",
+      "rsi_bounce_last_price": 53.290000915527344
     },
     "BLSE": {
       "mcap_cr": 2672.0,
@@ -33296,7 +33306,12 @@
       "ag": 1.462421,
       "al": 1.550602,
       "last_close": 278.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-08T07:02:52.056521",
+      "rsi_bounce_last_price": 281.20001220703125
     },
     "CARRARO": {
       "mcap_cr": 2954.0,
@@ -37925,7 +37940,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:32"
   },
   "gapup_try": {
     "date": "2026-12-08",
