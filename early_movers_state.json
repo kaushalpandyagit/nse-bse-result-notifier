@@ -1561,7 +1561,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 65.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-09T06:01:33.619345",
+    "em_low_breach_last_price": 15.59000015258789
   },
   "BRIGHTOUTD": {
     "trigger_date": "2026-12-08",

@@ -3035,7 +3035,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 304.2,
     "ref_low": 295.55,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T06:01:29.710418",
+    "fno_low_breach_last_price": 295.29998779296875
   },
   "RSDFIN": {
     "trigger_date": "2026-12-08",
