@@ -33307,7 +33307,12 @@
       "ag": 1.343985,
       "al": 1.197345,
       "last_close": 146.62,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T06:17:15.339848",
+      "rsi_bounce_last_price": 148.7899932861328
     },
     "DBOL": {
       "mcap_cr": 1076.0,
@@ -34346,7 +34351,12 @@
       "ag": 1.413907,
       "al": 2.17288,
       "last_close": 271.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T06:17:17.101934",
+      "rsi_bounce_last_price": 273.8999938964844
     },
     "INTLCONV": {
       "mcap_cr": 480.0,
@@ -35194,7 +35204,12 @@
       "ag": 32.480938,
       "al": 35.925949,
       "last_close": 4418.8999,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T06:17:18.722541",
+      "rsi_bounce_last_price": 4523.0
     },
     "UNITEDPOLY": {
       "mcap_cr": 1358.0,
