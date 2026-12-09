@@ -26649,7 +26649,12 @@
       "rsi_ema_200": 50.0347,
       "ag": 8.091082,
       "al": 10.131763,
-      "last_close": 1016.8
+      "last_close": 1016.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T07:18:39.751890",
+      "rsi_bounce_last_price": 1027.5
     },
     "CARTRADE": {
       "mcap_cr": 12286.3684625,
@@ -38436,7 +38441,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:48"
   },
   "gapup_try": {
     "date": "2026-12-09",

@@ -303,7 +303,13 @@
     "price_change_pct": 2.47,
     "deliv_pct": 63.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-09T07:16:32.568275",
+    "em_low_breach_last_price": 0.800000011920929
   },
   "PRITIKAUTO": {
     "trigger_date": "2026-11-25",
