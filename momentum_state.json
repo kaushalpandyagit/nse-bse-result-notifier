@@ -28312,7 +28312,12 @@
       "rsi_ema_200": 46.8063,
       "ag": 0.980179,
       "al": 1.049193,
-      "last_close": 146.11
+      "last_close": 146.11,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:47:41.170243",
+      "rsi_bounce_last_price": 150.3300018310547
     },
     "IIFL": {
       "mcap_cr": 22904.78595582345,
@@ -28686,7 +28691,12 @@
       "rsi_ema_200": 49.0641,
       "ag": 2.172213,
       "al": 3.218003,
-      "last_close": 347.9
+      "last_close": 347.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:47:42.643200",
+      "rsi_bounce_last_price": 349.95001220703125
     },
     "JKTYRE": {
       "mcap_cr": 10852.658993510908,
@@ -33015,7 +33025,12 @@
       "ag": 1.939429,
       "al": 2.601743,
       "last_close": 140.81,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:47:46.547426",
+      "rsi_bounce_last_price": 145.88999938964844
     },
     "BOROLTD": {
       "mcap_cr": 3747.0,
@@ -33235,7 +33250,12 @@
       "ag": 1.284846,
       "al": 1.250156,
       "last_close": 227.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:47:47.728310",
+      "rsi_bounce_last_price": 230.97999572753906
     },
     "CYIENTDLM": {
       "mcap_cr": 6835.0,
@@ -34783,7 +34803,12 @@
       "ag": 0.606407,
       "al": 0.882014,
       "last_close": 70.94,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:47:50.530944",
+      "rsi_bounce_last_price": 72.33000183105469
     },
     "MANINDS": {
       "mcap_cr": 5473.4,
@@ -35078,7 +35103,12 @@
       "ag": 4.284327,
       "al": 6.27884,
       "last_close": 944.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:47:52.200829",
+      "rsi_bounce_last_price": 949.4000244140625
     },
     "SCHAND": {
       "mcap_cr": 414.0,
@@ -38308,9 +38338,22 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-09",
-    "sent": {},
+    "sent": {
+      "KELLTONTEC": {
+        "price": 13.24,
+        "at": "10:17"
+      },
+      "CRAMC": {
+        "price": 220.55,
+        "at": "10:17"
+      },
+      "SAMMAANCAP": {
+        "price": 133.75,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-09",

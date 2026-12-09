@@ -1591,7 +1591,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 77.9,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-09T04:46:20.794679",
+    "em_low_breach_last_price": 167.22000122070312
   },
   "CHOLAFIN": {
     "trigger_date": "2026-12-08",
