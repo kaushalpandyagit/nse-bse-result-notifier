@@ -3005,7 +3005,13 @@
     "trigger_date": "2026-12-07",
     "ref_high": 33.44,
     "ref_low": 31.62,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-09T08:29:58.921136",
+    "fno_high_breach_last_price": 34.0
   },
   "KMSUGAR": {
     "trigger_date": "2026-12-07",
