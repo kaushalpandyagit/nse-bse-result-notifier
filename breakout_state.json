@@ -17,18 +17,22 @@
   "custom_alert_ALLETEC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-01T08:45:47.680882",
-    "custom_last_price": 106.9000015258789,
+    "custom_last_alert": "2026-12-09T08:45:54.195021",
+    "custom_last_price": 105.44999694824219,
     "session_date": "2026-12-09",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BASILIC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-08T08:45:46.349478",
-    "custom_last_price": 140.5,
+    "custom_last_alert": "2026-12-09T08:45:55.834615",
+    "custom_last_price": 147.0,
     "session_date": "2026-12-09",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BEACON_price": {
     "alerted": false,
@@ -61,10 +65,12 @@
   "custom_alert_EMMIL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-04T09:01:09.279327",
-    "custom_last_price": 95.3499984741211,
+    "custom_last_alert": "2026-12-09T08:45:59.077336",
+    "custom_last_price": 96.5999984741211,
     "session_date": "2026-12-09",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_ESFL_price": {
     "alerted": false,
@@ -368,10 +374,12 @@
   "custom_alert_BASILIC_open_change_rs": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-08T08:45:45.660446",
-    "custom_last_price": 140.5,
+    "custom_last_alert": "2026-12-09T08:45:55.242332",
+    "custom_last_price": 147.0,
     "session_date": "2026-12-09",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
