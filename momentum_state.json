@@ -29280,7 +29280,12 @@
       "rsi_ema_200": 50.4106,
       "ag": 2.13674,
       "al": 2.730864,
-      "last_close": 405.3
+      "last_close": 405.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T07:47:42.752878",
+      "rsi_bounce_last_price": 408.04998779296875
     },
     "LUMAXIND": {
       "mcap_cr": 5077.2206358,
@@ -38451,7 +38456,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:48"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-12-09",

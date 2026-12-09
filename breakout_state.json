@@ -116,11 +116,12 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-09T04:02:05.027134",
-    "custom_last_price": 54.209999084472656,
+    "custom_last_alert": "2026-12-09T07:46:01.297028",
+    "custom_last_price": 52.0,
     "session_date": "2026-12-09",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
@@ -1669,6 +1670,51 @@
     "day_low": 170.85000610351562,
     "baseline_rsi": 40.96808106771958,
     "mcap_cr": 3827.2359337263642,
+    "exchange": "NSE"
+  },
+  "BLBLIMITED": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-09T13:10:47",
+    "day_high": 14.399999618530273,
+    "day_low": 13.920000076293945,
+    "baseline_rsi": 37.76637589681245,
+    "mcap_cr": 73.85276683765468,
+    "exchange": "NSE"
+  },
+  "ESDS": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-09T13:05:13",
+    "day_high": 1132.9000244140625,
+    "day_low": 1072.0,
+    "baseline_rsi": 43.66378886596576,
+    "mcap_cr": 12841.515694511108,
+    "exchange": "NSE"
+  },
+  "FLAIR": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-09T13:03:40",
+    "day_high": 240.25,
+    "day_low": 236.5,
+    "baseline_rsi": 45.11438802656815,
+    "mcap_cr": 2507.3559782917664,
+    "exchange": "NSE"
+  },
+  "INVENTURE": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-09T13:00:30",
+    "day_high": 0.8899999856948853,
+    "day_low": 0.8600000143051147,
+    "baseline_rsi": 46.78871491675336,
+    "mcap_cr": 91.35000050067902,
+    "exchange": "NSE"
+  },
+  "ZEELEARN": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-09T12:58:58",
+    "day_high": 6.099999904632568,
+    "day_low": 5.710000038146973,
+    "baseline_rsi": 48.08411384800333,
+    "mcap_cr": 193.56412450876493,
     "exchange": "NSE"
   }
 }
