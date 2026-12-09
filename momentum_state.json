@@ -11017,7 +11017,11 @@
       "rsi_al": 12.975705,
       "rs_rank": 92.0,
       "session_date": "2026-12-09",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-09T09:30:17.844104",
+      "rsi_high60_last_price": 2351.60009765625
     },
     "INOXWIND": {
       "sma50": 61.79239990234375,
@@ -26741,7 +26745,12 @@
       "rsi_ema_200": 53.9942,
       "ag": 2.191789,
       "al": 2.789022,
-      "last_close": 372.65
+      "last_close": 372.65,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T09:30:57.000379",
+      "rsi_bounce_last_price": 383.20001220703125
     },
     "CELLO": {
       "mcap_cr": 8003.225755062637,
@@ -29185,7 +29194,12 @@
       "rsi_ema_200": 54.8517,
       "ag": 2.703126,
       "al": 3.381679,
-      "last_close": 321.75
+      "last_close": 321.75,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T09:30:58.450331",
+      "rsi_bounce_last_price": 324.0
     },
     "LALPATHLAB": {
       "mcap_cr": 34087.5769709707,

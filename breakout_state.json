@@ -363,11 +363,10 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-12-03T09:03:26.609693",
-    "spread_last_price": 3.078078078078078,
-    "session_date": "2026-12-03",
+    "spread_last_alert": "2026-12-09T09:31:16.056556",
+    "spread_last_price": 3.2309905827394005,
+    "session_date": "2026-12-09",
     "alert_slots": [
-      "H1",
       "H2"
     ]
   },
@@ -1732,6 +1731,24 @@
     "day_low": 263.8500061035156,
     "baseline_rsi": 70.61644388512428,
     "mcap_cr": 2795.374380625708,
+    "exchange": "NSE"
+  },
+  "AAREYDRUGS": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-09T14:33:52",
+    "day_high": 111.75,
+    "day_low": 104.97000122070312,
+    "baseline_rsi": 54.64320141332851,
+    "mcap_cr": 356.195336025,
+    "exchange": "NSE"
+  },
+  "ABCIND": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-09T14:32:28",
+    "day_high": 164.89999389648438,
+    "day_low": 157.5500030517578,
+    "baseline_rsi": 37.60134464144095,
+    "mcap_cr": 351.90112232110596,
     "exchange": "NSE"
   }
 }
