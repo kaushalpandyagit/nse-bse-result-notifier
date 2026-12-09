@@ -1581,7 +1581,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 73.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-09T05:46:06.070654",
+    "em_high_breach_last_price": 48.58000183105469
   },
   "GANESHCP": {
     "trigger_date": "2026-12-08",

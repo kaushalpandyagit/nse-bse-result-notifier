@@ -33063,7 +33063,12 @@
       "ag": 13.79826,
       "al": 17.193127,
       "last_close": 1690.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T05:47:04.025705",
+      "rsi_bounce_last_price": 1710.0
     },
     "CANTABIL": {
       "mcap_cr": 2182.0,
@@ -34973,7 +34978,12 @@
       "ag": 1.996954,
       "al": 3.044975,
       "last_close": 479.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T05:47:05.886116",
+      "rsi_bounce_last_price": 482.95001220703125
     },
     "MOREPENLAB": {
       "mcap_cr": 4921.0,
@@ -38370,10 +38380,14 @@
       "SAMMAANCAP": {
         "price": 133.75,
         "at": "10:17"
+      },
+      "INOXGREEN": {
+        "price": 118.44,
+        "at": "11:17"
       }
     },
     "followup": false,
-    "last_check": "10:48"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-09",
