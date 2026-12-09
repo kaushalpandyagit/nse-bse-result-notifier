@@ -2423,7 +2423,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 361.5,
     "ref_low": 308.4,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T04:02:17.015226",
+    "fno_low_breach_last_price": 303.6000061035156
   },
   "TREEHOUSE": {
     "trigger_date": "2026-11-27",
@@ -2993,7 +2999,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 47.99,
     "ref_low": 47.3,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T04:02:25.594094",
+    "fno_low_breach_last_price": 47.29999923706055
   },
   "SOMICONVEY": {
     "trigger_date": "2026-12-08",
@@ -3017,7 +3029,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 94.99,
     "ref_low": 82.32,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T04:02:28.631392",
+    "fno_low_breach_last_price": 81.0199966430664
   },
   "BUTTERFLY": {
     "trigger_date": "2026-12-08",
