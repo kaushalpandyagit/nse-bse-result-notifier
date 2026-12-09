@@ -1583,7 +1583,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 84.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-09T08:01:31.109140",
+    "em_low_breach_last_price": 335.0
   },
   "RPPINFRA": {
     "trigger_date": "2026-12-08",

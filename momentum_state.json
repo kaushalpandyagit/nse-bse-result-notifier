@@ -27166,7 +27166,12 @@
       "rsi_ema_200": 53.0028,
       "ag": 2.88975,
       "al": 2.810154,
-      "last_close": 219.11
+      "last_close": 219.11,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T08:02:41.477654",
+      "rsi_bounce_last_price": 219.5500030517578
     },
     "DEEPAKFERT": {
       "mcap_cr": 19064.736569211793,
@@ -33450,7 +33455,12 @@
       "ag": 3.395536,
       "al": 5.347705,
       "last_close": 476.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T08:02:43.636155",
+      "rsi_bounce_last_price": 487.79998779296875
     },
     "DIFFNKG": {
       "mcap_cr": 1666.0,
@@ -38456,7 +38466,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-09",
