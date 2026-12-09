@@ -286,10 +286,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-08T09:02:47.267204",
-    "spread_last_price": 3.756155035807416,
+    "spread_last_alert": "2026-12-09T05:04:49.134396",
+    "spread_last_price": 3.6923076923076925,
     "session_date": "2026-12-09",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "arb_BALAMINES": {
     "spread_last_alert": "2026-12-02T07:17:22.008838",

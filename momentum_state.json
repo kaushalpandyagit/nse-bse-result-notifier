@@ -32416,7 +32416,12 @@
       "ag": 0.145302,
       "al": 0.163172,
       "last_close": 201.02,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T05:03:53.420824",
+      "rsi_bounce_last_price": 201.60000610351562
     },
     "AGARWALEYE": {
       "mcap_cr": 18291.0,
@@ -33339,7 +33344,12 @@
       "ag": 3.827699,
       "al": 5.511665,
       "last_close": 621.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T05:03:55.544858",
+      "rsi_bounce_last_price": 626.9500122070312
     },
     "DENTALKART": {
       "mcap_cr": 820.0,
@@ -38353,7 +38363,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-09",
