@@ -2495,7 +2495,13 @@
     "trigger_date": "2026-11-30",
     "ref_high": 275.52,
     "ref_low": 255.51,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-09T03:46:19.325933",
+    "fno_high_breach_last_price": 277.45001220703125
   },
   "LICI": {
     "trigger_date": "2026-11-30",
@@ -2993,13 +2999,25 @@
     "trigger_date": "2026-12-08",
     "ref_high": 47.99,
     "ref_low": 47.3,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T03:46:29.158077",
+    "fno_low_breach_last_price": 47.29999923706055
   },
   "SOMICONVEY": {
     "trigger_date": "2026-12-08",
     "ref_high": 80.0,
     "ref_low": 77.09,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-09T03:46:30.857734",
+    "fno_high_breach_last_price": 80.69000244140625
   },
   "JUNIPER": {
     "trigger_date": "2026-12-08",
@@ -3017,7 +3035,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 94.99,
     "ref_low": 82.32,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T03:46:34.247668",
+    "fno_low_breach_last_price": 81.0
   },
   "BUTTERFLY": {
     "trigger_date": "2026-12-08",

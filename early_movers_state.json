@@ -531,7 +531,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 91.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-09T03:46:39.967752",
+    "em_high_breach_last_price": 29.950000762939453
   },
   "GILLANDERS": {
     "trigger_date": "2026-11-26",
