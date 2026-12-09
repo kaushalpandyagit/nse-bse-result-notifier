@@ -1104,20 +1104,14 @@
     "em_low_breach_last_price": 18.0
   },
   "HBESD": {
-    "trigger_date": "2026-12-02",
-    "ref_high": 76.79,
-    "ref_low": 71.0,
-    "ref_close": 75.02,
-    "price_change_pct": -2.44,
-    "deliv_pct": 71.3,
-    "direction": "down",
-    "status": "Breached High",
-    "session_date": "2026-12-03",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-12-03T03:46:24.658203",
-    "em_high_breach_last_price": 76.9000015258789
+    "trigger_date": "2026-12-09",
+    "ref_high": 81.9,
+    "ref_low": 73.0,
+    "ref_close": 77.93,
+    "price_change_pct": 2.46,
+    "deliv_pct": 94.0,
+    "direction": "up",
+    "status": "Active"
   },
   "GHCL": {
     "trigger_date": "2026-12-02",
@@ -1338,20 +1332,14 @@
     "em_high_breach_last_price": 21.700000762939453
   },
   "ORBTEXP": {
-    "trigger_date": "2026-12-04",
-    "ref_high": 264.99,
-    "ref_low": 251.45,
-    "ref_close": 263.26,
-    "price_change_pct": 2.47,
-    "deliv_pct": 69.9,
+    "trigger_date": "2026-12-09",
+    "ref_high": 266.0,
+    "ref_low": 250.0,
+    "ref_close": 260.19,
+    "price_change_pct": 2.46,
+    "deliv_pct": 73.4,
     "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-12-07",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-12-07T04:05:03.799865",
-    "em_high_breach_last_price": 267.510009765625
+    "status": "Active"
   },
   "KOTYARK": {
     "trigger_date": "2026-12-04",
@@ -1650,6 +1638,86 @@
     "ref_close": 1923.2,
     "price_change_pct": 2.44,
     "deliv_pct": 63.6,
+    "direction": "up",
+    "status": "Active"
+  },
+  "COMPEAU": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 365.85,
+    "ref_low": 352.0,
+    "ref_close": 359.8,
+    "price_change_pct": 2.49,
+    "deliv_pct": 76.7,
+    "direction": "up",
+    "status": "Active"
+  },
+  "KUSUMGAR": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 551.75,
+    "ref_low": 523.2,
+    "ref_close": 528.2,
+    "price_change_pct": -2.48,
+    "deliv_pct": 65.3,
+    "direction": "down",
+    "status": "Active"
+  },
+  "KRITINUT": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 69.85,
+    "ref_low": 67.5,
+    "ref_close": 67.69,
+    "price_change_pct": -2.48,
+    "deliv_pct": 74.8,
+    "direction": "down",
+    "status": "Active"
+  },
+  "DBSTOCKBRO": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 33.24,
+    "ref_low": 31.51,
+    "ref_close": 32.1,
+    "price_change_pct": -2.46,
+    "deliv_pct": 62.3,
+    "direction": "down",
+    "status": "Active"
+  },
+  "DELTAMAGNT": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 51.7,
+    "ref_low": 48.8,
+    "ref_close": 48.81,
+    "price_change_pct": -2.46,
+    "deliv_pct": 91.8,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SHRJAGP": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 745.0,
+    "ref_low": 700.0,
+    "ref_close": 721.05,
+    "price_change_pct": -2.44,
+    "deliv_pct": 89.6,
+    "direction": "down",
+    "status": "Active"
+  },
+  "NIMBSPROJ": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 167.0,
+    "ref_low": 162.0,
+    "ref_close": 165.95,
+    "price_change_pct": 2.44,
+    "deliv_pct": 88.7,
+    "direction": "up",
+    "status": "Active"
+  },
+  "POWERGRID": {
+    "trigger_date": "2026-12-09",
+    "ref_high": 269.0,
+    "ref_low": 263.4,
+    "ref_close": 269.0,
+    "price_change_pct": 2.44,
+    "deliv_pct": 61.7,
     "direction": "up",
     "status": "Active"
   }
