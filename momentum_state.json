@@ -34631,7 +34631,12 @@
       "ag": 31.512462,
       "al": 56.746405,
       "last_close": 5930.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T05:32:27.330921",
+      "rsi_bounce_last_price": 6019.0
     },
     "KIRIINDUS": {
       "mcap_cr": 3220.0,
