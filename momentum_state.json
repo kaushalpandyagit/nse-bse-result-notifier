@@ -29755,7 +29755,12 @@
       "rsi_ema_200": 46.5274,
       "ag": 0.730159,
       "al": 1.380804,
-      "last_close": 145.66
+      "last_close": 145.66,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T09:03:00.537420",
+      "rsi_bounce_last_price": 146.99000549316406
     },
     "NIVABUPA": {
       "mcap_cr": 13235.734841010404,
@@ -34008,7 +34013,12 @@
       "ag": 4.845226,
       "al": 5.779253,
       "last_close": 534.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T09:03:03.017210",
+      "rsi_bounce_last_price": 535.9500122070312
     },
     "GODIGIT": {
       "mcap_cr": 22434.0,
