@@ -21501,7 +21501,11 @@
       "rsi_al": 7.131842,
       "rs_rank": 99.6,
       "session_date": "2026-12-09",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-09T09:16:53.111199",
+      "rsi_high60_last_price": 1610.800048828125
     },
     "SUMICHEM": {
       "sma50": 370.4810015869141,
@@ -33629,7 +33633,12 @@
       "ag": 4.595171,
       "al": 5.474367,
       "last_close": 777.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T09:17:09.189321",
+      "rsi_bounce_last_price": 797.5999755859375
     },
     "EMAMIPAP": {
       "mcap_cr": 676.0,
@@ -37301,7 +37310,12 @@
     "JWL": "2026-12-07",
     "BORANA": "2026-12-07",
     "SBICARD": "2026-12-08",
-    "AFCONS": "2026-12-08"
+    "AFCONS": "2026-12-08",
+    "KHAICHEM": "2026-12-09",
+    "RAILTEL": "2026-12-09",
+    "YESBANK": "2026-12-09",
+    "SAMMAANCAP": "2026-12-09",
+    "INOXGREEN": "2026-12-09"
   },
   "early_universe": {
     "ABFRL": {
@@ -38386,31 +38400,35 @@
     "CIPLA": "2026-12-07",
     "NEULANDLAB": "2026-12-07",
     "STARHEALTH": "2026-12-08",
-    "ASAHIINDIA": "2026-12-08"
+    "ASAHIINDIA": "2026-12-08",
+    "NYKAA": "2026-12-09",
+    "ETERNAL": "2026-12-09",
+    "MOTILALOFS": "2026-12-09",
+    "NAUKRI": "2026-12-09"
   },
   "tight_scan": {
-    "date": "2026-12-08",
-    "at": "14:48",
-    "set_up": 115,
-    "priced": 105,
+    "date": "2026-12-09",
+    "at": "14:47",
+    "set_up": 110,
+    "priced": 102,
     "src": "yahoo",
-    "hits": 2
+    "hits": 4
   },
   "early_scan": {
-    "date": "2026-12-08",
-    "at": "14:48",
-    "set_up": 5,
-    "priced": 3,
+    "date": "2026-12-09",
+    "at": "14:47",
+    "set_up": 4,
+    "priced": 4,
     "src": "yahoo",
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-08",
-    "at": "14:48",
-    "set_up": 88,
-    "priced": 72,
+    "date": "2026-12-09",
+    "at": "14:47",
+    "set_up": 108,
+    "priced": 84,
     "src": "yahoo",
-    "hits": 2
+    "hits": 5
   },
   "last_sector_report_date": "2026-12-09",
   "ipo_watch": {
@@ -38499,7 +38517,7 @@
         "at": "14:17"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
