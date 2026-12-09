@@ -2501,7 +2501,13 @@
     "trigger_date": "2026-11-30",
     "ref_high": 275.52,
     "ref_low": 255.51,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-09T03:46:19.325933",
+    "fno_high_breach_last_price": 277.45001220703125
   },
   "LICI": {
     "trigger_date": "2026-11-30",
@@ -3011,7 +3017,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 80.0,
     "ref_low": 77.09,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-09T03:46:30.857734",
+    "fno_high_breach_last_price": 80.69000244140625
   },
   "JUNIPER": {
     "trigger_date": "2026-12-08",
