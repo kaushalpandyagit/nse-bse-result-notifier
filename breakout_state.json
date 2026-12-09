@@ -238,12 +238,11 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-08T07:03:23.113155",
-    "spread_last_price": 2.9142833891369047,
-    "session_date": "2026-12-08",
+    "spread_last_alert": "2026-12-09T04:18:23.174992",
+    "spread_last_price": 4.7285714285714375,
+    "session_date": "2026-12-09",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_PRADPME": {
@@ -263,12 +262,11 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-08T07:03:06.169481",
-    "spread_last_price": 4.997734363927863,
-    "session_date": "2026-12-08",
+    "spread_last_alert": "2026-12-09T04:18:24.761658",
+    "spread_last_price": 6.349206349206349,
+    "session_date": "2026-12-09",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -290,10 +288,8 @@
   "arb_DHUNINV": {
     "spread_last_alert": "2026-12-08T09:02:47.267204",
     "spread_last_price": 3.756155035807416,
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-09",
+    "alert_slots": []
   },
   "arb_BALAMINES": {
     "spread_last_alert": "2026-12-02T07:17:22.008838",
@@ -1448,6 +1444,15 @@
     "day_low": 727.0,
     "baseline_rsi": 60.38682844028623,
     "mcap_cr": 9267.487323875,
+    "exchange": "NSE"
+  },
+  "ANSALAPI": {
+    "result_date": "2026-12-09T00:00:00",
+    "filed_at": "2026-12-08T18:11:38",
+    "day_high": 3.3399999141693115,
+    "day_low": 3.3399999141693115,
+    "baseline_rsi": 62.65754727619965,
+    "mcap_cr": 52.573227232983115,
     "exchange": "NSE"
   }
 }

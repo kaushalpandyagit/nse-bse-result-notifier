@@ -3053,7 +3053,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 595.9,
     "ref_low": 578.25,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T04:16:14.098928",
+    "fno_low_breach_last_price": 576.7000122070312
   },
   "PRECAM": {
     "trigger_date": "2026-12-08",
