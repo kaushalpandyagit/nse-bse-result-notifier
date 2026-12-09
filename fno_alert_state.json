@@ -791,7 +791,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 10.8,
     "ref_low": 10.2,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T06:45:57.329270",
+    "fno_low_breach_last_price": 10.0600004196167
   },
   "RUSTOMJEE": {
     "trigger_date": "2026-11-04",
