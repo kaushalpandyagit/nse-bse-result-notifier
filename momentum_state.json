@@ -34645,7 +34645,12 @@
       "ag": 2.73547,
       "al": 3.412324,
       "last_close": 484.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T05:18:51.353075",
+      "rsi_bounce_last_price": 486.79998779296875
     },
     "KMSUGAR": {
       "mcap_cr": 312.0,
@@ -38363,7 +38368,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "10:48"
   },
   "gapup_try": {
     "date": "2026-12-09",
