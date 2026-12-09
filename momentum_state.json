@@ -28603,7 +28603,12 @@
       "rsi_ema_200": 48.1918,
       "ag": 1.33605,
       "al": 1.861342,
-      "last_close": 274.5
+      "last_close": 274.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:31:23.069307",
+      "rsi_bounce_last_price": 275.6000061035156
     },
     "JAMNAAUTO": {
       "mcap_cr": 4922.102806817917,
@@ -31503,7 +31508,12 @@
       "rsi_ema_200": 47.8972,
       "ag": 12.724174,
       "al": 18.678018,
-      "last_close": 1567.3
+      "last_close": 1567.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:31:26.201057",
+      "rsi_bounce_last_price": 1628.5999755859375
     },
     "TEJASNET": {
       "mcap_cr": 7328.489163661945,
@@ -31750,7 +31760,12 @@
       "rsi_ema_200": 43.5353,
       "ag": 0.324024,
       "al": 0.500615,
-      "last_close": 32.21
+      "last_close": 32.21,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:31:27.163974",
+      "rsi_bounce_last_price": 32.630001068115234
     },
     "TVSSCS": {
       "mcap_cr": 5461.639857650611,
@@ -32358,7 +32373,12 @@
       "ag": 0.64569,
       "al": 0.815947,
       "last_close": 116.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:31:28.640452",
+      "rsi_bounce_last_price": 116.25
     },
     "AEROENTER": {
       "mcap_cr": 1448.0,
@@ -32531,7 +32551,12 @@
       "ag": 0.039093,
       "al": 0.071633,
       "last_close": 9.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:31:29.655733",
+      "rsi_bounce_last_price": 9.079999923706055
     },
     "AMANTA": {
       "mcap_cr": 850.0,
@@ -32971,7 +32996,12 @@
       "ag": 1.961407,
       "al": 2.206435,
       "last_close": 146.19,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:31:30.996736",
+      "rsi_bounce_last_price": 150.60000610351562
     },
     "BODALCHEM": {
       "mcap_cr": 1740.0,
@@ -34454,7 +34484,12 @@
       "ag": 0.44981,
       "al": 0.641796,
       "last_close": 72.93,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T04:31:33.252460",
+      "rsi_bounce_last_price": 73.08999633789062
     },
     "KABRAEXTRU": {
       "mcap_cr": 2923.0,
