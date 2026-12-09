@@ -32834,7 +32834,12 @@
       "ag": 2.15747,
       "al": 2.123875,
       "last_close": 267.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T07:31:34.977012",
+      "rsi_bounce_last_price": 270.0
     },
     "BAFNAPH": {
       "mcap_cr": 1511.0,
@@ -34011,7 +34016,12 @@
       "ag": 2.944218,
       "al": 4.995099,
       "last_close": 498.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T07:31:36.647059",
+      "rsi_bounce_last_price": 503.79998779296875
     },
     "GPTINFRA": {
       "mcap_cr": 1481.0,
