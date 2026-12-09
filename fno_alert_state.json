@@ -2909,7 +2909,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 45.42,
     "ref_low": 39.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-09",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-09T10:01:22.990356",
+    "fno_low_breach_last_price": 38.959999084472656
   },
   "MUFIN": {
     "trigger_date": "2026-12-04",
