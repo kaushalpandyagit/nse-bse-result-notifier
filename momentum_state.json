@@ -32947,7 +32947,12 @@
       "ag": 0.53715,
       "al": 0.698131,
       "last_close": 103.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-09T09:47:46.560254",
+      "rsi_bounce_last_price": 104.48999786376953
     },
     "BGRENERGY": {
       "mcap_cr": 2090.0,
