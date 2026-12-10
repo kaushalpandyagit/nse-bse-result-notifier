@@ -2681,7 +2681,13 @@
     "trigger_date": "2026-12-01",
     "ref_high": 3449.9,
     "ref_low": 3305.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-10T07:46:10.418979",
+    "fno_low_breach_last_price": 3302.60009765625
   },
   "SAHLIBHFI": {
     "trigger_date": "2026-12-01",
