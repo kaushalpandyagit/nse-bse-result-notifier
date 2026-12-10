@@ -2,10 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-09T07:01:04.252027",
-    "custom_last_price": 100.05000305175781,
+    "custom_last_alert": "2026-12-10T04:15:54.287648",
+    "custom_last_price": 93.3499984741211,
     "session_date": "2026-12-10",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_AERON_price": {
     "alerted": false,
@@ -66,10 +68,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-07T08:15:51.612710",
-    "custom_last_price": 114.2699966430664,
+    "custom_last_alert": "2026-12-10T04:15:59.473153",
+    "custom_last_price": 115.7699966430664,
     "session_date": "2026-12-10",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_GPIL_news": {
     "alerted": false,
@@ -226,9 +230,9 @@
     ]
   },
   "arb_AARTIPHARM": {
-    "spread_last_alert": "2026-12-03T03:59:26.885331",
-    "spread_last_price": 2.6741026741026697,
-    "session_date": "2026-12-03",
+    "spread_last_alert": "2026-12-10T04:18:37.923055",
+    "spread_last_price": 2.960184455434653,
+    "session_date": "2026-12-10",
     "alert_slots": [
       "H1"
     ]

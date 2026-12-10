@@ -1487,7 +1487,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 60.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-10T04:16:26.027650",
+    "em_low_breach_last_price": 79.31999969482422
   },
   "MURUDCERA": {
     "trigger_date": "2026-12-07",
@@ -1725,6 +1731,12 @@
     "price_change_pct": 2.44,
     "deliv_pct": 61.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-10T04:16:29.603241",
+    "em_low_breach_last_price": 263.20001220703125
   }
 }

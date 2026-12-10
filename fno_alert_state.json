@@ -3137,7 +3137,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 174.0,
     "ref_low": 166.25,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-10T04:16:21.888689",
+    "fno_low_breach_last_price": 165.75
   },
   "SUMIT": {
     "trigger_date": "2026-12-09",

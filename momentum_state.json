@@ -25841,7 +25841,12 @@
       "rsi_ema_200": 54.638,
       "ag": 5.239618,
       "al": 5.769535,
-      "last_close": 489.55
+      "last_close": 489.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:18:09.448316",
+      "rsi_bounce_last_price": 493.0
     },
     "AETHER": {
       "mcap_cr": 26001.28199925,
@@ -28017,7 +28022,12 @@
       "rsi_ema_200": 49.6605,
       "ag": 4.7479,
       "al": 6.983953,
-      "last_close": 734.65
+      "last_close": 734.65,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:18:11.837199",
+      "rsi_bounce_last_price": 762.0499877929688
     },
     "HCC": {
       "mcap_cr": 4083.7507486279105,
@@ -30992,7 +31002,12 @@
       "rsi_ema_200": 57.3049,
       "ag": 13.133657,
       "al": 14.424024,
-      "last_close": 890.55
+      "last_close": 890.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:18:14.216371",
+      "rsi_bounce_last_price": 911.0
     },
     "SMLMAH": {
       "mcap_cr": 7214.696075752441,
@@ -32557,7 +32572,12 @@
       "ag": 0.486075,
       "al": 0.581809,
       "last_close": 79.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:18:15.820254",
+      "rsi_bounce_last_price": 79.94999694824219
     },
     "APOLLOPIPE": {
       "mcap_cr": 2242.0,
@@ -33151,7 +33171,12 @@
       "ag": 1.452347,
       "al": 2.634527,
       "last_close": 334.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:18:17.682274",
+      "rsi_bounce_last_price": 339.54998779296875
     },
     "CSLFINANCE": {
       "mcap_cr": 519.0,
