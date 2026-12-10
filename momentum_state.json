@@ -26410,7 +26410,12 @@
       "rsi_ema_200": 42.7146,
       "ag": 0.132209,
       "al": 0.192283,
-      "last_close": 30.04
+      "last_close": 30.04,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:31:12.191835",
+      "rsi_bounce_last_price": 30.260000228881836
     },
     "BIRET": {
       "mcap_cr": 21866.531017281,
@@ -33840,7 +33845,12 @@
       "ag": 1.874292,
       "al": 1.538414,
       "last_close": 238.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:31:15.827207",
+      "rsi_bounce_last_price": 238.60000610351562
     },
     "PRIMO": {
       "mcap_cr": 467.0,
