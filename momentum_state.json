@@ -26701,7 +26701,12 @@
       "rsi_ema_200": 49.4971,
       "ag": 25.709287,
       "al": 20.52893,
-      "last_close": 3545.6001
+      "last_close": 3545.6001,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T05:48:22.200111",
+      "rsi_bounce_last_price": 3546.0
     },
     "CEIGALL": {
       "mcap_cr": 6625.010651177582,
@@ -33683,7 +33688,12 @@
       "ag": 3.114148,
       "al": 3.523298,
       "last_close": 431.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T05:48:27.167311",
+      "rsi_bounce_last_price": 435.1499938964844
     },
     "HIKAL": {
       "mcap_cr": 2772.0,
@@ -37249,9 +37259,22 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-10",
-    "sent": {},
+    "sent": {
+      "RAMAPHO": {
+        "price": 122.01,
+        "at": "11:18"
+      },
+      "RAYMONDLSL": {
+        "price": 536.05,
+        "at": "11:18"
+      },
+      "PSB": {
+        "price": 22.44,
+        "at": "11:18"
+      }
+    },
     "followup": false,
-    "last_check": "10:48"
+    "last_check": "11:18"
   },
   "gapup_try": {
     "date": "2026-12-10",
