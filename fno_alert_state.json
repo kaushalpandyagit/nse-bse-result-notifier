@@ -830,16 +830,10 @@
     "fno_high_breach_last_price": 1149.0
   },
   "VARROC": {
-    "trigger_date": "2026-11-04",
-    "ref_high": 805.4,
-    "ref_low": 746.25,
-    "status": "Breached High",
-    "session_date": "2026-11-05",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-11-05T05:46:07.775172",
-    "fno_high_breach_last_price": 804.6500244140625
+    "trigger_date": "2026-12-10",
+    "ref_high": 884.1,
+    "ref_low": 815.0,
+    "status": "Active"
   },
   "BECTORFOOD": {
     "trigger_date": "2026-11-04",
@@ -3191,6 +3185,60 @@
     "trigger_date": "2026-12-09",
     "ref_high": 842.95,
     "ref_low": 773.35,
+    "status": "Active"
+  },
+  "PRUDMOULI": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 12.85,
+    "ref_low": 12.37,
+    "status": "Active"
+  },
+  "CONSOFINVT": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 323.0,
+    "ref_low": 313.05,
+    "status": "Active"
+  },
+  "PFIZER": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 3780.0,
+    "ref_low": 3732.0,
+    "status": "Active"
+  },
+  "NIITMTS": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 222.18,
+    "ref_low": 203.2,
+    "status": "Active"
+  },
+  "ELECON": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 480.0,
+    "ref_low": 436.1,
+    "status": "Active"
+  },
+  "RATNAMANI": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 2236.0,
+    "ref_low": 2180.0,
+    "status": "Active"
+  },
+  "MGEL": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 22.3,
+    "ref_low": 19.59,
+    "status": "Active"
+  },
+  "JSWENERGY": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 490.0,
+    "ref_low": 477.35,
+    "status": "Active"
+  },
+  "JTEKTINDIA": {
+    "trigger_date": "2026-12-10",
+    "ref_high": 122.63,
+    "ref_low": 116.72,
     "status": "Active"
   }
 }
