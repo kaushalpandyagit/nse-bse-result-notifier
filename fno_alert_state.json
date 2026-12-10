@@ -3125,7 +3125,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 28.99,
     "ref_low": 27.84,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-10T04:46:21.367850",
+    "fno_low_breach_last_price": 27.420000076293945
   },
   "DBREALTY": {
     "trigger_date": "2026-12-09",

@@ -32891,7 +32891,12 @@
       "ag": 12.867758,
       "al": 13.195217,
       "last_close": 1032.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:48:27.970592",
+      "rsi_bounce_last_price": 1058.300048828125
     },
     "BIRLACABLE": {
       "mcap_cr": 871.0,
@@ -32919,7 +32924,12 @@
       "ag": 6.350699,
       "al": 6.337411,
       "last_close": 649.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:48:29.297819",
+      "rsi_bounce_last_price": 669.4000244140625
     },
     "BLKASHYAP": {
       "mcap_cr": 1198.0,
@@ -37226,7 +37236,7 @@
     "date": "2026-12-10",
     "sent": {},
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-12-10",
