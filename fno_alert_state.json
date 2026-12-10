@@ -3149,7 +3149,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 317.0,
     "ref_low": 303.05,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-10T04:01:38.467271",
+    "fno_high_breach_last_price": 318.0
   },
   "IZMO": {
     "trigger_date": "2026-12-09",

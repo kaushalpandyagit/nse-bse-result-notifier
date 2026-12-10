@@ -164,7 +164,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 13.694718,
       "rsi_al": 5.71584,
-      "rs_rank": 97.6
+      "rs_rank": 97.6,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "AAVAS": {
       "sma50": 1143.4799926757812,
@@ -274,7 +276,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 8.621027,
       "rsi_al": 4.112851,
-      "rs_rank": 93.9
+      "rs_rank": 93.9,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "ABFRL": {
       "sma50": 41.07479995727539,
@@ -604,7 +608,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 12.301982,
       "rsi_al": 5.507489,
-      "rs_rank": 93.1
+      "rs_rank": 93.1,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "ACI": {
       "sma50": 458.02100036621096,
@@ -934,7 +940,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 29.092089,
       "rsi_al": 13.196335,
-      "rs_rank": 96.5
+      "rs_rank": 96.5,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "AFCONS": {
       "sma50": 227.7536001586914,
@@ -1154,7 +1162,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 13.090289,
       "rsi_al": 3.699972,
-      "rs_rank": 95.9
+      "rs_rank": 95.9,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "ALKYLAMINE": {
       "sma50": 1668.062001953125,
@@ -1264,7 +1274,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 3.161318,
       "rsi_al": 3.343072,
-      "rs_rank": 91.1
+      "rs_rank": 91.1,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "AMBER": {
       "sma50": 6543.64,
@@ -2914,7 +2926,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 2.805027,
       "rsi_al": 1.885454,
-      "rs_rank": 90.5
+      "rs_rank": 90.5,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "BELRISE": {
       "sma50": 229.58679962158203,
@@ -3024,7 +3038,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 30.681397,
       "rsi_al": 12.426359,
-      "rs_rank": 91.3
+      "rs_rank": 91.3,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "BHARATCOAL": {
       "sma50": 31.12099994659424,
@@ -5678,7 +5694,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 22.797412,
       "rsi_al": 4.418044,
-      "rs_rank": 96.1
+      "rs_rank": 96.1,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "DALBHARAT": {
       "sma50": 1542.042001953125,
@@ -6228,7 +6246,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 5.486364,
       "rsi_al": 3.219629,
-      "rs_rank": 98.9
+      "rs_rank": 98.9,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "DOMS": {
       "sma50": 2072.213984375,
@@ -6338,7 +6358,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 140.288165,
       "rsi_al": 102.6106,
-      "rs_rank": 91.5
+      "rs_rank": 91.5,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "E2E": {
       "sma50": 573.5690002441406,
@@ -7297,7 +7319,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 16.935629,
       "rsi_al": 16.705485,
-      "rs_rank": 95.4
+      "rs_rank": 95.4,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "EPL": {
       "sma50": 231.04059997558593,
@@ -7957,7 +7981,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 19.304402,
       "rsi_al": 15.941623,
-      "rs_rank": 94.8
+      "rs_rank": 94.8,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "GAEL": {
       "sma50": 151.28759979248048,
@@ -8905,7 +8931,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 6.769464,
       "rsi_al": 4.308018,
-      "rs_rank": 81.6
+      "rs_rank": 81.6,
+      "session_date": "2026-12-10",
+      "alert_slots": [
+        "H1"
+      ],
+      "vcp_breakout_last_alert": "2026-12-10T04:02:27.476985",
+      "vcp_breakout_last_price": 845.4000244140625,
+      "vcp_sent": true
     },
     "GRAVITA": {
       "sma50": 1458.0200024414062,
@@ -9015,7 +9048,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 6.416749,
       "rsi_al": 1.678854,
-      "rs_rank": 98.0
+      "rs_rank": 98.0,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "GRINDWELL": {
       "sma50": 1887.6719897460937,
@@ -9400,7 +9435,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 19.883421,
       "rsi_al": 14.762653,
-      "rs_rank": 92.4
+      "rs_rank": 92.4,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "HBLENGINE": {
       "sma50": 775.9999987792969,
@@ -10170,7 +10207,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 10.806022,
       "rsi_al": 2.7538,
-      "rs_rank": 99.6
+      "rs_rank": 99.6,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "IEX": {
       "sma50": 108.63199996948242,
@@ -10720,7 +10759,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 6.185723,
       "rsi_al": 2.598143,
-      "rs_rank": 90.7
+      "rs_rank": 90.7,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "INDIACEM": {
       "sma50": 313.59399841308596,
@@ -10995,7 +11036,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 29.50492,
       "rsi_al": 12.975705,
-      "rs_rank": 91.8
+      "rs_rank": 91.8,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "INOXWIND": {
       "sma50": 61.35680000305176,
@@ -12370,7 +12413,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 6.87461,
       "rsi_al": 4.964577,
-      "rs_rank": 90.0
+      "rs_rank": 90.0,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "JWL": {
       "sma50": 205.26159912109375,
@@ -12535,7 +12580,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 14.465622,
       "rsi_al": 5.862566,
-      "rs_rank": 98.7
+      "rs_rank": 98.7,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "KAJARIACER": {
       "sma50": 1192.9419946289063,
@@ -13097,7 +13144,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 7.219178,
       "rsi_al": 5.097303,
-      "rs_rank": 97.8
+      "rs_rank": 97.8,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "KNRCON": {
       "sma50": 107.275400390625,
@@ -13867,7 +13916,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 1.683444,
       "rsi_al": 2.136746,
-      "rs_rank": 95.7
+      "rs_rank": 95.7,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "LTFOODS": {
       "sma50": 409.6759985351562,
@@ -14032,7 +14083,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 27.764169,
       "rsi_al": 22.61955,
-      "rs_rank": 92.6
+      "rs_rank": 92.6,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "LXCHEM": {
       "sma50": 163.5146014404297,
@@ -14472,7 +14525,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 1.492734,
       "rsi_al": 1.202176,
-      "rs_rank": 97.4
+      "rs_rank": 97.4,
+      "session_date": "2026-12-10",
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-10T04:02:38.197459",
+      "ema21_pullback_last_price": 193.83999633789062,
+      "ema21_sent": true
     },
     "MEDPLUS": {
       "sma50": 615.4070031738281,
@@ -15242,7 +15302,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 2.706107,
       "rsi_al": 3.798287,
-      "rs_rank": 90.9
+      "rs_rank": 90.9,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "NBCC": {
       "sma50": 76.04459991455079,
@@ -15407,7 +15469,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 47.046712,
       "rsi_al": 27.731306,
-      "rs_rank": 95.2
+      "rs_rank": 95.2,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "NEPHROPLUS": {
       "sma50": 641.9230017089844,
@@ -16397,7 +16461,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 22.507121,
       "rsi_al": 9.839566,
-      "rs_rank": 92.8
+      "rs_rank": 92.8,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "PARKHOSPS": {
       "sma50": 244.8061996459961,
@@ -16562,7 +16628,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 0.177903,
       "rsi_al": 0.131804,
-      "rs_rank": 97.0
+      "rs_rank": 97.0,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "PDSL": {
       "sma50": 382.91599853515623,
@@ -16617,7 +16685,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 6.856066,
       "rsi_al": 4.006715,
-      "rs_rank": 93.5
+      "rs_rank": 93.5,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "PFIZER": {
       "sma50": 3819.6279833984377,
@@ -16892,7 +16962,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 17.485516,
       "rsi_al": 8.950369,
-      "rs_rank": 98.5
+      "rs_rank": 98.5,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "PICCADIL": {
       "sma50": 557.0209954833985,
@@ -17717,7 +17789,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 15.677458,
       "rsi_al": 9.517618,
-      "rs_rank": 97.2
+      "rs_rank": 97.2,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "QPOWER": {
       "sma50": 1518.1600073242187,
@@ -17772,7 +17846,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 25.061485,
       "rsi_al": 12.806805,
-      "rs_rank": 94.6
+      "rs_rank": 94.6,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "QUESS": {
       "sma50": 331.2050030517578,
@@ -17827,7 +17903,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 3.247645,
       "rsi_al": 2.958183,
-      "rs_rank": 92.2
+      "rs_rank": 92.2,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "RAILTEL": {
       "sma50": 245.82939880371094,
@@ -18322,7 +18400,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 1.13281,
       "rsi_al": 0.656408,
-      "rs_rank": 92.0
+      "rs_rank": 92.0,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "RCF": {
       "sma50": 103.21660018920899,
@@ -18432,7 +18512,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 3.80556,
       "rsi_al": 4.615758,
-      "rs_rank": 90.2
+      "rs_rank": 90.2,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "REFEX": {
       "sma50": 233.20519897460937,
@@ -18872,7 +18954,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 9.585947,
       "rsi_al": 5.53285,
-      "rs_rank": 94.4
+      "rs_rank": 94.4,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "ROUTE": {
       "sma50": 436.8760003662109,
@@ -19972,7 +20056,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 2.79552,
       "rsi_al": 2.228152,
-      "rs_rank": 94.1
+      "rs_rank": 94.1,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "SHAILY": {
       "sma50": 3128.498017578125,
@@ -20302,7 +20388,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 9.213217,
       "rsi_al": 10.376288,
-      "rs_rank": 95.0
+      "rs_rank": 95.0,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "SHREEJISPG": {
       "sma50": 851.9509985351563,
@@ -20357,7 +20445,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 4.636995,
       "rsi_al": 2.203566,
-      "rs_rank": 99.1
+      "rs_rank": 99.1,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "SHRIPISTON": {
       "sma50": 4353.353994140625,
@@ -20467,7 +20557,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 17.17892,
       "rsi_al": 10.442741,
-      "rs_rank": 100.0
+      "rs_rank": 100.0,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "SIGNATURE": {
       "sma50": 767.4409948730469,
@@ -20742,7 +20834,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 13.133657,
       "rsi_al": 14.424024,
-      "rs_rank": 96.7
+      "rs_rank": 96.7,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "SMLMAH": {
       "sma50": 5294.231103515625,
@@ -21347,7 +21441,9 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 30.786882,
       "rsi_al": 6.622425,
-      "rs_rank": 99.8
+      "rs_rank": 99.8,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "SUMICHEM": {
       "sma50": 368.32100158691406,
@@ -22777,7 +22873,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 6.01949,
       "rsi_al": 4.119893,
-      "rs_rank": 96.3
+      "rs_rank": 96.3,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "THOMASCOOK": {
       "sma50": 107.74760040283203,
@@ -23724,7 +23822,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 25.290046,
       "rsi_al": 16.945836,
-      "rs_rank": 98.3
+      "rs_rank": 98.3,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "URBANCO": {
       "sma50": 163.90499908447265,
@@ -23779,7 +23879,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 2.803893,
       "rsi_al": 1.889022,
-      "rs_rank": 93.7
+      "rs_rank": 93.7,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "USHAMART": {
       "sma50": 477.50799865722655,
@@ -24879,7 +24981,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 3.664683,
       "rsi_al": 1.759212,
-      "rs_rank": 99.3
+      "rs_rank": 99.3,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "WESTLIFE": {
       "sma50": 612.028994140625,
@@ -24934,7 +25038,9 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 6.911217,
       "rsi_al": 5.308464,
-      "rs_rank": 93.3
+      "rs_rank": 93.3,
+      "session_date": "2026-12-10",
+      "alert_slots": []
     },
     "WEWORK": {
       "sma50": 672.1450012207031,
@@ -26125,7 +26231,12 @@
       "rsi_ema_200": 52.2583,
       "ag": 16.607388,
       "al": 20.085332,
-      "last_close": 1847.4
+      "last_close": 1847.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:03.718588",
+      "rsi_bounce_last_price": 1919.5
     },
     "AZAD": {
       "mcap_cr": 17727.6884535,
@@ -28894,7 +29005,12 @@
       "rsi_ema_200": 50.6812,
       "ag": 4.522318,
       "al": 5.330411,
-      "last_close": 1321.7
+      "last_close": 1321.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:06.531253",
+      "rsi_bounce_last_price": 1339.300048828125
     },
     "KPITTECH": {
       "mcap_cr": 15752.428692052234,
@@ -29037,7 +29153,12 @@
       "rsi_ema_200": 51.5629,
       "ag": 0.728484,
       "al": 0.896069,
-      "last_close": 81.76
+      "last_close": 81.76,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:07.643822",
+      "rsi_bounce_last_price": 81.87999725341797
     },
     "LLOYDSENT": {
       "mcap_cr": 9105.18648007016,
@@ -29063,7 +29184,12 @@
       "rsi_ema_200": 53.8931,
       "ag": 1.683444,
       "al": 2.136746,
-      "last_close": 223.43
+      "last_close": 223.43,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:08.627644",
+      "rsi_bounce_last_price": 226.36000061035156
     },
     "LTFOODS": {
       "mcap_cr": 14122.777656372755,
@@ -29154,7 +29280,12 @@
       "rsi_ema_200": 53.1475,
       "ag": 11.58398,
       "al": 17.397382,
-      "last_close": 1790.9
+      "last_close": 1790.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:09.647625",
+      "rsi_bounce_last_price": 1801.9000244140625
     },
     "MANYAVAR": {
       "mcap_cr": 12054.165914582336,
@@ -29284,7 +29415,12 @@
       "rsi_ema_200": 52.0772,
       "ag": 5.265207,
       "al": 5.330329,
-      "last_close": 702.35
+      "last_close": 702.35,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:10.976821",
+      "rsi_bounce_last_price": 722.0499877929688
     },
     "MMTC": {
       "mcap_cr": 7732.499885559082,
@@ -29531,7 +29667,12 @@
       "rsi_ema_200": 46.7387,
       "ag": 0.81728,
       "al": 1.329163,
-      "last_close": 146.55
+      "last_close": 146.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:12.225488",
+      "rsi_bounce_last_price": 146.80999755859375
     },
     "NIVABUPA": {
       "mcap_cr": 13328.266548660404,
@@ -29609,7 +29750,12 @@
       "rsi_ema_200": 51.0022,
       "ag": 2.702475,
       "al": 2.588935,
-      "last_close": 351.5
+      "last_close": 351.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:13.380457",
+      "rsi_bounce_last_price": 356.6000061035156
     },
     "OLAELEC": {
       "mcap_cr": 16421.321537313775,
@@ -29687,7 +29833,12 @@
       "rsi_ema_200": 54.4872,
       "ag": 0.394953,
       "al": 0.491239,
-      "last_close": 73.81
+      "last_close": 73.81,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:14.511942",
+      "rsi_bounce_last_price": 74.63999938964844
     },
     "PARADEEP": {
       "mcap_cr": 14602.633298636245,
@@ -30740,7 +30891,12 @@
       "rsi_ema_200": 52.5758,
       "ag": 22.839049,
       "al": 30.609531,
-      "last_close": 4168.7998
+      "last_close": 4168.7998,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:16.104432",
+      "rsi_bounce_last_price": 4201.7001953125
     },
     "SHYAMMETL": {
       "mcap_cr": 37999.603278,
@@ -30818,7 +30974,12 @@
       "rsi_ema_200": 49.7578,
       "ag": 4.35956,
       "al": 4.671739,
-      "last_close": 505.9
+      "last_close": 505.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:17.180032",
+      "rsi_bounce_last_price": 515.75
     },
     "SKYGOLD": {
       "mcap_cr": 13669.943749370068,
@@ -31806,7 +31967,12 @@
       "rsi_ema_200": 50.5688,
       "ag": 47.680712,
       "al": 70.449767,
-      "last_close": 9461.5
+      "last_close": 9461.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:18.545205",
+      "rsi_bounce_last_price": 9735.5
     },
     "VTL": {
       "mcap_cr": 15391.00692,
@@ -32040,7 +32206,12 @@
       "rsi_ema_200": 48.0043,
       "ag": 2.432477,
       "al": 3.702015,
-      "last_close": 446.3
+      "last_close": 446.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:19.735489",
+      "rsi_bounce_last_price": 448.20001220703125
     },
     "63MOONS": {
       "mcap_cr": 4033.0,
@@ -32484,7 +32655,12 @@
       "ag": 4.307946,
       "al": 5.132559,
       "last_close": 351.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:21.092575",
+      "rsi_bounce_last_price": 359.0
     },
     "ASKAUTOLTD": {
       "mcap_cr": 12159.0,
@@ -32498,7 +32674,12 @@
       "ag": 4.863478,
       "al": 4.670227,
       "last_close": 622.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:22.374354",
+      "rsi_bounce_last_price": 625.6500244140625
     },
     "ATL": {
       "mcap_cr": 727.0,
@@ -32568,7 +32749,12 @@
       "ag": 2.15747,
       "al": 2.123875,
       "last_close": 267.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:23.551023",
+      "rsi_bounce_last_price": 270.3999938964844
     },
     "BAFNAPH": {
       "mcap_cr": 1511.0,
@@ -32722,7 +32908,12 @@
       "ag": 0.511722,
       "al": 0.570421,
       "last_close": 52.98,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:24.929261",
+      "rsi_bounce_last_price": 53.16999816894531
     },
     "BLSE": {
       "mcap_cr": 2672.0,
@@ -33030,7 +33221,12 @@
       "ag": 3.827699,
       "al": 5.511665,
       "last_close": 621.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:26.245870",
+      "rsi_bounce_last_price": 626.7999877929688
     },
     "DENTALKART": {
       "mcap_cr": 820.0,
@@ -33086,7 +33282,12 @@
       "ag": 3.674428,
       "al": 4.965726,
       "last_close": 483.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:27.344281",
+      "rsi_bounce_last_price": 492.0
     },
     "DIFFNKG": {
       "mcap_cr": 1666.0,
@@ -33254,7 +33455,12 @@
       "ag": 1.086336,
       "al": 2.282324,
       "last_close": 349.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:28.618070",
+      "rsi_bounce_last_price": 353.1499938964844
     },
     "FINKURVE": {
       "mcap_cr": 911.0,
@@ -33464,7 +33670,12 @@
       "ag": 3.796035,
       "al": 4.479583,
       "last_close": 397.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:29.979623",
+      "rsi_bounce_last_price": 398.5
     },
     "HMAAGRO": {
       "mcap_cr": 2101.0,
@@ -33646,7 +33857,12 @@
       "ag": 0.101167,
       "al": 0.117781,
       "last_close": 38.87,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:31.275224",
+      "rsi_bounce_last_price": 39.0
     },
     "RANEHOLDIN": {
       "mcap_cr": 2170.0,
@@ -33884,7 +34100,12 @@
       "ag": 8.804,
       "al": 9.922859,
       "last_close": 664.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T04:03:32.907272",
+      "rsi_bounce_last_price": 669.0499877929688
     },
     "ZOTA": {
       "mcap_cr": 4551.0,
@@ -36971,5 +37192,21 @@
     "sent": {},
     "followup": false,
     "last_check": ""
+  },
+  "gapup_try": {
+    "date": "2026-12-10",
+    "at": "09:31",
+    "priced": 620,
+    "of": 635,
+    "src": "yahoo",
+    "errors": [
+      "no Fyers connection (login failed?)"
+    ]
+  },
+  "gapup_scan": {
+    "date": "2026-12-10",
+    "at": "09:31",
+    "priced": 620,
+    "hits": 19
   }
 }
