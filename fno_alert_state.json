@@ -2105,7 +2105,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 71.0,
     "ref_low": 69.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-10T09:46:07.385534",
+    "fno_low_breach_last_price": 68.88999938964844
   },
   "ONIXSOLAR": {
     "trigger_date": "2026-11-24",

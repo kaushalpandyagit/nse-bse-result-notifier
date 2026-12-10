@@ -1757,7 +1757,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 88.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-10T09:46:16.584415",
+    "em_high_breach_last_price": 171.88999938964844
   },
   "POWERGRID": {
     "trigger_date": "2026-12-09",

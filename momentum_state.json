@@ -166,7 +166,11 @@
       "rsi_al": 5.71584,
       "rs_rank": 97.6,
       "session_date": "2026-12-10",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-10T09:46:17.953300",
+      "zanger_last_price": 1161.9000244140625
     },
     "AAVAS": {
       "sma50": 1143.4799926757812,
@@ -26529,7 +26533,12 @@
       "rsi_ema_200": 52.4049,
       "ag": 8.882077,
       "al": 9.509079,
-      "last_close": 694.25
+      "last_close": 694.25,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T09:47:12.002975",
+      "rsi_bounce_last_price": 695.5
     },
     "BORORENEW": {
       "mcap_cr": 5931.5034727,
@@ -32805,7 +32814,12 @@
       "ag": 1.660451,
       "al": 1.788518,
       "last_close": 216.24,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T09:47:14.451380",
+      "rsi_bounce_last_price": 218.94000244140625
     },
     "AVADHSUGAR": {
       "mcap_cr": 1874.0,
@@ -33367,7 +33381,12 @@
       "ag": 0.305372,
       "al": 0.412949,
       "last_close": 41.27,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T09:47:15.703905",
+      "rsi_bounce_last_price": 42.349998474121094
     },
     "DHAMPURSUG": {
       "mcap_cr": 1274.0,
