@@ -25625,7 +25625,12 @@
       "rsi_ema_200": 46.2773,
       "ag": 2.311108,
       "al": 2.722612,
-      "last_close": 422.6
+      "last_close": 422.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T06:32:20.236690",
+      "rsi_bounce_last_price": 424.0
     },
     "AARTIIND": {
       "mcap_cr": 16530.124400279517,
@@ -26228,7 +26233,12 @@
       "rsi_ema_200": 43.7072,
       "ag": 0.719572,
       "al": 1.070873,
-      "last_close": 163.76
+      "last_close": 163.76,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T06:32:21.721742",
+      "rsi_bounce_last_price": 164.42999267578125
     },
     "AXISCADES": {
       "mcap_cr": 8113.179372266528,
@@ -27400,7 +27410,12 @@
       "rsi_ema_200": 48.8293,
       "ag": 2.600208,
       "al": 2.744139,
-      "last_close": 407.65
+      "last_close": 407.65,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T06:32:23.600038",
+      "rsi_bounce_last_price": 415.3999938964844
     },
     "EMBASSY": {
       "mcap_cr": 35064.485341056,
@@ -27977,7 +27992,12 @@
       "rsi_ema_200": 54.428,
       "ag": 56.62169,
       "al": 76.591432,
-      "last_close": 7154.0
+      "last_close": 7154.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T06:32:24.750329",
+      "rsi_bounce_last_price": 7228.0
     },
     "GSFC": {
       "mcap_cr": 5397.378022244308,
@@ -37299,7 +37319,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:02"
   },
   "gapup_try": {
     "date": "2026-12-10",
