@@ -761,7 +761,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 39.8,
     "ref_low": 38.11,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-10T05:01:19.466559",
+    "fno_low_breach_last_price": 37.959999084472656
   },
   "JYOTHYLAB": {
     "trigger_date": "2026-11-04",
