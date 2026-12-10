@@ -32501,7 +32501,12 @@
       "ag": 4.487892,
       "al": 3.989649,
       "last_close": 593.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T07:31:02.106725",
+      "rsi_bounce_last_price": 598.7000122070312
     },
     "AJMERA": {
       "mcap_cr": 3103.0,
