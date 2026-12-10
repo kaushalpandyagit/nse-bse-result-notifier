@@ -15471,7 +15471,11 @@
       "rsi_al": 27.731306,
       "rs_rank": 95.2,
       "session_date": "2026-12-10",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-10T09:17:04.738004",
+      "rsi_trendline_last_price": 3060.300048828125
     },
     "NEPHROPLUS": {
       "sma50": 641.9230017089844,
@@ -20841,7 +20845,11 @@
       "rsi_al": 14.424024,
       "rs_rank": 96.7,
       "session_date": "2026-12-10",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-10T09:17:20.473038",
+      "rsi_trendline_last_price": 913.6500244140625
     },
     "SMLMAH": {
       "sma50": 5294.231103515625,
@@ -36105,7 +36113,12 @@
     "RAILTEL": "2026-12-09",
     "YESBANK": "2026-12-09",
     "SAMMAANCAP": "2026-12-09",
-    "INOXGREEN": "2026-12-09"
+    "INOXGREEN": "2026-12-09",
+    "FABTECH": "2026-12-10",
+    "RAMAPHO": "2026-12-10",
+    "NITCO": "2026-12-10",
+    "ALLTIME": "2026-12-10",
+    "PSB": "2026-12-10"
   },
   "early_universe": {
     "ABFRL": {
@@ -36214,7 +36227,8 @@
   "early_last": {
     "TEAMLEASE": "2026-12-01",
     "JSLL": "2026-12-03",
-    "NEWGEN": "2026-12-07"
+    "NEWGEN": "2026-12-07",
+    "KEC": "2026-12-10"
   },
   "tight_universe": {
     "AARTIIND": {
@@ -37240,26 +37254,26 @@
     "NAUKRI": "2026-12-09"
   },
   "tight_scan": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "at": "14:47",
     "set_up": 110,
-    "priced": 102,
-    "src": "yahoo",
-    "hits": 4
-  },
-  "early_scan": {
-    "date": "2026-12-09",
-    "at": "14:47",
-    "set_up": 4,
-    "priced": 4,
+    "priced": 98,
     "src": "yahoo",
     "hits": 0
   },
-  "rev_scan": {
-    "date": "2026-12-09",
+  "early_scan": {
+    "date": "2026-12-10",
     "at": "14:47",
-    "set_up": 108,
-    "priced": 84,
+    "set_up": 7,
+    "priced": 7,
+    "src": "yahoo",
+    "hits": 1
+  },
+  "rev_scan": {
+    "date": "2026-12-10",
+    "at": "14:47",
+    "set_up": 103,
+    "priced": 80,
     "src": "yahoo",
     "hits": 5
   },
@@ -37347,7 +37361,7 @@
         "at": "12:17"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {

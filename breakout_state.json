@@ -125,11 +125,12 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T03:46:07.812867",
-    "custom_last_price": 55.0,
+    "custom_last_alert": "2026-12-10T09:16:02.197252",
+    "custom_last_price": 57.029998779296875,
     "session_date": "2026-12-10",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
@@ -1950,6 +1951,15 @@
     "day_low": 439.04998779296875,
     "baseline_rsi": 68.28349307430209,
     "mcap_cr": 4306.186758467911,
+    "exchange": "NSE"
+  },
+  "FACT": {
+    "result_date": "2026-12-10T00:00:00",
+    "filed_at": "2026-12-10T14:31:58",
+    "day_high": 807.5999755859375,
+    "day_low": 780.0,
+    "baseline_rsi": 56.84249074732183,
+    "mcap_cr": 51160.74720407556,
     "exchange": "NSE"
   }
 }
