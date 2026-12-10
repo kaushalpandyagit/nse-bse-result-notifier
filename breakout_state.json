@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T04:15:54.287648",
-    "custom_last_price": 93.3499984741211,
+    "custom_last_alert": "2026-12-10T07:01:02.484245",
+    "custom_last_price": 95.0,
     "session_date": "2026-12-10",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -68,11 +69,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T04:15:59.473153",
-    "custom_last_price": 115.7699966430664,
+    "custom_last_alert": "2026-12-10T07:01:07.067424",
+    "custom_last_price": 110.58000183105469,
     "session_date": "2026-12-10",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_GPIL_news": {
@@ -264,11 +266,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-10T04:03:54.438299",
-    "spread_last_price": 8.571425803394273,
+    "spread_last_alert": "2026-12-10T07:03:03.391909",
+    "spread_last_price": 7.029478458049887,
     "session_date": "2026-12-10",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -288,11 +291,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-10T04:03:44.412403",
-    "spread_last_price": 4.184322033898305,
+    "spread_last_alert": "2026-12-10T07:03:31.896786",
+    "spread_last_price": 4.812511733329228,
     "session_date": "2026-12-10",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALAMINES": {
@@ -482,11 +486,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T03:46:11.695387",
-    "custom_last_price": 153.5500030517578,
+    "custom_last_alert": "2026-12-10T07:01:13.867393",
+    "custom_last_price": 148.3000030517578,
     "session_date": "2026-12-10",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {
@@ -1897,6 +1902,15 @@
     "day_low": 6.400000095367432,
     "baseline_rsi": 45.620133125505426,
     "mcap_cr": 169.4519777859329,
+    "exchange": "NSE"
+  },
+  "GKWLIMITED": {
+    "result_date": "2026-12-10T00:00:00",
+    "filed_at": "2026-12-09T16:09:25",
+    "day_high": 1650.0999755859375,
+    "day_low": 1650.0999755859375,
+    "baseline_rsi": 52.11959471210373,
+    "mcap_cr": 984.5321504333496,
     "exchange": "NSE"
   }
 }
