@@ -1721,7 +1721,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 62.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-10T08:46:24.515216",
+    "em_low_breach_last_price": 31.010000228881836
   },
   "DELTAMAGNT": {
     "trigger_date": "2026-12-09",

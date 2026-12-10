@@ -17,18 +17,22 @@
   "custom_alert_ALLETEC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-09T08:45:54.195021",
-    "custom_last_price": 105.44999694824219,
+    "custom_last_alert": "2026-12-10T08:45:59.525212",
+    "custom_last_price": 109.94999694824219,
     "session_date": "2026-12-10",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BASILIC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-09T08:45:55.834615",
-    "custom_last_price": 147.0,
+    "custom_last_alert": "2026-12-10T08:46:01.177466",
+    "custom_last_price": 143.0,
     "session_date": "2026-12-10",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BEACON_price": {
     "alerted": false,
@@ -61,10 +65,12 @@
   "custom_alert_EMMIL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-09T08:45:59.077336",
-    "custom_last_price": 96.5999984741211,
+    "custom_last_alert": "2026-12-10T08:46:04.263085",
+    "custom_last_price": 92.6500015258789,
     "session_date": "2026-12-10",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_ESFL_price": {
     "alerted": false,
@@ -156,10 +162,12 @@
   "custom_alert_SPCL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-08T08:45:54.410515",
-    "custom_last_price": 43.20000076293945,
+    "custom_last_alert": "2026-12-10T08:46:08.303093",
+    "custom_last_price": 43.79999923706055,
     "session_date": "2026-12-10",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_SSEGL_price": {
     "alerted": false,
@@ -368,10 +376,12 @@
   "custom_alert_BASILIC_open_change_rs": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-09T08:45:55.242332",
-    "custom_last_price": 147.0,
+    "custom_last_alert": "2026-12-10T08:46:00.558710",
+    "custom_last_price": 143.0,
     "session_date": "2026-12-10",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
@@ -1922,6 +1932,24 @@
     "day_low": 488.70001220703125,
     "baseline_rsi": 44.04677255105476,
     "mcap_cr": 2958.5429924107634,
+    "exchange": "NSE"
+  },
+  "BONLON": {
+    "result_date": "2026-12-10T00:00:00",
+    "filed_at": "2026-12-10T14:01:33",
+    "day_high": 31.979999542236328,
+    "day_low": 30.700000762939453,
+    "baseline_rsi": 41.87970787666542,
+    "mcap_cr": 57.18992443148632,
+    "exchange": "NSE"
+  },
+  "GHCL": {
+    "result_date": "2026-12-10T00:00:00",
+    "filed_at": "2026-12-10T14:13:40",
+    "day_high": 480.75,
+    "day_low": 439.04998779296875,
+    "baseline_rsi": 68.28349307430209,
+    "mcap_cr": 4306.186758467911,
     "exchange": "NSE"
   }
 }
