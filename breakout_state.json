@@ -128,11 +128,12 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T05:01:12.081313",
-    "custom_last_price": 182.5,
+    "custom_last_alert": "2026-12-10T07:15:56.693601",
+    "custom_last_price": 180.0,
     "session_date": "2026-12-10",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
@@ -1911,6 +1912,15 @@
     "day_low": 1650.0999755859375,
     "baseline_rsi": 52.11959471210373,
     "mcap_cr": 984.5321504333496,
+    "exchange": "NSE"
+  },
+  "SANDHAR": {
+    "result_date": "2026-12-10T00:00:00",
+    "filed_at": "2026-12-10T12:37:34",
+    "day_high": 495.95001220703125,
+    "day_low": 488.70001220703125,
+    "baseline_rsi": 44.04677255105476,
+    "mcap_cr": 2958.5429924107634,
     "exchange": "NSE"
   }
 }
