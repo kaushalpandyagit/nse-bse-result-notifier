@@ -17791,7 +17791,12 @@
       "rsi_al": 9.517618,
       "rs_rank": 97.2,
       "session_date": "2026-12-10",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-10T06:16:58.628706",
+      "ema21_pullback_last_price": 1678.5999755859375,
+      "ema21_sent": true
     },
     "QPOWER": {
       "sma50": 1518.1600073242187,
@@ -29977,7 +29982,12 @@
       "rsi_ema_200": 50.317,
       "ag": 3.436685,
       "al": 4.939854,
-      "last_close": 235.07
+      "last_close": 235.07,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T06:17:21.740121",
+      "rsi_bounce_last_price": 236.07000732421875
     },
     "PGEL": {
       "mcap_cr": 15980.967259954834,
@@ -31812,7 +31822,12 @@
       "rsi_ema_200": 48.8624,
       "ag": 0.311606,
       "al": 0.685272,
-      "last_close": 52.73
+      "last_close": 52.73,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T06:17:23.121632",
+      "rsi_bounce_last_price": 53.77000045776367
     },
     "UNIMECH": {
       "mcap_cr": 10088.7758054,
@@ -37284,7 +37299,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:18"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-10",

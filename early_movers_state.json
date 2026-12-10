@@ -575,7 +575,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 69.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-10T06:16:18.006320",
+    "em_low_breach_last_price": 299.04998779296875
   },
   "SADBHAV": {
     "trigger_date": "2026-11-26",
@@ -1525,7 +1531,13 @@
     "price_change_pct": 2.48,
     "deliv_pct": 85.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-10T06:16:19.518623",
+    "em_high_breach_last_price": 43.4900016784668
   },
   "SHRADHA": {
     "trigger_date": "2026-12-07",
