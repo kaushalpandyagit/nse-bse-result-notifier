@@ -33480,7 +33480,12 @@
       "ag": 0.413641,
       "al": 0.520636,
       "last_close": 40.98,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-10T06:47:29.596179",
+      "rsi_bounce_last_price": 41.369998931884766
     },
     "ESCONET": {
       "mcap_cr": 450.0,
@@ -37316,10 +37321,14 @@
       "PSB": {
         "price": 22.44,
         "at": "11:18"
+      },
+      "NITCO": {
+        "price": 78.52,
+        "at": "12:17"
       }
     },
     "followup": false,
-    "last_check": "12:02"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-10",
