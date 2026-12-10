@@ -1085,7 +1085,7 @@
     "price_change_pct": -2.48,
     "deliv_pct": 66.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Expired"
   },
   "DEVIT": {
     "trigger_date": "2026-12-02",
@@ -1649,7 +1649,13 @@
     "price_change_pct": 2.49,
     "deliv_pct": 76.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-10",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-10T03:46:32.341457",
+    "em_low_breach_last_price": 351.04998779296875
   },
   "KUSUMGAR": {
     "trigger_date": "2026-12-09",
