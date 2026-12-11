@@ -1841,7 +1841,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 68.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-11T05:16:28.427519",
+    "em_low_breach_last_price": 275.0
   },
   "WANBURY": {
     "trigger_date": "2026-12-10",
