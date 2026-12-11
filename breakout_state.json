@@ -68,12 +68,10 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T03:46:06.957212",
-    "custom_last_price": 115.19999694824219,
+    "custom_last_alert": "2026-12-10T07:01:07.067424",
+    "custom_last_price": 110.58000183105469,
     "session_date": "2026-12-11",
-    "alert_slots": [
-      "H1"
-    ]
+    "alert_slots": []
   },
   "custom_alert_GPIL_news": {
     "alerted": false,
@@ -86,7 +84,7 @@
   "custom_alert_HINDWAREAP_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T03:46:08.186393",
+    "custom_last_alert": "2026-12-11T04:03:36.129993",
     "custom_last_price": 196.5399932861328,
     "session_date": "2026-12-11",
     "alert_slots": [
@@ -116,7 +114,7 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T03:46:11.307932",
+    "custom_last_alert": "2026-12-11T04:03:39.246611",
     "custom_last_price": 54.02000045776367,
     "session_date": "2026-12-11",
     "alert_slots": [
@@ -481,7 +479,7 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T03:46:16.416817",
+    "custom_last_alert": "2026-12-11T04:03:48.068479",
     "custom_last_price": 151.8000030517578,
     "session_date": "2026-12-11",
     "alert_slots": [
@@ -1934,31 +1932,40 @@
     "mcap_cr": 51160.74720407556,
     "exchange": "NSE"
   },
+  "BYKE": {
+    "result_date": "2026-12-11T00:00:00",
+    "filed_at": "2026-12-10T16:01:09",
+    "day_high": 27.0,
+    "day_low": 26.850000381469727,
+    "baseline_rsi": 36.594471034139886,
+    "mcap_cr": 141.15411,
+    "exchange": "NSE"
+  },
   "SDBL": {
     "result_date": "2026-12-11T00:00:00",
     "filed_at": "2026-12-10T18:58:52",
-    "day_high": 71.19999694824219,
+    "day_high": 71.41999816894531,
     "day_low": 70.5999984741211,
-    "baseline_rsi": 39.89572788082962,
-    "mcap_cr": 1478.5941880458008,
+    "baseline_rsi": 39.93226897413535,
+    "mcap_cr": 1480.4652237180665,
     "exchange": "NSE"
   },
   "STARHEALTH": {
     "result_date": "2026-12-11T00:00:00",
     "filed_at": "2026-12-10T18:47:28",
-    "day_high": 613.6500244140625,
+    "day_high": 620.4000244140625,
     "day_low": 610.0,
-    "baseline_rsi": 64.55989173274827,
-    "mcap_cr": 36107.382336761984,
+    "baseline_rsi": 67.51960423591683,
+    "mcap_cr": 36460.424437961985,
     "exchange": "NSE"
   },
   "VIKASLIFE": {
     "result_date": "2026-12-11T00:00:00",
     "filed_at": "2026-12-10T17:00:30",
     "day_high": 1.1799999475479126,
-    "day_low": 1.1699999570846558,
-    "baseline_rsi": 61.469616391975045,
-    "mcap_cr": 219.20488033614063,
+    "day_low": 1.1299999952316284,
+    "baseline_rsi": 49.903683887571304,
+    "mcap_cr": 211.77421318258382,
     "exchange": "NSE"
   },
   "BYKE": {
