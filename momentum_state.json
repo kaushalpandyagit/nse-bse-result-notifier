@@ -33724,7 +33724,12 @@
       "ag": 1.792452,
       "al": 3.5379,
       "last_close": 229.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:31:30.487507",
+      "rsi_bounce_last_price": 235.5
     },
     "ESAFSFB": {
       "mcap_cr": 2118.0,
