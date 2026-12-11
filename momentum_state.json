@@ -27224,7 +27224,12 @@
       "rsi_ema_200": 46.5648,
       "ag": 1.750426,
       "al": 2.931632,
-      "last_close": 286.3
+      "last_close": 286.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:02:44.818341",
+      "rsi_bounce_last_price": 287.70001220703125
     },
     "CUB": {
       "mcap_cr": 20570.72413081117,
@@ -27328,7 +27333,12 @@
       "rsi_ema_200": 53.1892,
       "ag": 2.498083,
       "al": 2.784763,
-      "last_close": 213.94
+      "last_close": 213.94,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:02:45.845204",
+      "rsi_bounce_last_price": 218.0
     },
     "DEEPAKFERT": {
       "mcap_cr": 18427.85654508821,
@@ -32734,7 +32744,12 @@
       "ag": 0.0363,
       "al": 0.070802,
       "last_close": 8.94,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:02:49.254021",
+      "rsi_bounce_last_price": 8.970000267028809
     },
     "AMANTA": {
       "mcap_cr": 850.0,
@@ -33346,7 +33361,12 @@
       "ag": 3.80191,
       "al": 4.14975,
       "last_close": 606.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:02:50.662622",
+      "rsi_bounce_last_price": 617.5
     },
     "CORDSCABLE": {
       "mcap_cr": 365.0,
@@ -34410,7 +34430,12 @@
       "ag": 0.14091,
       "al": 0.142158,
       "last_close": 23.89,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:02:52.596737",
+      "rsi_bounce_last_price": 24.0
     },
     "HUBTOWN": {
       "mcap_cr": 3393.0,
