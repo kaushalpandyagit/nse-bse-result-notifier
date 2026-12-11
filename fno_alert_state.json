@@ -1004,16 +1004,10 @@
     "fno_low_breach_last_price": 617.5999755859375
   },
   "ANIKINDS": {
-    "trigger_date": "2026-11-05",
-    "ref_high": 41.88,
-    "ref_low": 39.26,
-    "status": "Breached Low",
-    "session_date": "2026-11-06",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-11-06T10:01:26.769339",
-    "fno_low_breach_last_price": 39.04999923706055
+    "trigger_date": "2026-12-11",
+    "ref_high": 40.3,
+    "ref_low": 37.4,
+    "status": "Active"
   },
   "JSWCEMENT": {
     "trigger_date": "2026-11-06",
@@ -3248,16 +3242,10 @@
     "status": "Active"
   },
   "PFIZER": {
-    "trigger_date": "2026-12-10",
-    "ref_high": 3780.0,
-    "ref_low": 3732.0,
-    "status": "Breached High",
-    "session_date": "2026-12-11",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-12-11T05:01:28.413147",
-    "fno_high_breach_last_price": 3816.10009765625
+    "trigger_date": "2026-12-11",
+    "ref_high": 3848.0,
+    "ref_low": 3725.3,
+    "status": "Active"
   },
   "NIITMTS": {
     "trigger_date": "2026-12-10",
@@ -3317,6 +3305,54 @@
     "trigger_date": "2026-12-10",
     "ref_high": 122.63,
     "ref_low": 116.72,
+    "status": "Active"
+  },
+  "VADILENT": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 8600.0,
+    "ref_low": 8495.0,
+    "status": "Active"
+  },
+  "ABANSENT": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 28.8,
+    "ref_low": 26.74,
+    "status": "Active"
+  },
+  "KHADIM": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 139.85,
+    "ref_low": 127.21,
+    "status": "Active"
+  },
+  "ARCHIES": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 10.76,
+    "ref_low": 10.34,
+    "status": "Active"
+  },
+  "SHIVAUM": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 552.9,
+    "ref_low": 545.0,
+    "status": "Active"
+  },
+  "SAIL": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 158.63,
+    "ref_low": 155.8,
+    "status": "Active"
+  },
+  "RAILTEL": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 253.29,
+    "ref_low": 238.55,
+    "status": "Active"
+  },
+  "RALLIS": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 183.06,
+    "ref_low": 176.1,
     "status": "Active"
   }
 }

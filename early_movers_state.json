@@ -31,54 +31,6 @@
     "em_low_breach_last_alert": "2026-11-27T06:16:13.363206",
     "em_low_breach_last_price": 110.79000091552734
   },
-  "PIDILITIND": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 1620.0,
-    "ref_low": 1572.3,
-    "ref_close": 1620.0,
-    "price_change_pct": 2.5,
-    "deliv_pct": 61.5,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-11-23T03:46:28.557205",
-    "em_high_breach_last_price": 1626.0
-  },
-  "INVPRECQ": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 1358.2,
-    "ref_low": 1274.1,
-    "ref_close": 1302.7,
-    "price_change_pct": -2.49,
-    "deliv_pct": 68.6,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-11-23T03:46:30.197856",
-    "em_low_breach_last_price": 1256.0999755859375
-  },
-  "MCLEODRUSS": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 44.22,
-    "ref_low": 42.82,
-    "ref_close": 43.12,
-    "price_change_pct": -2.49,
-    "deliv_pct": 94.5,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-11-23T04:01:37.123718",
-    "em_low_breach_last_price": 42.54999923706055
-  },
   "HILTON": {
     "trigger_date": "2026-12-10",
     "ref_high": 18.8,
@@ -95,32 +47,6 @@
     "em_low_breach_last_alert": "2026-12-11T03:46:42.883767",
     "em_low_breach_last_price": 17.75
   },
-  "SCHAND": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 121.8,
-    "ref_low": 119.1,
-    "ref_close": 119.76,
-    "price_change_pct": -2.48,
-    "deliv_pct": 87.5,
-    "direction": "down",
-    "status": "Breached High",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-11-23T03:46:32.128742",
-    "em_high_breach_last_price": 124.91000366210938
-  },
-  "RSSOFTWARE": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 33.89,
-    "ref_low": 29.93,
-    "ref_close": 32.23,
-    "price_change_pct": 2.48,
-    "deliv_pct": 78.4,
-    "direction": "up",
-    "status": "Expired"
-  },
   "WINDMACHIN": {
     "trigger_date": "2026-12-08",
     "ref_high": 294.35,
@@ -136,54 +62,6 @@
     ],
     "em_low_breach_last_alert": "2026-12-10T06:01:22.688566",
     "em_low_breach_last_price": 281.6000061035156
-  },
-  "GLOBE": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 2.04,
-    "ref_low": 1.98,
-    "ref_close": 1.98,
-    "price_change_pct": -2.46,
-    "deliv_pct": 93.3,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-11-23T03:46:35.113307",
-    "em_low_breach_last_price": 1.9700000286102295
-  },
-  "INFOMEDIA": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 5.49,
-    "ref_low": 5.0,
-    "ref_close": 5.15,
-    "price_change_pct": -2.46,
-    "deliv_pct": 79.1,
-    "direction": "down",
-    "status": "Breached High",
-    "session_date": "2026-11-27",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_high_breach_last_alert": "2026-11-27T08:30:28.682419",
-    "em_high_breach_last_price": 5.610000133514404
-  },
-  "OCCLLTD": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 157.0,
-    "ref_low": 148.85,
-    "ref_close": 149.11,
-    "price_change_pct": -2.46,
-    "deliv_pct": 60.3,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-11-23T04:01:38.956766",
-    "em_low_breach_last_price": 147.24000549316406
   },
   "JAYSREETEA": {
     "trigger_date": "2026-11-24",
@@ -1202,14 +1080,14 @@
     "em_low_breach_last_price": 223.39999389648438
   },
   "ODIGMA": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 18.95,
-    "ref_low": 17.8,
-    "ref_close": 17.99,
-    "price_change_pct": -2.49,
-    "deliv_pct": 94.2,
-    "direction": "down",
-    "status": "Expired"
+    "trigger_date": "2026-12-11",
+    "ref_high": 19.25,
+    "ref_low": 17.7,
+    "ref_close": 18.83,
+    "price_change_pct": 2.45,
+    "deliv_pct": 89.1,
+    "direction": "up",
+    "status": "Active"
   },
   "TREJHARA": {
     "trigger_date": "2026-12-03",
@@ -1914,5 +1792,95 @@
     ],
     "em_high_breach_last_alert": "2026-12-11T04:20:48.534921",
     "em_high_breach_last_price": 4.260000228881836
+  },
+  "DOLPHIN": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 604.0,
+    "ref_low": 571.1,
+    "ref_close": 573.75,
+    "price_change_pct": -2.5,
+    "deliv_pct": 66.2,
+    "direction": "down",
+    "status": "Active"
+  },
+  "AUSOMENT": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 137.43,
+    "ref_low": 131.6,
+    "ref_close": 136.9,
+    "price_change_pct": 2.49,
+    "deliv_pct": 97.7,
+    "direction": "up",
+    "status": "Active"
+  },
+  "FABTECH": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 140.2,
+    "ref_low": 135.42,
+    "ref_close": 135.94,
+    "price_change_pct": -2.48,
+    "deliv_pct": 88.6,
+    "direction": "down",
+    "status": "Active"
+  },
+  "CONTROLPR": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 625.0,
+    "ref_low": 602.65,
+    "ref_close": 621.7,
+    "price_change_pct": 2.48,
+    "deliv_pct": 71.2,
+    "direction": "up",
+    "status": "Active"
+  },
+  "TEXINFRA": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 123.02,
+    "ref_low": 118.5,
+    "ref_close": 120.13,
+    "price_change_pct": -2.48,
+    "deliv_pct": 70.9,
+    "direction": "down",
+    "status": "Active"
+  },
+  "KAMDHENU": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 38.9,
+    "ref_low": 37.2,
+    "ref_close": 38.56,
+    "price_change_pct": 2.47,
+    "deliv_pct": 61.3,
+    "direction": "up",
+    "status": "Active"
+  },
+  "RKSWAMY": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 74.97,
+    "ref_low": 70.0,
+    "ref_close": 71.86,
+    "price_change_pct": -2.46,
+    "deliv_pct": 79.7,
+    "direction": "down",
+    "status": "Active"
+  },
+  "CHEMFAB": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 325.0,
+    "ref_low": 318.8,
+    "ref_close": 321.4,
+    "price_change_pct": 2.45,
+    "deliv_pct": 88.1,
+    "direction": "up",
+    "status": "Active"
+  },
+  "ITBETA": {
+    "trigger_date": "2026-12-11",
+    "ref_high": 363.62,
+    "ref_low": 354.88,
+    "ref_close": 355.7,
+    "price_change_pct": -2.43,
+    "deliv_pct": 75.6,
+    "direction": "down",
+    "status": "Active"
   }
 }
