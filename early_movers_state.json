@@ -1851,7 +1851,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 67.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-11T05:01:33.828573",
+    "em_low_breach_last_price": 179.88999938964844
   },
   "KAMOPAINTS": {
     "trigger_date": "2026-12-10",

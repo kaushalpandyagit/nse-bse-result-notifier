@@ -30097,7 +30097,12 @@
       "rsi_ema_200": 50.3498,
       "ag": 3.191207,
       "al": 4.851294,
-      "last_close": 231.37
+      "last_close": 231.37,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T05:02:54.515060",
+      "rsi_bounce_last_price": 234.97000122070312
     },
     "PGEL": {
       "mcap_cr": 15860.528969909668,
@@ -32519,7 +32524,12 @@
       "ag": 0.133245,
       "al": 0.140694,
       "last_close": 201.14,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T05:02:56.364209",
+      "rsi_bounce_last_price": 201.5
     },
     "AGARWALEYE": {
       "mcap_cr": 18291.0,
@@ -34098,7 +34108,12 @@
       "ag": 2.369052,
       "al": 3.348902,
       "last_close": 314.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T05:02:58.739864",
+      "rsi_bounce_last_price": 314.95001220703125
     },
     "GUJTHEM": {
       "mcap_cr": 4441.0,
@@ -34243,7 +34258,12 @@
       "ag": 3.796035,
       "al": 4.479583,
       "last_close": 397.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T05:02:59.731979",
+      "rsi_bounce_last_price": 401.29998779296875
     },
     "HMAAGRO": {
       "mcap_cr": 2101.0,
@@ -34761,7 +34781,12 @@
       "ag": 2.531095,
       "al": 3.574402,
       "last_close": 478.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T05:03:01.125701",
+      "rsi_bounce_last_price": 481.6499938964844
     },
     "KMSUGAR": {
       "mcap_cr": 312.0,
@@ -38552,7 +38577,7 @@
     "date": "2026-12-11",
     "sent": {},
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-11",
