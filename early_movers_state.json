@@ -1799,7 +1799,13 @@
     "price_change_pct": -2.47,
     "deliv_pct": 62.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-11T04:20:46.067629",
+    "em_low_breach_last_price": 215.02999877929688
   },
   "PENINLAND": {
     "trigger_date": "2026-12-10",
@@ -1859,6 +1865,12 @@
     "price_change_pct": 2.42,
     "deliv_pct": 86.2,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-11T04:20:48.534921",
+    "em_high_breach_last_price": 4.260000228881836
   }
 }
