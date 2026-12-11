@@ -118,11 +118,12 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T04:03:39.246611",
-    "custom_last_price": 54.02000045776367,
+    "custom_last_alert": "2026-12-11T07:46:05.587290",
+    "custom_last_price": 56.790000915527344,
     "session_date": "2026-12-11",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
@@ -252,10 +253,8 @@
   "arb_PRADPME": {
     "spread_last_alert": "2026-12-07T08:47:44.087878",
     "spread_last_price": 2.6270176644465097,
-    "session_date": "2026-12-07",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-11",
+    "alert_slots": []
   },
   "arb_BENGALASM": {
     "spread_last_alert": "2026-11-23T04:04:40.135280",
@@ -291,11 +290,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-11T06:48:12.068176",
-    "spread_last_price": 3.4772168948080195,
+    "spread_last_alert": "2026-12-11T07:48:47.294880",
+    "spread_last_price": 3.21300417166193,
     "session_date": "2026-12-11",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALAMINES": {
@@ -2045,6 +2045,15 @@
     "day_low": 74.05000305175781,
     "baseline_rsi": 57.94952767568765,
     "mcap_cr": 1665.6466334372521,
+    "exchange": "NSE"
+  },
+  "SARVESHWAR": {
+    "result_date": "2026-12-11T00:00:00",
+    "filed_at": "2026-12-11T13:10:40",
+    "day_high": 3.3399999141693115,
+    "day_low": 3.259999990463257,
+    "baseline_rsi": 34.11895595474546,
+    "mcap_cr": 403.9734783082884,
     "exchange": "NSE"
   }
 }

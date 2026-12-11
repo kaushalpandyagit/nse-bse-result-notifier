@@ -1749,7 +1749,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 91.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-11T07:46:25.680322",
+    "em_low_breach_last_price": 48.5
   },
   "SHRJAGP": {
     "trigger_date": "2026-12-09",
