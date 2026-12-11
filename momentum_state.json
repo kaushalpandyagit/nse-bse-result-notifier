@@ -33746,7 +33746,12 @@
       "ag": 0.382044,
       "al": 0.667568,
       "last_close": 82.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T07:31:26.014261",
+      "rsi_bounce_last_price": 83.37999725341797
     },
     "ETHOSLTD": {
       "mcap_cr": 7481.0,
@@ -38657,7 +38662,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:33"
+    "last_check": "13:01"
   },
   "gapup_try": {
     "date": "2026-12-11",
