@@ -19024,7 +19024,11 @@
       "rsi_al": 5.137646,
       "rs_rank": 94.2,
       "session_date": "2026-12-11",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-11T09:17:03.600792",
+      "rsi_high60_last_price": 838.9500122070312
     },
     "ROUTE": {
       "sma50": 436.38300048828125,
@@ -26894,7 +26898,12 @@
       "rsi_ema_200": 54.4578,
       "ag": 2.665625,
       "al": 2.40482,
-      "last_close": 383.9
+      "last_close": 383.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:17:31.052925",
+      "rsi_bounce_last_price": 386.6000061035156
     },
     "CELLO": {
       "mcap_cr": 8051.7163461,
@@ -35165,7 +35174,12 @@
       "ag": 2.036952,
       "al": 3.993911,
       "last_close": 353.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:17:35.526986",
+      "rsi_bounce_last_price": 355.75
     },
     "MAHSCOOTER": {
       "mcap_cr": 14542.0,
@@ -35699,7 +35713,12 @@
       "ag": 0.063515,
       "al": 0.06094,
       "last_close": 4.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:17:36.752722",
+      "rsi_bounce_last_price": 4.320000171661377
     },
     "VADILALIND": {
       "mcap_cr": 5206.0,
@@ -37554,7 +37573,9 @@
     "RAMAPHO": "2026-12-10",
     "NITCO": "2026-12-10",
     "ALLTIME": "2026-12-10",
-    "PSB": "2026-12-10"
+    "PSB": "2026-12-10",
+    "RAYMONDLSL": "2026-12-11",
+    "CRAMC": "2026-12-11"
   },
   "early_universe": {
     "ABFRL": {
@@ -38665,31 +38686,32 @@
     "NYKAA": "2026-12-09",
     "ETERNAL": "2026-12-09",
     "MOTILALOFS": "2026-12-09",
-    "NAUKRI": "2026-12-09"
+    "NAUKRI": "2026-12-09",
+    "BANCOINDIA": "2026-12-11"
   },
   "tight_scan": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "at": "14:47",
-    "set_up": 110,
-    "priced": 98,
-    "src": "yahoo",
-    "hits": 0
-  },
-  "early_scan": {
-    "date": "2026-12-10",
-    "at": "14:47",
-    "set_up": 7,
-    "priced": 7,
+    "set_up": 112,
+    "priced": 102,
     "src": "yahoo",
     "hits": 1
   },
-  "rev_scan": {
-    "date": "2026-12-10",
+  "early_scan": {
+    "date": "2026-12-11",
     "at": "14:47",
-    "set_up": 103,
-    "priced": 80,
+    "set_up": 4,
+    "priced": 2,
     "src": "yahoo",
-    "hits": 5
+    "hits": 0
+  },
+  "rev_scan": {
+    "date": "2026-12-11",
+    "at": "14:47",
+    "set_up": 88,
+    "priced": 61,
+    "src": "yahoo",
+    "hits": 2
   },
   "last_sector_report_date": "2026-12-10",
   "ipo_watch": {
@@ -38755,7 +38777,7 @@
         "at": "13:48"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:18"
   },
   "gapup_try": {

@@ -1661,7 +1661,13 @@
     "price_change_pct": 2.49,
     "deliv_pct": 63.6,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-11T09:16:12.873924",
+    "em_high_breach_last_price": 1785.0999755859375
   },
   "3IINFOLTD": {
     "trigger_date": "2026-12-08",
