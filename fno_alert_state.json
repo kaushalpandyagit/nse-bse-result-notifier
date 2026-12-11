@@ -2717,7 +2717,13 @@
     "trigger_date": "2026-12-02",
     "ref_high": 70.82,
     "ref_low": 63.3,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T03:46:22.585089",
+    "fno_low_breach_last_price": 63.0099983215332
   },
   "HATSUN": {
     "trigger_date": "2026-12-02",
@@ -2951,7 +2957,13 @@
     "trigger_date": "2026-12-04",
     "ref_high": 18.8,
     "ref_low": 18.22,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T03:46:26.471942",
+    "fno_low_breach_last_price": 18.15999984741211
   },
   "SECURKLOUD": {
     "trigger_date": "2026-12-04",
@@ -3209,7 +3221,13 @@
     "trigger_date": "2026-12-10",
     "ref_high": 222.18,
     "ref_low": 203.2,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T03:46:36.281669",
+    "fno_low_breach_last_price": 201.77000427246094
   },
   "ELECON": {
     "trigger_date": "2026-12-10",
@@ -3233,7 +3251,13 @@
     "trigger_date": "2026-12-10",
     "ref_high": 490.0,
     "ref_low": 477.35,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T03:46:40.365697",
+    "fno_low_breach_last_price": 465.95001220703125
   },
   "JTEKTINDIA": {
     "trigger_date": "2026-12-10",
