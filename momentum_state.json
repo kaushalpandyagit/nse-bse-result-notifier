@@ -32596,7 +32596,12 @@
       "ag": 6.087061,
       "al": 6.133331,
       "last_close": 525.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T06:47:38.190651",
+      "rsi_bounce_last_price": 535.0
     },
     "AIMTRON": {
       "mcap_cr": 4125.0,
@@ -34331,7 +34336,12 @@
       "ag": 3.484835,
       "al": 3.559421,
       "last_close": 557.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T06:47:40.467944",
+      "rsi_bounce_last_price": 558.0
     },
     "HTMEDIA": {
       "mcap_cr": 573.0,
@@ -35424,7 +35434,12 @@
       "ag": 1.684948,
       "al": 1.801944,
       "last_close": 546.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T06:47:43.438989",
+      "rsi_bounce_last_price": 550.0
     },
     "SILINV": {
       "mcap_cr": 489.0,
@@ -38627,7 +38642,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:01"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-11",
