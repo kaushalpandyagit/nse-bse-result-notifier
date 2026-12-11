@@ -34572,7 +34572,12 @@
       "ag": 0.676048,
       "al": 0.572637,
       "last_close": 65.53,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:18:24.029753",
+      "rsi_bounce_last_price": 65.8499984741211
     },
     "JAGSNPHARM": {
       "mcap_cr": 1406.0,
@@ -34731,7 +34736,12 @@
       "ag": 1.020339,
       "al": 2.360402,
       "last_close": 146.61,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:18:25.266702",
+      "rsi_bounce_last_price": 149.1999969482422
     },
     "KANPRPLA": {
       "mcap_cr": 600.0,
@@ -34787,7 +34797,12 @@
       "ag": 0.726567,
       "al": 0.955673,
       "last_close": 71.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:18:26.376993",
+      "rsi_bounce_last_price": 71.87000274658203
     },
     "KAYA": {
       "mcap_cr": 555.0,
@@ -38689,10 +38704,14 @@
       "RAYMONDLSL": {
         "price": 539.25,
         "at": "11:34"
+      },
+      "ZAGGLE": {
+        "price": 166.89,
+        "at": "13:48"
       }
     },
     "followup": false,
-    "last_check": "13:18"
+    "last_check": "13:48"
   },
   "gapup_try": {
     "date": "2026-12-11",
