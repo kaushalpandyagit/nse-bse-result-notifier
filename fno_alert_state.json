@@ -3269,7 +3269,13 @@
     "trigger_date": "2026-12-10",
     "ref_high": 22.3,
     "ref_low": 19.59,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T05:30:05.110477",
+    "fno_low_breach_last_price": 19.520000457763672
   },
   "JSWENERGY": {
     "trigger_date": "2026-12-10",
