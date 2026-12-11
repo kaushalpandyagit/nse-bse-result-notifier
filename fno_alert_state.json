@@ -3275,7 +3275,13 @@
     "trigger_date": "2026-12-10",
     "ref_high": 480.0,
     "ref_low": 436.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T10:01:27.853649",
+    "fno_low_breach_last_price": 436.0
   },
   "RATNAMANI": {
     "trigger_date": "2026-12-10",
