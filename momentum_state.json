@@ -29569,7 +29569,12 @@
       "rsi_ema_200": 48.9831,
       "ag": 4.258577,
       "al": 6.265133,
-      "last_close": 1056.0
+      "last_close": 1056.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T06:17:21.471737",
+      "rsi_bounce_last_price": 1070.9000244140625
     },
     "MIDHANI": {
       "mcap_cr": 7432.7145,
@@ -33749,7 +33754,12 @@
       "ag": 0.628084,
       "al": 0.743889,
       "last_close": 73.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T06:17:24.229791",
+      "rsi_bounce_last_price": 74.0999984741211
     },
     "FCL": {
       "mcap_cr": 5451.0,
