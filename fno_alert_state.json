@@ -3161,7 +3161,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 215.79,
     "ref_low": 200.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T08:46:16.390886",
+    "fno_low_breach_last_price": 200.0
   },
   "CORALFINAC": {
     "trigger_date": "2026-12-09",

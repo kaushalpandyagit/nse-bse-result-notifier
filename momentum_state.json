@@ -25800,7 +25800,12 @@
       "rsi_ema_200": 46.5618,
       "ag": 2.146029,
       "al": 2.745998,
-      "last_close": 419.55
+      "last_close": 419.55,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:48:02.209639",
+      "rsi_bounce_last_price": 420.79998779296875
     },
     "AARTIIND": {
       "mcap_cr": 16189.146632520484,
@@ -27523,7 +27528,12 @@
       "rsi_ema_200": 47.7034,
       "ag": 3.437795,
       "al": 3.614746,
-      "last_close": 440.05
+      "last_close": 440.05,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:48:04.027462",
+      "rsi_bounce_last_price": 442.3999938964844
     },
     "ELECTCAST": {
       "mcap_cr": 3760.416980245979,
@@ -31678,7 +31688,12 @@
       "rsi_ema_200": 48.397,
       "ag": 13.477482,
       "al": 15.883238,
-      "last_close": 1604.3
+      "last_close": 1604.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:48:07.381536",
+      "rsi_bounce_last_price": 1618.0
     },
     "TEJASNET": {
       "mcap_cr": 7215.455523780973,
@@ -38716,7 +38731,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:48"
+    "last_check": "14:18"
   },
   "gapup_try": {
     "date": "2026-12-11",

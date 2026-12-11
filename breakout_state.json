@@ -17,18 +17,22 @@
   "custom_alert_ALLETEC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T08:45:59.525212",
-    "custom_last_price": 109.94999694824219,
+    "custom_last_alert": "2026-12-11T08:45:54.408825",
+    "custom_last_price": 111.30000305175781,
     "session_date": "2026-12-11",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BASILIC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T08:46:01.177466",
-    "custom_last_price": 143.0,
+    "custom_last_alert": "2026-12-11T08:45:56.436109",
+    "custom_last_price": 141.0500030517578,
     "session_date": "2026-12-11",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BEACON_price": {
     "alerted": false,
@@ -155,10 +159,12 @@
   "custom_alert_SPCL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T08:46:08.303093",
-    "custom_last_price": 43.79999923706055,
+    "custom_last_alert": "2026-12-11T08:46:04.635340",
+    "custom_last_price": 43.0,
     "session_date": "2026-12-11",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_SSEGL_price": {
     "alerted": false,
@@ -167,10 +173,12 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-08T08:45:56.075201",
-    "custom_last_price": 96.3499984741211,
+    "custom_last_alert": "2026-12-11T08:46:06.375100",
+    "custom_last_price": 95.19999694824219,
     "session_date": "2026-12-11",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_CIRCULAR_news": {
     "alerted": true,
@@ -365,10 +373,12 @@
   "custom_alert_BASILIC_open_change_rs": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T08:46:00.558710",
-    "custom_last_price": 143.0,
+    "custom_last_alert": "2026-12-11T08:45:55.724645",
+    "custom_last_price": 141.0500030517578,
     "session_date": "2026-12-11",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
