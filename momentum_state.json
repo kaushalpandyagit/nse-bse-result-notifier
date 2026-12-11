@@ -13964,7 +13964,11 @@
       "rsi_al": 2.136746,
       "rs_rank": 95.7,
       "session_date": "2026-12-11",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-11T09:30:43.268664",
+      "rsi_trendline_last_price": 236.6300048828125
     },
     "LTFOODS": {
       "sma50": 409.5599981689453,
@@ -23004,7 +23008,11 @@
       "rsi_al": 3.552357,
       "rs_rank": 97.6,
       "session_date": "2026-12-11",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-11T09:31:06.863992",
+      "rsi_high60_last_price": 747.2000122070312
     },
     "THERMAX": {
       "sma50": 3003.08599609375,
@@ -31434,7 +31442,12 @@
       "rsi_ema_200": 51.8127,
       "ag": 3.633483,
       "al": 3.594863,
-      "last_close": 385.8
+      "last_close": 385.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:31:24.165208",
+      "rsi_bounce_last_price": 388.0
     },
     "SUNTECK": {
       "mcap_cr": 4720.97110375,
@@ -32954,7 +32967,12 @@
       "ag": 1.596133,
       "al": 1.660766,
       "last_close": 217.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:31:25.855830",
+      "rsi_bounce_last_price": 218.0
     },
     "AVADHSUGAR": {
       "mcap_cr": 1874.0,
@@ -33787,7 +33805,12 @@
       "ag": 0.413641,
       "al": 0.520636,
       "last_close": 40.98,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:31:27.210199",
+      "rsi_bounce_last_price": 41.220001220703125
     },
     "ESCONET": {
       "mcap_cr": 450.0,
@@ -35034,7 +35057,12 @@
       "ag": 2.627713,
       "al": 3.960545,
       "last_close": 258.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T09:31:28.609299",
+      "rsi_bounce_last_price": 267.20001220703125
     },
     "KSHINTL": {
       "mcap_cr": 6801.0,
