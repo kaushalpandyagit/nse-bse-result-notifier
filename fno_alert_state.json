@@ -833,7 +833,13 @@
     "trigger_date": "2026-12-10",
     "ref_high": 884.1,
     "ref_low": 815.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T04:46:19.559435",
+    "fno_low_breach_last_price": 808.75
   },
   "BECTORFOOD": {
     "trigger_date": "2026-11-04",
