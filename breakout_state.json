@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T04:20:13.640627",
-    "custom_last_price": 88.05000305175781,
+    "custom_last_alert": "2026-12-11T07:01:12.397505",
+    "custom_last_price": 91.0999984741211,
     "session_date": "2026-12-11",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -68,11 +69,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T04:29:48.280557",
-    "custom_last_price": 114.88999938964844,
+    "custom_last_alert": "2026-12-11T07:01:17.734231",
+    "custom_last_price": 111.0,
     "session_date": "2026-12-11",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_GPIL_news": {
@@ -264,11 +266,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-11T04:22:59.811909",
-    "spread_last_price": 7.437641723356012,
+    "spread_last_alert": "2026-12-11T07:04:13.423408",
+    "spread_last_price": 6.8181818181818175,
     "session_date": "2026-12-11",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -482,11 +485,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T04:03:48.068479",
-    "custom_last_price": 151.8000030517578,
+    "custom_last_alert": "2026-12-11T07:01:25.170292",
+    "custom_last_price": 149.10000610351562,
     "session_date": "2026-12-11",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {
@@ -2032,6 +2036,15 @@
     "day_low": 15.989999771118164,
     "baseline_rsi": 36.963054633065894,
     "mcap_cr": 129.36000061035156,
+    "exchange": "NSE"
+  },
+  "INA": {
+    "result_date": "2026-12-11T00:00:00",
+    "filed_at": "2026-12-11T12:28:28",
+    "day_high": 76.13999938964844,
+    "day_low": 74.05000305175781,
+    "baseline_rsi": 57.94952767568765,
+    "mcap_cr": 1665.6466334372521,
     "exchange": "NSE"
   }
 }

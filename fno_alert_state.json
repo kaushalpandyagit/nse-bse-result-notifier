@@ -3179,7 +3179,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 82.3,
     "ref_low": 76.1,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-11T07:01:35.198685",
+    "fno_high_breach_last_price": 82.56999969482422
   },
   "CAPACITE": {
     "trigger_date": "2026-12-09",

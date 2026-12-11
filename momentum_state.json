@@ -29343,7 +29343,12 @@
       "rsi_ema_200": 51.6096,
       "ag": 0.676449,
       "al": 0.847779,
-      "last_close": 81.54
+      "last_close": 81.54,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T07:03:26.016900",
+      "rsi_bounce_last_price": 82.0
     },
     "LLOYDSENT": {
       "mcap_cr": 8928.090319177621,
@@ -34677,7 +34682,12 @@
       "ag": 1.260416,
       "al": 1.3045,
       "last_close": 223.56,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T07:03:31.699869",
+      "rsi_bounce_last_price": 223.92999267578125
     },
     "KANORICHEM": {
       "mcap_cr": 721.0,
@@ -38642,7 +38652,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:33"
   },
   "gapup_try": {
     "date": "2026-12-11",
