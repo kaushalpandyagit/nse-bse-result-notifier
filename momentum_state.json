@@ -29915,7 +29915,12 @@
       "rsi_ema_200": 51.1896,
       "ag": 2.638012,
       "al": 2.404011,
-      "last_close": 353.3
+      "last_close": 353.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T05:47:14.979110",
+      "rsi_bounce_last_price": 355.6499938964844
     },
     "OLAELEC": {
       "mcap_cr": 16105.250688099404,
@@ -29993,7 +29998,12 @@
       "rsi_ema_200": 54.3499,
       "ag": 0.37172,
       "al": 0.432854,
-      "last_close": 74.15
+      "last_close": 74.15,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T05:47:16.165822",
+      "rsi_bounce_last_price": 74.80000305175781
     },
     "PARADEEP": {
       "mcap_cr": 14180.99433068123,
@@ -38587,7 +38597,7 @@
     "date": "2026-12-11",
     "sent": {},
     "followup": false,
-    "last_check": "10:48"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-11",
