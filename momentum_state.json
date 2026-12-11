@@ -26393,7 +26393,12 @@
       "rsi_ema_200": 43.6744,
       "ag": 0.719572,
       "al": 1.070873,
-      "last_close": 163.76
+      "last_close": 163.76,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T04:31:32.480946",
+      "rsi_bounce_last_price": 164.38999938964844
     },
     "AXISCADES": {
       "mcap_cr": 8178.6256968,
@@ -31662,7 +31667,12 @@
       "rsi_ema_200": 50.3833,
       "ag": 1.289282,
       "al": 1.083892,
-      "last_close": 118.68
+      "last_close": 118.68,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T04:31:36.002864",
+      "rsi_bounce_last_price": 118.88999938964844
     },
     "THANGAMAYL": {
       "mcap_cr": 11247.340422595362,
@@ -33835,7 +33845,12 @@
       "ag": 1.956567,
       "al": 3.150718,
       "last_close": 239.04,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T04:31:39.580522",
+      "rsi_bounce_last_price": 243.08999633789062
     },
     "GANECOS": {
       "mcap_cr": 2408.0,
@@ -35283,7 +35298,12 @@
       "ag": 0.212845,
       "al": 0.243466,
       "last_close": 30.91,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T04:31:41.527492",
+      "rsi_bounce_last_price": 31.139999389648438
     },
     "OSWALGREEN": {
       "mcap_cr": 464.0,
@@ -35447,7 +35467,12 @@
       "ag": 45.858103,
       "al": 36.940105,
       "last_close": 4478.3999,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T04:31:43.070444",
+      "rsi_bounce_last_price": 4479.5
     },
     "TEXINFRA": {
       "mcap_cr": 1599.0,
@@ -35550,7 +35575,12 @@
       "ag": 18.008855,
       "al": 30.769605,
       "last_close": 2331.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T04:31:44.736480",
+      "rsi_bounce_last_price": 2381.10009765625
     },
     "VISAKAIND": {
       "mcap_cr": 713.0,

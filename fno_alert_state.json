@@ -3143,7 +3143,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 266.98,
     "ref_low": 242.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-11T04:30:02.547629",
+    "fno_low_breach_last_price": 241.80999755859375
   },
   "TAINWALCHM": {
     "trigger_date": "2026-12-09",

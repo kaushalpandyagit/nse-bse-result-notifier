@@ -68,10 +68,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-10T07:01:07.067424",
-    "custom_last_price": 110.58000183105469,
+    "custom_last_alert": "2026-12-11T04:29:48.280557",
+    "custom_last_price": 114.88999938964844,
     "session_date": "2026-12-11",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_GPIL_news": {
     "alerted": false,
@@ -1935,10 +1937,10 @@
   "BYKE": {
     "result_date": "2026-12-11T00:00:00",
     "filed_at": "2026-12-10T16:01:09",
-    "day_high": 27.0,
-    "day_low": 26.850000381469727,
-    "baseline_rsi": 36.594471034139886,
-    "mcap_cr": 141.15411,
+    "day_high": 27.43000030517578,
+    "day_low": 26.75,
+    "baseline_rsi": 41.231107663890974,
+    "mcap_cr": 143.40212149543763,
     "exchange": "NSE"
   },
   "SDBL": {
@@ -1966,15 +1968,6 @@
     "day_low": 1.1299999952316284,
     "baseline_rsi": 49.903683887571304,
     "mcap_cr": 211.77421318258382,
-    "exchange": "NSE"
-  },
-  "BYKE": {
-    "result_date": "2026-12-11T00:00:00",
-    "filed_at": "2026-12-10T16:01:09",
-    "day_high": 27.43000030517578,
-    "day_low": 26.75,
-    "baseline_rsi": 41.231107663890974,
-    "mcap_cr": 143.40212149543763,
     "exchange": "NSE"
   }
 }
