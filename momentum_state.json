@@ -26915,7 +26915,12 @@
       "rsi_ema_200": 52.7121,
       "ag": 9.57099,
       "al": 13.69004,
-      "last_close": 1248.2
+      "last_close": 1248.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:02:25.268466",
+      "rsi_bounce_last_price": 1255.800048828125
     },
     "CENTRALBK": {
       "mcap_cr": 31851.879840185193,
@@ -33022,7 +33027,12 @@
       "ag": 0.518206,
       "al": 0.683388,
       "last_close": 103.19,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:02:27.783870",
+      "rsi_bounce_last_price": 103.48999786376953
     },
     "BGRENERGY": {
       "mcap_cr": 2090.0,
@@ -33550,7 +33560,12 @@
       "ag": 2.206649,
       "al": 2.540533,
       "last_close": 402.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:02:29.209703",
+      "rsi_bounce_last_price": 404.0
     },
     "DODLA": {
       "mcap_cr": 6348.0,
@@ -34814,7 +34829,12 @@
       "ag": 0.149752,
       "al": 0.15701,
       "last_close": 12.41,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-11T08:02:30.787717",
+      "rsi_bounce_last_price": 12.59000015258789
     },
     "KILITCH": {
       "mcap_cr": 754.0,
