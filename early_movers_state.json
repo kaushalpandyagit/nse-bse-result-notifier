@@ -1197,7 +1197,7 @@
     "price_change_pct": -2.49,
     "deliv_pct": 94.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Expired"
   },
   "TREJHARA": {
     "trigger_date": "2026-12-03",
@@ -1601,7 +1601,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 98.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-11T04:04:16.659030",
+    "em_low_breach_last_price": 331.1000061035156
   },
   "RPPINFRA": {
     "trigger_date": "2026-12-08",
@@ -1793,7 +1799,13 @@
     "price_change_pct": -2.47,
     "deliv_pct": 62.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-11T04:04:19.429451",
+    "em_low_breach_last_price": 215.32000732421875
   },
   "PENINLAND": {
     "trigger_date": "2026-12-10",
@@ -1853,6 +1865,12 @@
     "price_change_pct": 2.42,
     "deliv_pct": 86.2,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-11",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-11T04:04:21.876054",
+    "em_high_breach_last_price": 4.260000228881836
   }
 }
