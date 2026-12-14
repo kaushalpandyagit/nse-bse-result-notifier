@@ -26940,7 +26940,12 @@
       "rsi_ema_200": 53.6352,
       "ag": 66.048457,
       "al": 59.858782,
-      "last_close": 4316.1001
+      "last_close": 4316.1001,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:39.517250",
+      "rsi_bounce_last_price": 4420.39990234375
     },
     "CERA": {
       "mcap_cr": 6387.5263616,
@@ -27551,7 +27556,12 @@
       "rsi_ema_200": 48.2392,
       "ag": 2.239393,
       "al": 3.695165,
-      "last_close": 271.05
+      "last_close": 271.05,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:40.677897",
+      "rsi_bounce_last_price": 273.0
     },
     "EMAMILTD": {
       "mcap_cr": 17487.75452392578,
@@ -29913,7 +29923,12 @@
       "rsi_ema_200": 52.168,
       "ag": 12.384241,
       "al": 15.331376,
-      "last_close": 1760.1
+      "last_close": 1760.1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:42.786811",
+      "rsi_bounce_last_price": 1771.5
     },
     "NUVOCO": {
       "mcap_cr": 12864.765067041631,
@@ -31038,7 +31053,12 @@
       "rsi_ema_200": 50.0028,
       "ag": 0.968937,
       "al": 1.622517,
-      "last_close": 167.83
+      "last_close": 167.83,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:44.331257",
+      "rsi_bounce_last_price": 169.6199951171875
     },
     "SHILCTECH": {
       "mcap_cr": 3773.435456279297,
@@ -31251,7 +31271,12 @@
       "rsi_ema_200": 48.0269,
       "ag": 1.072686,
       "al": 1.837098,
-      "last_close": 175.39
+      "last_close": 175.39,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:45.360534",
+      "rsi_bounce_last_price": 177.75
     },
     "SPLPETRO": {
       "mcap_cr": 12724.757842682653,
@@ -32924,7 +32949,12 @@
       "ag": 1.638094,
       "al": 1.431987,
       "last_close": 220.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:47.435373",
+      "rsi_bounce_last_price": 221.3000030517578
     },
     "AVADHSUGAR": {
       "mcap_cr": 1874.0,
@@ -33335,7 +33365,12 @@
       "ag": 4.605344,
       "al": 3.85334,
       "last_close": 621.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:48.927021",
+      "rsi_bounce_last_price": 623.6500244140625
     },
     "CORDSCABLE": {
       "mcap_cr": 365.0,
@@ -33718,7 +33753,12 @@
       "ag": 2.272062,
       "al": 3.050536,
       "last_close": 239.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:50.536673",
+      "rsi_bounce_last_price": 242.0
     },
     "ESAFSFB": {
       "mcap_cr": 2118.0,
@@ -34336,7 +34376,12 @@
       "ag": 0.133641,
       "al": 0.131197,
       "last_close": 23.93,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:51.997507",
+      "rsi_bounce_last_price": 24.100000381469727
     },
     "HUBTOWN": {
       "mcap_cr": 3393.0,
@@ -35673,7 +35718,12 @@
       "ag": 8.10192,
       "al": 10.791648,
       "last_close": 640.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:31:54.292806",
+      "rsi_bounce_last_price": 642.6500244140625
     },
     "XCHANGING": {
       "mcap_cr": 616.0,

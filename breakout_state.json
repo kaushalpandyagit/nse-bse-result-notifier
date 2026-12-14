@@ -470,9 +470,9 @@
     ]
   },
   "arb_SUMMITSEC": {
-    "spread_last_alert": "2026-12-04T04:03:24.866679",
-    "spread_last_price": 7.1379131060012355,
-    "session_date": "2026-12-04",
+    "spread_last_alert": "2026-12-14T04:32:01.604275",
+    "spread_last_price": 2.500000000000006,
+    "session_date": "2026-12-14",
     "alert_slots": [
       "H1"
     ]
@@ -488,10 +488,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T07:01:25.170292",
-    "custom_last_price": 149.10000610351562,
+    "custom_last_alert": "2026-12-14T04:29:48.633112",
+    "custom_last_price": 151.64999389648438,
     "session_date": "2026-12-14",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "arb_AETHER": {
     "spread_last_alert": "2026-12-02T04:17:50.721325",
@@ -600,11 +602,11 @@
     ]
   },
   "arb_AVANTIFEED": {
-    "spread_last_alert": "2026-12-07T09:02:59.174222",
-    "spread_last_price": 2.9312358432579977,
-    "session_date": "2026-12-07",
+    "spread_last_alert": "2026-12-14T04:32:13.712488",
+    "spread_last_price": 2.6689613199860256,
+    "session_date": "2026-12-14",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_HINDWAREAP": {
@@ -2180,6 +2182,69 @@
     "day_low": 157.2100067138672,
     "baseline_rsi": 65.62050337773562,
     "mcap_cr": 5899.6805502099105,
+    "exchange": "NSE"
+  },
+  "AHLUCONT": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:48:06",
+    "day_high": 514.5,
+    "day_low": 505.0,
+    "baseline_rsi": 42.26318523637532,
+    "mcap_cr": 3384.546469,
+    "exchange": "NSE"
+  },
+  "COASTCORP": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:52:33",
+    "day_high": 33.9900016784668,
+    "day_low": 32.220001220703125,
+    "baseline_rsi": 49.82051182226867,
+    "mcap_cr": 224.44068648809434,
+    "exchange": "NSE"
+  },
+  "CONFIPET": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:56:05",
+    "day_high": 63.209999084472656,
+    "day_low": 61.2599983215332,
+    "baseline_rsi": 38.811174996409996,
+    "mcap_cr": 2041.288922565636,
+    "exchange": "NSE"
+  },
+  "DJML": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:54:58",
+    "day_high": 77.4800033569336,
+    "day_low": 74.43000030517578,
+    "baseline_rsi": 59.87965189795104,
+    "mcap_cr": 267.85256225973666,
+    "exchange": "NSE"
+  },
+  "GFLLIMITED": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:46:20",
+    "day_high": 72.6500015258789,
+    "day_low": 70.01000213623047,
+    "baseline_rsi": 71.86499986184465,
+    "mcap_cr": 788.9426966476441,
+    "exchange": "NSE"
+  },
+  "TOLINS": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:50:30",
+    "day_high": 84.0,
+    "day_low": 82.25,
+    "baseline_rsi": 47.30705822465792,
+    "mcap_cr": 329.54317383956607,
+    "exchange": "NSE"
+  },
+  "VIKASECO": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:51:42",
+    "day_high": 0.949999988079071,
+    "day_low": 0.9300000071525574,
+    "baseline_rsi": 29.629540009324913,
+    "mcap_cr": 166.25836583430763,
     "exchange": "NSE"
   }
 }
