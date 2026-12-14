@@ -548,20 +548,14 @@
     "em_low_breach_last_price": 77.4000015258789
   },
   "DHATRE": {
-    "trigger_date": "2026-11-27",
-    "ref_high": 4.27,
-    "ref_low": 3.7,
-    "ref_close": 3.76,
-    "price_change_pct": 2.45,
-    "deliv_pct": 72.1,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-11-30",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-11-30T07:01:29.848319",
-    "em_low_breach_last_price": 3.690000057220459
+    "trigger_date": "2026-12-14",
+    "ref_high": 3.76,
+    "ref_low": 3.57,
+    "ref_close": 3.59,
+    "price_change_pct": -2.45,
+    "deliv_pct": 87.9,
+    "direction": "down",
+    "status": "Active"
   },
   "RAMANEWS": {
     "trigger_date": "2026-11-27",
@@ -1940,6 +1934,96 @@
     "ref_close": 355.7,
     "price_change_pct": -2.43,
     "deliv_pct": 75.6,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SURAJLTD": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 191.4,
+    "ref_low": 186.01,
+    "ref_close": 186.6,
+    "price_change_pct": -2.5,
+    "deliv_pct": 73.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SECMARK": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 155.8,
+    "ref_low": 145.4,
+    "ref_close": 150.07,
+    "price_change_pct": -2.49,
+    "deliv_pct": 81.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "INGERRAND": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 3973.0,
+    "ref_low": 3803.8,
+    "ref_close": 3958.8,
+    "price_change_pct": 2.47,
+    "deliv_pct": 62.5,
+    "direction": "up",
+    "status": "Active"
+  },
+  "ECOSMOBLTY": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 111.9,
+    "ref_low": 106.65,
+    "ref_close": 107.51,
+    "price_change_pct": -2.47,
+    "deliv_pct": 60.7,
+    "direction": "down",
+    "status": "Active"
+  },
+  "IRIS": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 204.38,
+    "ref_low": 198.0,
+    "ref_close": 199.25,
+    "price_change_pct": -2.46,
+    "deliv_pct": 74.7,
+    "direction": "down",
+    "status": "Active"
+  },
+  "HFCL": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 185.6,
+    "ref_low": 177.0,
+    "ref_close": 178.08,
+    "price_change_pct": -2.45,
+    "deliv_pct": 62.7,
+    "direction": "down",
+    "status": "Active"
+  },
+  "ELDEHSG": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 789.0,
+    "ref_low": 760.0,
+    "ref_close": 788.0,
+    "price_change_pct": 2.44,
+    "deliv_pct": 93.8,
+    "direction": "up",
+    "status": "Active"
+  },
+  "ASSAMENT": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 785.0,
+    "ref_low": 785.0,
+    "ref_close": 785.0,
+    "price_change_pct": -2.44,
+    "deliv_pct": 100.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "DSFCL": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 23.96,
+    "ref_low": 22.8,
+    "ref_close": 22.84,
+    "price_change_pct": -2.43,
+    "deliv_pct": 70.6,
     "direction": "down",
     "status": "Active"
   }

@@ -1112,16 +1112,10 @@
     "fno_low_breach_last_price": 142.0
   },
   "NTCIND": {
-    "trigger_date": "2026-12-08",
-    "ref_high": 138.0,
-    "ref_low": 135.0,
-    "status": "Breached Low",
-    "session_date": "2026-12-09",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-12-09T06:29:49.871378",
-    "fno_low_breach_last_price": 134.0
+    "trigger_date": "2026-12-14",
+    "ref_high": 138.9,
+    "ref_low": 133.0,
+    "status": "Active"
   },
   "ARIHANT": {
     "trigger_date": "2026-11-10",
@@ -3338,9 +3332,9 @@
     "fno_high_breach_last_price": 9500.0
   },
   "ABANSENT": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 28.8,
-    "ref_low": 26.74,
+    "trigger_date": "2026-12-14",
+    "ref_high": 28.49,
+    "ref_low": 26.73,
     "status": "Active"
   },
   "KHADIM": {
@@ -3408,5 +3402,53 @@
     ],
     "fno_low_breach_last_alert": "2026-12-14T06:29:56.919484",
     "fno_low_breach_last_price": 299.0
+  },
+  "MAHESHWARI": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 75.0,
+    "ref_low": 69.61,
+    "status": "Active"
+  },
+  "SHAHINVEST": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 137.45,
+    "ref_low": 131.02,
+    "status": "Active"
+  },
+  "STYL": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 270.5,
+    "ref_low": 260.6,
+    "status": "Active"
+  },
+  "NFL": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 65.79,
+    "ref_low": 62.0,
+    "status": "Active"
+  },
+  "RCF": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 105.29,
+    "ref_low": 99.01,
+    "status": "Active"
+  },
+  "BBTCL": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 216.5,
+    "ref_low": 193.1,
+    "status": "Active"
+  },
+  "ADL": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 77.0,
+    "ref_low": 67.27,
+    "status": "Active"
+  },
+  "SAYAJIIND": {
+    "trigger_date": "2026-12-14",
+    "ref_high": 103.0,
+    "ref_low": 96.1,
+    "status": "Active"
   }
 }
