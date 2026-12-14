@@ -3353,7 +3353,13 @@
     "trigger_date": "2026-12-11",
     "ref_high": 10.76,
     "ref_low": 10.34,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-14T09:29:59.788283",
+    "fno_low_breach_last_price": 10.319999694824219
   },
   "SHIVAUM": {
     "trigger_date": "2026-12-11",
