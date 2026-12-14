@@ -31575,7 +31575,12 @@
       "rsi_ema_200": 47.8814,
       "ag": 1.133923,
       "al": 1.301071,
-      "last_close": 122.0
+      "last_close": 122.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T05:03:26.808713",
+      "rsi_bounce_last_price": 125.31999969482422
     },
     "TARIL": {
       "mcap_cr": 8676.293065356629,
@@ -33043,7 +33048,12 @@
       "ag": 0.182777,
       "al": 0.200991,
       "last_close": 17.71,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T05:03:29.302885",
+      "rsi_bounce_last_price": 17.729999542236328
     },
     "BALAJITELE": {
       "mcap_cr": 1220.0,
@@ -38539,9 +38549,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-14",
-    "sent": {},
+    "sent": {
+      "RENUKA": {
+        "price": 20.64,
+        "at": "10:33"
+      }
+    },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-14",

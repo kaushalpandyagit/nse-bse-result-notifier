@@ -1913,7 +1913,13 @@
     "price_change_pct": 2.45,
     "deliv_pct": 88.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T05:01:30.742521",
+    "em_low_breach_last_price": 312.3999938964844
   },
   "ITBETA": {
     "trigger_date": "2026-12-11",
