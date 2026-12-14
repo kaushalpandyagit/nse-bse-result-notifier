@@ -26917,7 +26917,12 @@
       "rsi_ema_200": 52.3504,
       "ag": 9.716823,
       "al": 13.011307,
-      "last_close": 1250.5
+      "last_close": 1250.5,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T09:03:08.513627",
+      "rsi_bounce_last_price": 1282.0
     },
     "CENTRALBK": {
       "mcap_cr": 32503.581836820576,
@@ -30601,7 +30606,12 @@
       "rsi_ema_200": 52.2069,
       "ag": 3.281325,
       "al": 4.888588,
-      "last_close": 310.8
+      "last_close": 310.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T09:03:10.938928",
+      "rsi_bounce_last_price": 313.5
     },
     "REFEX": {
       "mcap_cr": 2781.178718685623,
@@ -32888,7 +32898,12 @@
       "ag": 0.471406,
       "al": 0.866374,
       "last_close": 81.81,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T09:03:12.485445",
+      "rsi_bounce_last_price": 82.1500015258789
     },
     "ARIS": {
       "mcap_cr": 1680.0,
@@ -33773,7 +33788,12 @@
       "ag": 4.173898,
       "al": 5.435703,
       "last_close": 769.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T09:03:14.541504",
+      "rsi_bounce_last_price": 789.0
     },
     "EMAMIPAP": {
       "mcap_cr": 676.0,
@@ -34768,7 +34788,12 @@
       "ag": 0.758961,
       "al": 1.204172,
       "last_close": 100.38,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T09:03:16.066022",
+      "rsi_bounce_last_price": 102.22000122070312
     },
     "JSWHL": {
       "mcap_cr": 12289.0,
