@@ -35044,7 +35044,12 @@
       "ag": 2.573921,
       "al": 2.452625,
       "last_close": 193.51,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T06:17:35.333321",
+      "rsi_bounce_last_price": 195.0500030517578
     },
     "KROSS": {
       "mcap_cr": 1779.0,
