@@ -35478,7 +35478,12 @@
       "ag": 2.449609,
       "al": 3.33967,
       "last_close": 421.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T08:02:46.756765",
+      "rsi_bounce_last_price": 434.0
     },
     "MOLDTECH": {
       "mcap_cr": 514.0,
@@ -38612,7 +38617,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-14",
