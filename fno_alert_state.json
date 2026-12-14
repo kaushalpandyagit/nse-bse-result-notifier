@@ -1883,7 +1883,13 @@
     "trigger_date": "2026-12-03",
     "ref_high": 17.43,
     "ref_low": 15.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-14T08:46:06.076815",
+    "fno_low_breach_last_price": 14.960000038146973
   },
   "KKCL": {
     "trigger_date": "2026-11-19",
