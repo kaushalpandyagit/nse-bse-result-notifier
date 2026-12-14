@@ -8605,10 +8605,13 @@
       "rs_rank": 90.7,
       "session_date": "2026-12-14",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "zanger_last_alert": "2026-12-14T04:16:53.548319",
-      "zanger_last_price": 910.9000244140625
+      "zanger_last_price": 910.9000244140625,
+      "vol_breakout_last_alert": "2026-12-14T07:01:43.591858",
+      "vol_breakout_last_price": 936.4500122070312
     },
     "GOKULAGRO": {
       "sma50": 210.6197994995117,
@@ -32214,7 +32217,12 @@
       "rsi_ema_200": 50.0627,
       "ag": 53.303034,
       "al": 63.26317,
-      "last_close": 9603.0
+      "last_close": 9603.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T07:02:30.438197",
+      "rsi_bounce_last_price": 9635.0
     },
     "VTL": {
       "mcap_cr": 15518.421418974609,
