@@ -28824,7 +28824,12 @@
       "rsi_ema_200": 49.8225,
       "ag": 2.361244,
       "al": 2.969881,
-      "last_close": 352.4
+      "last_close": 352.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T05:31:26.315179",
+      "rsi_bounce_last_price": 356.45001220703125
     },
     "JKTYRE": {
       "mcap_cr": 11151.037933564094,
@@ -33441,7 +33446,12 @@
       "ag": 1.269124,
       "al": 1.257766,
       "last_close": 227.47,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T05:31:28.934493",
+      "rsi_bounce_last_price": 229.19000244140625
     },
     "CYIENTDLM": {
       "mcap_cr": 6835.0,
@@ -34214,7 +34224,12 @@
       "ag": 2.306988,
       "al": 3.050073,
       "last_close": 315.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T05:31:30.297969",
+      "rsi_bounce_last_price": 325.0
     },
     "GUJTHEM": {
       "mcap_cr": 4441.0,
@@ -34692,7 +34707,12 @@
       "ag": 2.334884,
       "al": 2.37674,
       "last_close": 1105.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T05:31:31.755436",
+      "rsi_bounce_last_price": 1109.800048828125
     },
     "JINDALPOLY": {
       "mcap_cr": 2739.0,
@@ -38556,7 +38576,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "11:01"
   },
   "gapup_try": {
     "date": "2026-12-14",
