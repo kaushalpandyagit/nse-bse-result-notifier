@@ -371,7 +371,7 @@
     "trigger_date": "2026-12-02",
     "ref_high": 59.0,
     "ref_low": 53.0,
-    "status": "Active"
+    "status": "Expired"
   },
   "ONESOURCE": {
     "trigger_date": "2026-12-07",
@@ -1007,7 +1007,13 @@
     "trigger_date": "2026-12-11",
     "ref_high": 40.3,
     "ref_low": 37.4,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-14T04:02:19.665071",
+    "fno_low_breach_last_price": 37.209999084472656
   },
   "JSWCEMENT": {
     "trigger_date": "2026-11-06",
@@ -2729,7 +2735,7 @@
     "trigger_date": "2026-12-02",
     "ref_high": 1236.0,
     "ref_low": 1090.5,
-    "status": "Active"
+    "status": "Expired"
   },
   "BOHRAIND": {
     "trigger_date": "2026-12-02",

@@ -1723,7 +1723,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 80.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T04:02:35.401511",
+    "em_low_breach_last_price": 13.5
   },
   "DICIND": {
     "trigger_date": "2026-12-10",
@@ -1801,7 +1807,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 66.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T04:02:36.793326",
+    "em_low_breach_last_price": 569.0499877929688
   },
   "AUSOMENT": {
     "trigger_date": "2026-12-11",
