@@ -1793,7 +1793,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 73.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T06:29:58.760936",
+    "em_low_breach_last_price": 3.930000066757202
   },
   "MADHUCON": {
     "trigger_date": "2026-12-10",
