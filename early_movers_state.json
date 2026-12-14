@@ -1555,7 +1555,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 77.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T04:16:20.360456",
+    "em_low_breach_last_price": 16.700000762939453
   },
   "HONDAPOWER": {
     "trigger_date": "2026-12-08",
@@ -1833,7 +1839,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 88.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T04:16:22.271078",
+    "em_low_breach_last_price": 135.41000366210938
   },
   "CONTROLPR": {
     "trigger_date": "2026-12-11",

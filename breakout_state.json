@@ -74,10 +74,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-11T07:01:17.734231",
-    "custom_last_price": 111.0,
+    "custom_last_alert": "2026-12-14T04:16:01.950119",
+    "custom_last_price": 113.0,
     "session_date": "2026-12-14",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_GPIL_news": {
     "alerted": false,
@@ -98,10 +100,12 @@
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-03T03:45:53.946294",
-    "custom_last_price": 2744.5,
+    "custom_last_alert": "2026-12-14T04:16:03.278789",
+    "custom_last_price": 2679.39990234375,
     "session_date": "2026-12-14",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
@@ -264,12 +268,11 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-11T07:04:13.423408",
-    "spread_last_price": 6.8181818181818175,
-    "session_date": "2026-12-11",
+    "spread_last_alert": "2026-12-14T04:18:12.636681",
+    "spread_last_price": 3.645147123407998,
+    "session_date": "2026-12-14",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -289,12 +292,11 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-11T07:48:47.294880",
-    "spread_last_price": 3.21300417166193,
-    "session_date": "2026-12-11",
+    "spread_last_alert": "2026-12-14T04:18:20.058789",
+    "spread_last_price": 16.818181818181817,
+    "session_date": "2026-12-14",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALAMINES": {
@@ -412,9 +414,9 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-12-10T05:31:12.674443",
-    "spread_last_price": 3.13952313161893,
-    "session_date": "2026-12-10",
+    "spread_last_alert": "2026-12-14T04:18:19.143153",
+    "spread_last_price": 2.6547686632434706,
+    "session_date": "2026-12-14",
     "alert_slots": [
       "H1"
     ]
@@ -2142,6 +2144,42 @@
     "day_low": 1342.0999755859375,
     "baseline_rsi": 34.31716612834022,
     "mcap_cr": 1907.1436164658203,
+    "exchange": "NSE"
+  },
+  "EASEMYTRIP": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:33:50",
+    "day_high": 5.849999904632568,
+    "day_low": 5.78000020980835,
+    "baseline_rsi": 42.22719798079304,
+    "mcap_cr": 2315.082710764639,
+    "exchange": "NSE"
+  },
+  "GUJAPOLLO": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:40:27",
+    "day_high": 315.0,
+    "day_low": 315.0,
+    "baseline_rsi": 42.59319794932731,
+    "mcap_cr": 408.555,
+    "exchange": "NSE"
+  },
+  "SHAHINVEST": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:43:23",
+    "day_high": 133.02000427246094,
+    "day_low": 131.02000427246094,
+    "baseline_rsi": 35.70551568409175,
+    "mcap_cr": 279.22224,
+    "exchange": "NSE"
+  },
+  "VIKRAMSOLR": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T09:38:47",
+    "day_high": 163.25,
+    "day_low": 157.2100067138672,
+    "baseline_rsi": 65.62050337773562,
+    "mcap_cr": 5899.6805502099105,
     "exchange": "NSE"
   }
 }
