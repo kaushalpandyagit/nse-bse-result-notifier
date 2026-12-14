@@ -3377,7 +3377,13 @@
     "trigger_date": "2026-12-11",
     "ref_high": 158.63,
     "ref_low": 155.8,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-14T09:46:10.608999",
+    "fno_low_breach_last_price": 155.75
   },
   "RAILTEL": {
     "trigger_date": "2026-12-11",

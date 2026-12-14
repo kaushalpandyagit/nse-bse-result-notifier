@@ -365,11 +365,12 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-12-14T06:04:00.297517",
-    "spread_last_price": 3.1818181818181817,
+    "spread_last_alert": "2026-12-14T09:47:22.607481",
+    "spread_last_price": 3.453568687643899,
     "session_date": "2026-12-14",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BASILIC_open_change_rs": {
@@ -2444,6 +2445,15 @@
     "day_low": 4.550000190734863,
     "baseline_rsi": 35.92387563862707,
     "mcap_cr": 66.30268659697266,
+    "exchange": "NSE"
+  },
+  "CORDELIA": {
+    "result_date": "2026-12-14T00:00:00",
+    "filed_at": "2026-12-14T15:00:47",
+    "day_high": 92.80000305175781,
+    "day_low": 89.44000244140625,
+    "baseline_rsi": 53.078995715302966,
+    "mcap_cr": 6609.621996830612,
     "exchange": "NSE"
   }
 }

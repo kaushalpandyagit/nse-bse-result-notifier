@@ -1883,7 +1883,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 70.9,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T09:46:13.505696",
+    "em_low_breach_last_price": 118.27999877929688
   },
   "KAMDHENU": {
     "trigger_date": "2026-12-11",
