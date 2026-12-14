@@ -35726,7 +35726,12 @@
       "ag": 1.365291,
       "al": 1.780535,
       "last_close": 178.13,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T07:47:11.015997",
+      "rsi_bounce_last_price": 178.3000030517578
     },
     "WEALTH": {
       "mcap_cr": 910.0,
@@ -38607,7 +38612,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:48"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-12-14",
