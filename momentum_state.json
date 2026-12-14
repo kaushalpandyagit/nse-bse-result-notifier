@@ -20084,7 +20084,11 @@
       "rsi_al": 1.807198,
       "rs_rank": 94.8,
       "session_date": "2026-12-14",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-14T09:17:01.900013",
+      "rsi_trendline_last_price": 324.6499938964844
     },
     "SHAILY": {
       "sma50": 3153.94001953125,
@@ -20416,7 +20420,11 @@
       "rsi_al": 9.902001,
       "rs_rank": 95.9,
       "session_date": "2026-12-14",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-14T09:17:03.840054",
+      "rsi_trendline_last_price": 949.3499755859375
     },
     "SHREEJISPG": {
       "sma50": 862.7419995117187,
@@ -28068,7 +28076,12 @@
       "rsi_ema_200": 53.2186,
       "ag": 5.186512,
       "al": 5.196023,
-      "last_close": 826.65
+      "last_close": 826.65,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T09:17:26.281510",
+      "rsi_bounce_last_price": 829.9000244140625
     },
     "GRAPHITE": {
       "mcap_cr": 15859.61384295,
@@ -33283,7 +33296,12 @@
       "ag": 3.638027,
       "al": 3.16626,
       "last_close": 317.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T09:17:28.028530",
+      "rsi_bounce_last_price": 320.45001220703125
     },
     "BOSCH-HCIL": {
       "mcap_cr": 4704.0,
@@ -37480,7 +37498,9 @@
     "ALLTIME": "2026-12-10",
     "PSB": "2026-12-10",
     "RAYMONDLSL": "2026-12-11",
-    "CRAMC": "2026-12-11"
+    "CRAMC": "2026-12-11",
+    "SPIC": "2026-12-14",
+    "RENUKA": "2026-12-14"
   },
   "early_universe": {
     "ABFRL": {
@@ -37516,7 +37536,8 @@
     "TEAMLEASE": "2026-12-01",
     "JSLL": "2026-12-03",
     "NEWGEN": "2026-12-07",
-    "KEC": "2026-12-10"
+    "KEC": "2026-12-10",
+    "PNCINFRA": "2026-12-14"
   },
   "tight_universe": {
     "ABCAPITAL": {
@@ -38569,29 +38590,31 @@
     "ETERNAL": "2026-12-09",
     "MOTILALOFS": "2026-12-09",
     "NAUKRI": "2026-12-09",
-    "BANCOINDIA": "2026-12-11"
+    "BANCOINDIA": "2026-12-11",
+    "SUNPHARMA": "2026-12-14",
+    "MINDACORP": "2026-12-14"
   },
   "tight_scan": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "at": "14:47",
-    "set_up": 112,
+    "set_up": 113,
     "priced": 102,
+    "src": "yahoo",
+    "hits": 2
+  },
+  "early_scan": {
+    "date": "2026-12-14",
+    "at": "14:47",
+    "set_up": 2,
+    "priced": 2,
     "src": "yahoo",
     "hits": 1
   },
-  "early_scan": {
-    "date": "2026-12-11",
-    "at": "14:47",
-    "set_up": 4,
-    "priced": 2,
-    "src": "yahoo",
-    "hits": 0
-  },
   "rev_scan": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "at": "14:47",
-    "set_up": 88,
-    "priced": 61,
+    "set_up": 87,
+    "priced": 59,
     "src": "yahoo",
     "hits": 2
   },
@@ -38651,7 +38674,7 @@
         "at": "11:33"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
