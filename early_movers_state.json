@@ -1655,7 +1655,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 89.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-14",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-14T04:46:10.907133",
+    "em_low_breach_last_price": 698.0
   },
   "NIMBSPROJ": {
     "trigger_date": "2026-12-09",

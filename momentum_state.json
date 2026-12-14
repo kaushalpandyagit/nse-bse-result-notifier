@@ -33024,7 +33024,12 @@
       "ag": 2.268672,
       "al": 2.054443,
       "last_close": 341.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:47:17.828313",
+      "rsi_bounce_last_price": 345.45001220703125
     },
     "BAJAJHIND": {
       "mcap_cr": 4145.0,
@@ -33739,7 +33744,12 @@
       "ag": 0.580761,
       "al": 0.688902,
       "last_close": 111.02,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:47:19.475880",
+      "rsi_bounce_last_price": 111.9000015258789
     },
     "EMKAY": {
       "mcap_cr": 730.0,
@@ -34100,7 +34110,12 @@
       "ag": 4.125223,
       "al": 5.257993,
       "last_close": 527.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:47:20.638745",
+      "rsi_bounce_last_price": 530.4000244140625
     },
     "GODIGIT": {
       "mcap_cr": 22434.0,
@@ -34479,7 +34494,12 @@
       "ag": 2.139914,
       "al": 1.81124,
       "last_close": 237.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:47:21.908203",
+      "rsi_bounce_last_price": 239.27999877929688
     },
     "INDORAMA": {
       "mcap_cr": 2174.0,
@@ -34535,7 +34555,12 @@
       "ag": 1.37507,
       "al": 1.917294,
       "last_close": 173.32,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T04:47:23.127686",
+      "rsi_bounce_last_price": 173.72000122070312
     },
     "IRISDOREME": {
       "mcap_cr": 1123.0,
@@ -38516,7 +38541,7 @@
     "date": "2026-12-14",
     "sent": {},
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-14",
