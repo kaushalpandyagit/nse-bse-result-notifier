@@ -34027,7 +34027,12 @@
       "ag": 2.13827,
       "al": 2.149257,
       "last_close": 358.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-14T05:47:31.561551",
+      "rsi_bounce_last_price": 363.8999938964844
     },
     "GFLLIMITED": {
       "mcap_cr": 679.0,
@@ -38573,10 +38578,14 @@
       "RENUKA": {
         "price": 20.64,
         "at": "10:33"
+      },
+      "SPIC": {
+        "price": 58.65,
+        "at": "11:17"
       }
     },
     "followup": false,
-    "last_check": "11:01"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-14",
