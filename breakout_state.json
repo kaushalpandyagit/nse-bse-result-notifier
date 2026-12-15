@@ -116,21 +116,23 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-15T04:02:07.177645",
-    "custom_last_price": 65.75,
+    "custom_last_alert": "2026-12-15T07:01:08.161812",
+    "custom_last_price": 63.04999923706055,
     "session_date": "2026-12-15",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-15T04:02:08.295430",
-    "custom_last_price": 180.25,
+    "custom_last_alert": "2026-12-15T07:01:09.507336",
+    "custom_last_price": 175.75,
     "session_date": "2026-12-15",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
@@ -216,11 +218,11 @@
     ]
   },
   "arb_ATLANTAELE": {
-    "spread_last_alert": "2026-11-17T03:51:48.253948",
-    "spread_last_price": 2.6702613341832433,
-    "session_date": "2026-11-17",
+    "spread_last_alert": "2026-12-15T07:03:03.260616",
+    "spread_last_price": 2.955038635661701,
+    "session_date": "2026-12-15",
     "alert_slots": [
-      "H1"
+      "H2"
     ]
   },
   "arb_ABFRL": {
@@ -483,11 +485,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-15T04:16:00.335720",
-    "custom_last_price": 154.0,
+    "custom_last_alert": "2026-12-15T07:01:13.372482",
+    "custom_last_price": 150.1999969482422,
     "session_date": "2026-12-15",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {
