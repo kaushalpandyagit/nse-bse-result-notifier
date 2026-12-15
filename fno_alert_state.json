@@ -3251,7 +3251,13 @@
     "trigger_date": "2026-12-11",
     "ref_high": 3848.0,
     "ref_low": 3725.3,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-15T03:46:21.710153",
+    "fno_high_breach_last_price": 3848.300048828125
   },
   "NIITMTS": {
     "trigger_date": "2026-12-10",
