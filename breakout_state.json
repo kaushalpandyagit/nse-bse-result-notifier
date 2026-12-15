@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-15T04:02:01.610454",
-    "custom_last_price": 93.44999694824219,
+    "custom_last_alert": "2026-12-15T07:45:53.671963",
+    "custom_last_price": 94.4000015258789,
     "session_date": "2026-12-15",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -522,11 +523,12 @@
     ]
   },
   "arb_GFLLIMITED": {
-    "spread_last_alert": "2026-12-15T05:31:35.861597",
-    "spread_last_price": 2.6552551939551106,
+    "spread_last_alert": "2026-12-15T07:47:41.685882",
+    "spread_last_price": 2.5751702783999018,
     "session_date": "2026-12-15",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_JINDALPHOT": {

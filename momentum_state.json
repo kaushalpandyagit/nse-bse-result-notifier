@@ -27217,7 +27217,12 @@
       "rsi_ema_200": 46.8571,
       "ag": 1.628969,
       "al": 2.72223,
-      "last_close": 286.35
+      "last_close": 286.35,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T07:47:31.608592",
+      "rsi_bounce_last_price": 288.0
     },
     "CUB": {
       "mcap_cr": 20694.57253543617,
@@ -28488,7 +28493,12 @@
       "rsi_ema_200": 48.3527,
       "ag": 11.286524,
       "al": 15.758682,
-      "last_close": 1569.8
+      "last_close": 1569.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T07:47:33.092091",
+      "rsi_bounce_last_price": 1582.5
     },
     "IMFA": {
       "mcap_cr": 5153.426566313891,
@@ -33228,7 +33238,12 @@
       "ag": 10.635991,
       "al": 15.583086,
       "last_close": 1654.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T07:47:36.001472",
+      "rsi_bounce_last_price": 1671.9000244140625
     },
     "CANTABIL": {
       "mcap_cr": 2182.0,
@@ -38879,7 +38894,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:48"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-12-15",
