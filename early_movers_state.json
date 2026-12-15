@@ -1363,7 +1363,7 @@
     "price_change_pct": -2.5,
     "deliv_pct": 71.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Expired"
   },
   "SIMPLEXINF": {
     "trigger_date": "2026-12-07",
@@ -1995,7 +1995,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 62.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-15T03:46:37.024815",
+    "em_low_breach_last_price": 176.9499969482422
   },
   "ELDEHSG": {
     "trigger_date": "2026-12-14",
@@ -2015,7 +2021,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 100.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-15T03:46:38.509548",
+    "em_high_breach_last_price": 804.5999755859375
   },
   "DSFCL": {
     "trigger_date": "2026-12-14",
