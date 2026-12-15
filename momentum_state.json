@@ -27573,7 +27573,12 @@
       "rsi_ema_200": 48.7061,
       "ag": 2.211208,
       "al": 2.418684,
-      "last_close": 406.25
+      "last_close": 406.25,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T08:02:21.595580",
+      "rsi_bounce_last_price": 412.45001220703125
     },
     "EMBASSY": {
       "mcap_cr": 35064.485341056,
@@ -33514,7 +33519,12 @@
       "ag": 3.211536,
       "al": 5.112947,
       "last_close": 614.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T08:02:24.379207",
+      "rsi_bounce_last_price": 617.0499877929688
     },
     "DENTALKART": {
       "mcap_cr": 820.0,
@@ -35519,7 +35529,12 @@
       "ag": 11.10441,
       "al": 15.875059,
       "last_close": 1924.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T08:02:26.441911",
+      "rsi_bounce_last_price": 1939.9000244140625
     },
     "UTTAMSUGAR": {
       "mcap_cr": 1515.0,
@@ -38894,7 +38909,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-15",
