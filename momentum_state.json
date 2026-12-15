@@ -29522,7 +29522,12 @@
       "rsi_ema_200": 49.49,
       "ag": 3.574411,
       "al": 3.629839,
-      "last_close": 483.15
+      "last_close": 483.15,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T09:18:04.647322",
+      "rsi_bounce_last_price": 484.6499938964844
     },
     "MAPMYINDIA": {
       "mcap_cr": 4050.496040966876,
@@ -37624,7 +37629,12 @@
     "RAYMONDLSL": "2026-12-11",
     "CRAMC": "2026-12-11",
     "SPIC": "2026-12-14",
-    "RENUKA": "2026-12-14"
+    "RENUKA": "2026-12-14",
+    "IXIGO": "2026-12-15",
+    "LAOPALA": "2026-12-15",
+    "PRECAM": "2026-12-15",
+    "HUDCO": "2026-12-15",
+    "SJVN": "2026-12-15"
   },
   "early_universe": {
     "GGBL": {
@@ -38846,15 +38856,19 @@
     "NAUKRI": "2026-12-09",
     "BANCOINDIA": "2026-12-11",
     "SUNPHARMA": "2026-12-14",
-    "MINDACORP": "2026-12-14"
+    "MINDACORP": "2026-12-14",
+    "LT": "2026-12-15",
+    "GRANULES": "2026-12-15",
+    "SHRIPISTON": "2026-12-15",
+    "KAMDHENU": "2026-12-15"
   },
   "tight_scan": {
-    "date": "2026-12-14",
-    "at": "14:47",
-    "set_up": 113,
-    "priced": 102,
+    "date": "2026-12-15",
+    "at": "14:48",
+    "set_up": 127,
+    "priced": 111,
     "src": "yahoo",
-    "hits": 2
+    "hits": 4
   },
   "early_scan": {
     "date": "2026-12-14",
@@ -38865,12 +38879,12 @@
     "hits": 1
   },
   "rev_scan": {
-    "date": "2026-12-14",
-    "at": "14:47",
-    "set_up": 87,
-    "priced": 59,
+    "date": "2026-12-15",
+    "at": "14:48",
+    "set_up": 107,
+    "priced": 77,
     "src": "yahoo",
-    "hits": 2
+    "hits": 5
   },
   "last_sector_report_date": "2026-12-15",
   "ipo_watch": {
@@ -38932,7 +38946,7 @@
         "at": "12:17"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
