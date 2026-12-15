@@ -1991,7 +1991,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 74.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-15T05:16:16.603638",
+    "em_low_breach_last_price": 197.6199951171875
   },
   "HFCL": {
     "trigger_date": "2026-12-14",
