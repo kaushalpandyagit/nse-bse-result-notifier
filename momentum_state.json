@@ -29343,7 +29343,12 @@
       "rsi_ema_200": 51.6116,
       "ag": 0.541603,
       "al": 0.865361,
-      "last_close": 78.76
+      "last_close": 78.76,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T05:31:19.111197",
+      "rsi_bounce_last_price": 80.12000274658203
     },
     "LLOYDSENT": {
       "mcap_cr": 8715.88032958246,
@@ -35208,7 +35213,12 @@
       "ag": 3.890075,
       "al": 3.620168,
       "last_close": 445.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T05:31:23.172320",
+      "rsi_bounce_last_price": 450.0
     },
     "SJLOGISTIC": {
       "mcap_cr": 541.0,
@@ -38785,9 +38795,22 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-15",
-    "sent": {},
+    "sent": {
+      "IXIGO": {
+        "price": 162.39,
+        "at": "11:01"
+      },
+      "HUDCO": {
+        "price": 153.1,
+        "at": "11:01"
+      },
+      "SJVN": {
+        "price": 56.23,
+        "at": "11:01"
+      }
+    },
     "followup": false,
-    "last_check": "10:34"
+    "last_check": "11:01"
   },
   "gapup_try": {
     "date": "2026-12-15",
