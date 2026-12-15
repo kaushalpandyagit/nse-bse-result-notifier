@@ -3425,7 +3425,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 75.0,
     "ref_low": 69.61,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-15T09:01:19.544639",
+    "fno_high_breach_last_price": 75.12999725341797
   },
   "SHAHINVEST": {
     "trigger_date": "2026-12-14",

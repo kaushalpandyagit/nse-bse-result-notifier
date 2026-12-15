@@ -19010,7 +19010,11 @@
       "rsi_al": 4.429909,
       "rs_rank": 94.8,
       "session_date": "2026-12-15",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "vol_breakout_last_alert": "2026-12-15T09:02:03.734172",
+      "vol_breakout_last_price": 911.5
     },
     "ROUTE": {
       "sma50": 435.6159997558594,
@@ -27838,7 +27842,12 @@
       "rsi_ema_200": 54.4155,
       "ag": 15.563328,
       "al": 16.520678,
-      "last_close": 1460.9
+      "last_close": 1460.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T09:02:26.209940",
+      "rsi_bounce_last_price": 1474.300048828125
     },
     "GAEL": {
       "mcap_cr": 6143.893350724823,
