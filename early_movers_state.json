@@ -1915,7 +1915,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 79.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-15T07:30:15.258169",
+    "em_low_breach_last_price": 69.43000030517578
   },
   "CHEMFAB": {
     "trigger_date": "2026-12-11",

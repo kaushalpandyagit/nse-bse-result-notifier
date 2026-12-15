@@ -33972,7 +33972,12 @@
       "ag": 2.13827,
       "al": 2.149257,
       "last_close": 358.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T07:32:27.654880",
+      "rsi_bounce_last_price": 359.0
     },
     "GFLLIMITED": {
       "mcap_cr": 679.0,
@@ -34542,7 +34547,12 @@
       "ag": 1.05171,
       "al": 1.931612,
       "last_close": 200.18,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T07:32:29.630547",
+      "rsi_bounce_last_price": 202.58999633789062
     },
     "JASH": {
       "mcap_cr": 3293.0,
