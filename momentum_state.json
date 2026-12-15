@@ -30281,7 +30281,12 @@
       "rsi_ema_200": 49.4589,
       "ag": 3.923719,
       "al": 4.218931,
-      "last_close": 578.65
+      "last_close": 578.65,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T09:31:10.687956",
+      "rsi_bounce_last_price": 578.25
     },
     "POLYMED": {
       "mcap_cr": 16258.378986,
