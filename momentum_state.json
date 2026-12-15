@@ -29034,7 +29034,12 @@
       "rsi_ema_200": 45.9831,
       "ag": 22.571925,
       "al": 39.96585,
-      "last_close": 2658.0
+      "last_close": 2658.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:31:02.215155",
+      "rsi_bounce_last_price": 2665.800048828125
     },
     "KEC": {
       "mcap_cr": 7940.745675048828,
@@ -30282,7 +30287,12 @@
       "rsi_ema_200": 50.803,
       "ag": 3.912187,
       "al": 4.959181,
-      "last_close": 385.8
+      "last_close": 385.8,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:31:03.769442",
+      "rsi_bounce_last_price": 393.6000061035156
     },
     "PREMIERENE": {
       "mcap_cr": 35873.90844150646,
@@ -32569,7 +32579,12 @@
       "ag": 7.016394,
       "al": 6.26675,
       "last_close": 535.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:31:05.319737",
+      "rsi_bounce_last_price": 535.5499877929688
     },
     "AIMTRON": {
       "mcap_cr": 4125.0,
@@ -35466,7 +35481,12 @@
       "ag": 7.868214,
       "al": 11.122874,
       "last_close": 1012.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:31:07.952620",
+      "rsi_bounce_last_price": 1022.5
     },
     "ZIMLAB": {
       "mcap_cr": 831.0,
