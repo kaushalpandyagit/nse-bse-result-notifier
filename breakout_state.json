@@ -261,12 +261,11 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-14T08:03:14.566052",
-    "spread_last_price": 3.3465117805088984,
-    "session_date": "2026-12-14",
+    "spread_last_alert": "2026-12-15T04:17:37.886443",
+    "spread_last_price": 2.9863855950812526,
+    "session_date": "2026-12-15",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -481,10 +480,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-14T07:01:09.602104",
-    "custom_last_price": 149.0,
+    "custom_last_alert": "2026-12-15T04:16:00.335720",
+    "custom_last_price": 154.0,
     "session_date": "2026-12-15",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "arb_AETHER": {
     "spread_last_alert": "2026-12-02T04:17:50.721325",

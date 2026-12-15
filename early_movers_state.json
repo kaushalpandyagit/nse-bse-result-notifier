@@ -2017,7 +2017,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 93.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-15T04:16:14.744338",
+    "em_high_breach_last_price": 795.0
   },
   "ASSAMENT": {
     "trigger_date": "2026-12-14",
