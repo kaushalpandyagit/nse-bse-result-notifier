@@ -33371,7 +33371,12 @@
       "ag": 1.690127,
       "al": 2.635844,
       "last_close": 334.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T06:03:41.787659",
+      "rsi_bounce_last_price": 346.29998779296875
     },
     "CSLFINANCE": {
       "mcap_cr": 519.0,
@@ -34339,7 +34344,12 @@
       "ag": 0.19399,
       "al": 0.315775,
       "last_close": 27.42,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T06:03:43.353283",
+      "rsi_bounce_last_price": 27.670000076293945
     },
     "IGPL": {
       "mcap_cr": 1631.0,
@@ -34975,7 +34985,12 @@
       "ag": 2.370052,
       "al": 3.028233,
       "last_close": 272.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T06:03:45.014380",
+      "rsi_bounce_last_price": 276.95001220703125
     },
     "MENONBE": {
       "mcap_cr": 1885.0,
@@ -38815,7 +38830,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:33"
   },
   "gapup_try": {
     "date": "2026-12-15",
