@@ -92,10 +92,12 @@
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-14T04:16:03.278789",
-    "custom_last_price": 2679.39990234375,
+    "custom_last_alert": "2026-12-15T05:01:22.807099",
+    "custom_last_price": 2650.300048828125,
     "session_date": "2026-12-15",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,

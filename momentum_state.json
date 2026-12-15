@@ -29421,7 +29421,12 @@
       "rsi_ema_200": 48.1748,
       "ag": 1.288723,
       "al": 1.69987,
-      "last_close": 150.06
+      "last_close": 150.06,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T05:04:05.371926",
+      "rsi_bounce_last_price": 151.64999389648438
     },
     "M&MFIN": {
       "mcap_cr": 38020.1188233593,
@@ -38767,7 +38772,7 @@
     "date": "2026-12-15",
     "sent": {},
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:34"
   },
   "gapup_try": {
     "date": "2026-12-15",
