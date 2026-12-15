@@ -28753,7 +28753,12 @@
       "rsi_ema_200": 51.0061,
       "ag": 0.995797,
       "al": 1.440148,
-      "last_close": 123.02
+      "last_close": 123.02,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T07:18:12.311946",
+      "rsi_bounce_last_price": 123.88999938964844
     },
     "JAYNECOIND": {
       "mcap_cr": 9435.18975915291,
@@ -34827,7 +34832,12 @@
       "ag": 2.386027,
       "al": 5.088812,
       "last_close": 405.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T07:18:17.719650",
+      "rsi_bounce_last_price": 405.8999938964844
     },
     "LOKESHMACH": {
       "mcap_cr": 802.0,
@@ -38859,7 +38869,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:48"
   },
   "gapup_try": {
     "date": "2026-12-15",

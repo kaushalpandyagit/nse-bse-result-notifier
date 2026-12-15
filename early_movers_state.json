@@ -1565,7 +1565,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 63.6,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-15T07:16:28.381943",
+    "em_low_breach_last_price": 1864.699951171875
   },
   "COMPEAU": {
     "trigger_date": "2026-12-09",

@@ -3083,7 +3083,13 @@
     "trigger_date": "2026-12-08",
     "ref_high": 205.5,
     "ref_low": 194.51,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-15T07:16:13.670381",
+    "fno_high_breach_last_price": 207.32000732421875
   },
   "TRUALT": {
     "trigger_date": "2026-12-08",
@@ -3425,7 +3431,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 137.45,
     "ref_low": 131.02,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-15T07:16:21.335790",
+    "fno_high_breach_last_price": 137.60000610351562
   },
   "STYL": {
     "trigger_date": "2026-12-14",
@@ -3461,7 +3473,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 103.0,
     "ref_low": 96.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-15T07:16:26.252289",
+    "fno_low_breach_last_price": 95.6500015258789
   },
   "PML": {
     "trigger_date": "2026-12-14",
