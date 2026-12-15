@@ -35600,7 +35600,12 @@
       "ag": 2.597871,
       "al": 3.18284,
       "last_close": 483.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T08:32:06.408995",
+      "rsi_bounce_last_price": 487.3500061035156
     },
     "WSTCSTPAPR": {
       "mcap_cr": 4223.0,
