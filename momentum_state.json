@@ -29278,7 +29278,12 @@
       "rsi_ema_200": 53.3008,
       "ag": 2.007678,
       "al": 3.384235,
-      "last_close": 308.55
+      "last_close": 308.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T06:47:26.962158",
+      "rsi_bounce_last_price": 316.6000061035156
     },
     "LALPATHLAB": {
       "mcap_cr": 34087.5769709707,
@@ -29291,7 +29296,12 @@
       "rsi_ema_200": 54.9536,
       "ag": 10.41828,
       "al": 9.737761,
-      "last_close": 1999.5
+      "last_close": 1999.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T06:47:28.313554",
+      "rsi_bounce_last_price": 2025.0999755859375
     },
     "LATENTVIEW": {
       "mcap_cr": 4034.602608008072,
@@ -33189,7 +33199,12 @@
       "ag": 3.638027,
       "al": 3.16626,
       "last_close": 317.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T06:47:30.945281",
+      "rsi_bounce_last_price": 320.70001220703125
     },
     "BOSCH-HCIL": {
       "mcap_cr": 4704.0,
@@ -35032,7 +35047,12 @@
       "ag": 2.449609,
       "al": 3.33967,
       "last_close": 421.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T06:47:32.838128",
+      "rsi_bounce_last_price": 438.0
     },
     "MOL": {
       "mcap_cr": 1310.0,
@@ -38827,10 +38847,14 @@
       "SJVN": {
         "price": 56.23,
         "at": "11:01"
+      },
+      "ICICILIFE": {
+        "price": 468.0,
+        "at": "12:17"
       }
     },
     "followup": false,
-    "last_check": "11:48"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-15",
