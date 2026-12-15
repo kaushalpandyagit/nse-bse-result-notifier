@@ -26913,7 +26913,12 @@
       "rsi_ema_200": 52.3167,
       "ag": 11.587051,
       "al": 12.081928,
-      "last_close": 1286.4
+      "last_close": 1286.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:26.445993",
+      "rsi_bounce_last_price": 1288.300048828125
     },
     "CENTRALBK": {
       "mcap_cr": 31136.821763694225,
@@ -32495,7 +32500,12 @@
       "ag": 0.880538,
       "al": 1.394686,
       "last_close": 114.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:31.001214",
+      "rsi_bounce_last_price": 117.0
     },
     "ADVENTHTL": {
       "mcap_cr": 633.0,
@@ -32995,7 +33005,12 @@
       "ag": 0.494575,
       "al": 0.64782,
       "last_close": 103.09,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:32.854284",
+      "rsi_bounce_last_price": 104.0
     },
     "BGRENERGY": {
       "mcap_cr": 2090.0,
@@ -34523,7 +34538,12 @@
       "ag": 0.758961,
       "al": 1.204172,
       "last_close": 100.38,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:34.883639",
+      "rsi_bounce_last_price": 103.25
     },
     "JSWHL": {
       "mcap_cr": 12289.0,
@@ -34906,7 +34926,12 @@
       "ag": 5.61917,
       "al": 8.691632,
       "last_close": 650.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:36.546637",
+      "rsi_bounce_last_price": 671.0
     },
     "MAZDA": {
       "mcap_cr": 574.0,
@@ -35191,7 +35216,12 @@
       "ag": 2.905926,
       "al": 4.003174,
       "last_close": 415.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:38.595156",
+      "rsi_bounce_last_price": 425.29998779296875
     },
     "STERTOOLS": {
       "mcap_cr": 755.0,
@@ -35285,7 +35315,12 @@
       "ag": 0.454228,
       "al": 0.55306,
       "last_close": 81.94,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:40.010863",
+      "rsi_bounce_last_price": 81.94000244140625
     },
     "SAKAR": {
       "mcap_cr": 2245.0,
@@ -35355,7 +35390,12 @@
       "ag": 5.120543,
       "al": 5.807114,
       "last_close": 829.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T04:48:41.233358",
+      "rsi_bounce_last_price": 841.0
     },
     "THEJO": {
       "mcap_cr": 2165.0,
@@ -38727,7 +38767,7 @@
     "date": "2026-12-15",
     "sent": {},
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-12-15",
