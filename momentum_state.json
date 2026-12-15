@@ -26709,7 +26709,12 @@
       "rsi_ema_200": 48.7833,
       "ag": 5.263227,
       "al": 5.193994,
-      "last_close": 593.25
+      "last_close": 593.25,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T09:47:25.848222",
+      "rsi_bounce_last_price": 597.0
     },
     "BSOFT": {
       "mcap_cr": 7837.6692444,
@@ -31229,7 +31234,12 @@
       "rsi_ema_200": 57.0197,
       "ag": 12.443274,
       "al": 15.984139,
-      "last_close": 857.25
+      "last_close": 857.25,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T09:47:27.783695",
+      "rsi_bounce_last_price": 888.5
     },
     "SMLMAH": {
       "mcap_cr": 8157.0466368,
@@ -34152,7 +34162,12 @@
       "ag": 3.532037,
       "al": 4.200322,
       "last_close": 511.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T09:47:29.665165",
+      "rsi_bounce_last_price": 518.6500244140625
     },
     "GPTINFRA": {
       "mcap_cr": 1481.0,
@@ -34246,7 +34261,12 @@
       "ag": 6.556411,
       "al": 6.316047,
       "last_close": 1113.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T09:47:30.756927",
+      "rsi_bounce_last_price": 1115.0
     },
     "GVPIL": {
       "mcap_cr": 3879.0,

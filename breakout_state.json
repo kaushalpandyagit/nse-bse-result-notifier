@@ -366,11 +366,12 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-12-15T04:49:10.072357",
-    "spread_last_price": 2.5186744159326433,
+    "spread_last_alert": "2026-12-15T09:47:54.569004",
+    "spread_last_price": 3.206604893147833,
     "session_date": "2026-12-15",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BASILIC_open_change_rs": {
@@ -2599,6 +2600,24 @@
     "day_low": 1.0099999904632568,
     "baseline_rsi": 53.16075536379527,
     "mcap_cr": 50.23104122644963,
+    "exchange": "NSE"
+  },
+  "MONTEIL": {
+    "result_date": "2026-12-15T00:00:00",
+    "filed_at": "2026-12-15T15:03:04",
+    "day_high": 8.770000457763672,
+    "day_low": 8.319999694824219,
+    "baseline_rsi": 38.557970402785585,
+    "mcap_cr": 146.4805873407482,
+    "exchange": "NSE"
+  },
+  "ORIENTCABL": {
+    "result_date": "2026-12-15T00:00:00",
+    "filed_at": "2026-12-15T15:06:47",
+    "day_high": 347.0,
+    "day_low": 336.0,
+    "baseline_rsi": 35.170188751815985,
+    "mcap_cr": 3846.9988886093447,
     "exchange": "NSE"
   }
 }
