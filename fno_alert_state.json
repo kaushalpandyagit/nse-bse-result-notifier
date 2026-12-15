@@ -3389,7 +3389,13 @@
     "trigger_date": "2026-12-11",
     "ref_high": 253.29,
     "ref_low": 238.55,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-15",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-15T05:46:09.751991",
+    "fno_low_breach_last_price": 238.50999450683594
   },
   "RALLIS": {
     "trigger_date": "2026-12-11",

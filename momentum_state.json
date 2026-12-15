@@ -32562,7 +32562,12 @@
       "ag": 0.11489,
       "al": 0.130599,
       "last_close": 201.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-15T05:47:47.671906",
+      "rsi_bounce_last_price": 201.0399932861328
     },
     "AGARWALEYE": {
       "mcap_cr": 18291.0,
@@ -38810,7 +38815,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:01"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-15",
