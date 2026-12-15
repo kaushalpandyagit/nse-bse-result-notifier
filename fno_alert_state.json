@@ -608,12 +608,10 @@
     "fno_low_breach_last_price": 291.75
   },
   "FINKURVE": {
-    "trigger_date": "2026-11-02",
-    "ref_high": 64.19,
-    "ref_low": 62.0,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-11-03T03:53:06.157479",
-    "fno_high_breach_last_price": 62.529998779296875
+    "trigger_date": "2026-12-15",
+    "ref_high": 59.0,
+    "ref_low": 55.2,
+    "status": "Active"
   },
   "SPORTKING": {
     "trigger_date": "2026-11-02",
@@ -734,16 +732,10 @@
     "fno_high_breach_last_price": 798.1500244140625
   },
   "CENTURYPLY": {
-    "trigger_date": "2026-11-04",
-    "ref_high": 689.95,
-    "ref_low": 648.05,
-    "status": "Breached Low",
-    "session_date": "2026-11-05",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-05T04:30:06.301111",
-    "fno_low_breach_last_price": 647.7999877929688
+    "trigger_date": "2026-12-15",
+    "ref_high": 628.3,
+    "ref_low": 614.95,
+    "status": "Active"
   },
   "SHK": {
     "trigger_date": "2026-11-03",
@@ -3368,16 +3360,10 @@
     "fno_low_breach_last_price": 10.319999694824219
   },
   "SHIVAUM": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 552.9,
+    "trigger_date": "2026-12-15",
+    "ref_high": 554.0,
     "ref_low": 545.0,
-    "status": "Breached High",
-    "session_date": "2026-12-14",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-12-14T05:30:02.516095",
-    "fno_high_breach_last_price": 553.9000244140625
+    "status": "Active"
   },
   "SAIL": {
     "trigger_date": "2026-12-11",
@@ -3498,5 +3484,47 @@
     ],
     "fno_high_breach_last_alert": "2026-12-15T04:02:29.711097",
     "fno_high_breach_last_price": 498.79998779296875
+  },
+  "SHARDUL": {
+    "trigger_date": "2026-12-15",
+    "ref_high": 47.0,
+    "ref_low": 44.0,
+    "status": "Active"
+  },
+  "BANARBEADS": {
+    "trigger_date": "2026-12-15",
+    "ref_high": 119.4,
+    "ref_low": 103.02,
+    "status": "Active"
+  },
+  "TFL": {
+    "trigger_date": "2026-12-15",
+    "ref_high": 12.08,
+    "ref_low": 10.68,
+    "status": "Active"
+  },
+  "HBESD": {
+    "trigger_date": "2026-12-15",
+    "ref_high": 80.0,
+    "ref_low": 75.52,
+    "status": "Active"
+  },
+  "CANHLIFE": {
+    "trigger_date": "2026-12-15",
+    "ref_high": 136.49,
+    "ref_low": 126.95,
+    "status": "Active"
+  },
+  "CPEDU": {
+    "trigger_date": "2026-12-15",
+    "ref_high": 181.0,
+    "ref_low": 172.0,
+    "status": "Active"
+  },
+  "BIMETAL": {
+    "trigger_date": "2026-12-15",
+    "ref_high": 643.95,
+    "ref_low": 570.0,
+    "status": "Active"
   }
 }
