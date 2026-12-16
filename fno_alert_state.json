@@ -1,11 +1,9 @@
 {
   "MAHAPEXLTD": {
-    "trigger_date": "2026-10-22",
-    "ref_high": 49.45,
-    "ref_low": 46.11,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-10-23T03:48:45.804165",
-    "fno_high_breach_last_price": 48.560001373291016
+    "trigger_date": "2026-12-16",
+    "ref_high": 50.9,
+    "ref_low": 46.0,
+    "status": "Active"
   },
   "GRWRHITECH": {
     "trigger_date": "2026-10-22",
@@ -180,12 +178,10 @@
     "fno_high_breach_last_price": 164.66000366210938
   },
   "CRISIL": {
-    "trigger_date": "2026-10-26",
-    "ref_high": 4827.6,
-    "ref_low": 4402.5,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-10-27T06:47:32.495698",
-    "fno_high_breach_last_price": 4802.0
+    "trigger_date": "2026-12-16",
+    "ref_high": 3973.8,
+    "ref_low": 3815.2,
+    "status": "Active"
   },
   "AVANTEL": {
     "trigger_date": "2026-10-26",
@@ -1146,16 +1142,10 @@
     "fno_low_breach_last_price": 761.0
   },
   "HEALTHX": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 280.0,
-    "ref_low": 272.65,
-    "status": "Breached High",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-11-23T04:01:21.238659",
-    "fno_high_breach_last_price": 282.1000061035156
+    "trigger_date": "2026-12-16",
+    "ref_high": 307.0,
+    "ref_low": 266.15,
+    "status": "Active"
   },
   "IPRINGLTD": {
     "trigger_date": "2026-11-12",
@@ -3591,6 +3581,48 @@
     "trigger_date": "2026-12-15",
     "ref_high": 643.95,
     "ref_low": 570.0,
+    "status": "Active"
+  },
+  "ADVANIHOTR": {
+    "trigger_date": "2026-12-16",
+    "ref_high": 48.88,
+    "ref_low": 46.5,
+    "status": "Active"
+  },
+  "KJMCFIN": {
+    "trigger_date": "2026-12-16",
+    "ref_high": 75.26,
+    "ref_low": 66.18,
+    "status": "Active"
+  },
+  "BHAGCHEM": {
+    "trigger_date": "2026-12-16",
+    "ref_high": 183.95,
+    "ref_low": 172.35,
+    "status": "Active"
+  },
+  "HBPOR": {
+    "trigger_date": "2026-12-16",
+    "ref_high": 66.0,
+    "ref_low": 55.55,
+    "status": "Active"
+  },
+  "LAGNAM": {
+    "trigger_date": "2026-12-16",
+    "ref_high": 89.0,
+    "ref_low": 84.6,
+    "status": "Active"
+  },
+  "SIEL": {
+    "trigger_date": "2026-12-16",
+    "ref_high": 27.0,
+    "ref_low": 24.5,
+    "status": "Active"
+  },
+  "MARATHON": {
+    "trigger_date": "2026-12-16",
+    "ref_high": 432.15,
+    "ref_low": 425.0,
     "status": "Active"
   }
 }
