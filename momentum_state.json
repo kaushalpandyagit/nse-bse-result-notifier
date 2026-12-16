@@ -26079,7 +26079,12 @@
       "rsi_ema_200": 53.9785,
       "ag": 3.071023,
       "al": 3.358945,
-      "last_close": 406.45
+      "last_close": 406.45,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:03:02.388197",
+      "rsi_bounce_last_price": 406.5
     },
     "ACUTAAS": {
       "mcap_cr": 34354.76181268535,
@@ -32692,7 +32697,12 @@
       "ag": 0.776983,
       "al": 0.743415,
       "last_close": 118.73,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:03:06.033695",
+      "rsi_bounce_last_price": 119.19000244140625
     },
     "AEROENTER": {
       "mcap_cr": 1448.0,
@@ -32898,7 +32908,12 @@
       "ag": 0.332069,
       "al": 0.497895,
       "last_close": 60.52,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:03:07.356707",
+      "rsi_bounce_last_price": 60.77000045776367
     },
     "ANUHPHR": {
       "mcap_cr": 808.0,
