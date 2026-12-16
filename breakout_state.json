@@ -485,11 +485,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T06:16:07.078666",
-    "custom_last_price": 151.8000030517578,
+    "custom_last_alert": "2026-12-16T08:16:05.727557",
+    "custom_last_price": 149.5500030517578,
     "session_date": "2026-12-16",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {
