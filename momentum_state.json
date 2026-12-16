@@ -26220,7 +26220,12 @@
       "rsi_ema_200": 55.0855,
       "ag": 2.751826,
       "al": 3.038914,
-      "last_close": 560.65
+      "last_close": 560.65,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:17:10.405422",
+      "rsi_bounce_last_price": 563.0999755859375
     },
     "AMBER": {
       "mcap_cr": 23653.7095613,
@@ -29124,7 +29129,12 @@
       "rsi_ema_200": 54.008,
       "ag": 2.822257,
       "al": 4.864449,
-      "last_close": 321.4
+      "last_close": 321.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:17:12.313496",
+      "rsi_bounce_last_price": 324.1000061035156
     },
     "KAYNES": {
       "mcap_cr": 17622.37601565,
@@ -33669,7 +33679,12 @@
       "ag": 1.943854,
       "al": 2.058531,
       "last_close": 289.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:17:14.956356",
+      "rsi_bounce_last_price": 294.8999938964844
     },
     "DWARKESH": {
       "mcap_cr": 939.0,
