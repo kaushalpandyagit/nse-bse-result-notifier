@@ -3483,7 +3483,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 105.29,
     "ref_low": 99.01,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-16T06:16:15.756108",
+    "fno_low_breach_last_price": 98.7300033569336
   },
   "BBTCL": {
     "trigger_date": "2026-12-14",

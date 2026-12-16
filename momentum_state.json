@@ -10824,7 +10824,12 @@
       "rsi_al": 2.591512,
       "rs_rank": 92.7,
       "session_date": "2026-12-16",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-16T06:16:54.808305",
+      "ema21_pullback_last_price": 686.0999755859375,
+      "ema21_sent": true
     },
     "INDIACEM": {
       "sma50": 311.7799981689453,
@@ -32867,7 +32872,12 @@
       "ag": 0.362612,
       "al": 0.573847,
       "last_close": 77.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T06:17:46.310868",
+      "rsi_bounce_last_price": 79.4000015258789
     },
     "APOLLOPIPE": {
       "mcap_cr": 2242.0,
@@ -38751,7 +38761,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-16",
