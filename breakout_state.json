@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T04:04:38.866233",
-    "custom_last_price": 91.94999694824219,
+    "custom_last_alert": "2026-12-16T07:01:06.837594",
+    "custom_last_price": 94.0,
     "session_date": "2026-12-16",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -68,11 +69,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T04:04:42.709912",
-    "custom_last_price": 109.63999938964844,
+    "custom_last_alert": "2026-12-16T07:01:12.812645",
+    "custom_last_price": 111.0,
     "session_date": "2026-12-16",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_GPIL_news": {
@@ -114,21 +116,23 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T04:04:44.833500",
-    "custom_last_price": 61.75,
+    "custom_last_alert": "2026-12-16T07:01:16.071469",
+    "custom_last_price": 60.5099983215332,
     "session_date": "2026-12-16",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T04:04:46.148405",
-    "custom_last_price": 178.25,
+    "custom_last_alert": "2026-12-16T07:01:17.438821",
+    "custom_last_price": 171.0,
     "session_date": "2026-12-16",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
@@ -286,11 +290,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-16T05:04:22.678783",
-    "spread_last_price": 3.4482732701225274,
+    "spread_last_alert": "2026-12-16T07:04:42.479341",
+    "spread_last_price": 4.175365344467641,
     "session_date": "2026-12-16",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALAMINES": {
@@ -2652,6 +2657,15 @@
     "day_low": 23.690000534057617,
     "baseline_rsi": 35.53232149588314,
     "mcap_cr": 135.0573433777035,
+    "exchange": "NSE"
+  },
+  "OMINFRAL": {
+    "result_date": "2026-12-16T00:00:00",
+    "filed_at": "2026-12-16T12:22:46",
+    "day_high": 64.98999786376953,
+    "day_low": 64.01000213623047,
+    "baseline_rsi": 42.34820013533344,
+    "mcap_cr": 616.8259260345901,
     "exchange": "NSE"
   }
 }
