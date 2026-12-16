@@ -32706,7 +32706,12 @@
       "ag": 1.297868,
       "al": 1.487632,
       "last_close": 125.78,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T08:47:15.064798",
+      "rsi_bounce_last_price": 129.02999877929688
     },
     "AFSL": {
       "mcap_cr": 1025.0,
@@ -34518,7 +34523,12 @@
       "ag": 3.325477,
       "al": 5.463761,
       "last_close": 503.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T08:47:16.908166",
+      "rsi_bounce_last_price": 504.5
     },
     "IL&FSENGG": {
       "mcap_cr": 456.0,
@@ -38811,7 +38821,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:48"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-16",
