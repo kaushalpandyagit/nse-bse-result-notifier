@@ -26823,7 +26823,12 @@
       "rsi_ema_200": 48.8087,
       "ag": 5.087281,
       "al": 4.822994,
-      "last_close": 596.05
+      "last_close": 596.05,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:32:08.027928",
+      "rsi_bounce_last_price": 597.1500244140625
     },
     "BSOFT": {
       "mcap_cr": 7682.454369710449,
@@ -32945,7 +32950,12 @@
       "ag": 4.715835,
       "al": 4.073025,
       "last_close": 372.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:32:13.202605",
+      "rsi_bounce_last_price": 372.5
     },
     "ASKAUTOLTD": {
       "mcap_cr": 12159.0,
@@ -38711,7 +38721,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "11:02"
   },
   "gapup_try": {
     "date": "2026-12-16",
