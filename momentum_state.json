@@ -32470,7 +32470,12 @@
       "rsi_ema_200": 53.022,
       "ag": 5.954072,
       "al": 6.255368,
-      "last_close": 624.3
+      "last_close": 624.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:47:21.378279",
+      "rsi_bounce_last_price": 627.2000122070312
     },
     "WEWORK": {
       "mcap_cr": 9782.024606716059,
