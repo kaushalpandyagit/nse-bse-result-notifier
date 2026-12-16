@@ -25262,7 +25262,12 @@
       "rsi_al": 1.821082,
       "rs_rank": 99.1,
       "session_date": "2026-12-16",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-16T08:02:11.329388",
+      "ema21_pullback_last_price": 283.20001220703125,
+      "ema21_sent": true
     },
     "WESTLIFE": {
       "sma50": 615.628994140625,
@@ -32841,7 +32846,12 @@
       "ag": 8.18075,
       "al": 9.153129,
       "last_close": 1399.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T08:02:20.273531",
+      "rsi_bounce_last_price": 1408.9000244140625
     },
     "AMANTA": {
       "mcap_cr": 850.0,
@@ -34607,7 +34617,12 @@
       "ag": 0.976588,
       "al": 1.970067,
       "last_close": 197.71,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T08:02:22.011353",
+      "rsi_bounce_last_price": 203.88999938964844
     },
     "JAYKAY": {
       "mcap_cr": 2978.0,
