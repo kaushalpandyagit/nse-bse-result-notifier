@@ -20,6 +20,7 @@ Dual-Engine Fyers & Yahoo Finance Edition:
 - Reversal lists (SETUP 9 / 9 intraday / 10): days with RSI < 35 in the fall, fewest first, 🟢 at 2 or fewer - patch_github_rsi35_rank.py.
 - Reversal SETUP 9: fall rule 1.7x (was 2x) - patch_github_reversal_fall17.py.
 - SETUP 11: Tight base breakout near the 52-week high (15-day range <=10%, volume, market filter) - patch_github_tight_breakout.py.
+- SETUP 12: Downtrend reversal BASE (higher lows, top tested 2+ times, RSI above 50) - patch_github_reversal_base.py.
 - SETUP 10: Downtrend reversal, EARLY (first daily RSI close above 50 after an oversold bottom) - patch_github_reversal_early.py.
 - SETUP 9 INTRADAY: the SETUP 9 turn from 10:15 (strong candle) + held/faded check at 14:45 - patch_github_reversal_intraday.py.
 - SETUP 9: Downtrend reversal, higher low (long fall, oversold bottom, bounce, higher low, turn day) - patch_github_reversal.py.
@@ -1309,6 +1310,7 @@ def run_daily_momentum_scan(momentum_state: dict) -> dict:
     reversal_universe = {}      # SETUP 9 (patch_github_reversal.py)
     early_universe = {}         # SETUP 10 (patch_github_reversal_early.py)
     tight_universe = {}         # SETUP 11 (patch_github_tight_breakout.py)
+    base_universe = {}          # SETUP 12 (patch_github_reversal_base.py)
 
     for symbol in symbols:
         df = hist_map.get(f"{symbol}.NS")
@@ -1332,6 +1334,8 @@ def run_daily_momentum_scan(momentum_state: dict) -> dict:
                 if rev_fields: reversal_universe[symbol] = rev_fields
                 early_fields = detect_reversal_early(df.dropna(subset=["Close", "High", "Low"]))
                 if early_fields: early_universe[symbol] = early_fields
+                base_fields = detect_reversal_base(df.dropna(subset=["Close", "High", "Low"]))
+                if base_fields: base_universe[symbol] = base_fields
         except Exception as e:
             log.debug("Reversal fields failed for %s: %s", symbol, e)
         try:      # SETUP 11 (patch_github_tight_breakout.py)
@@ -1429,6 +1433,8 @@ def run_daily_momentum_scan(momentum_state: dict) -> dict:
             "early_universe": {**early_universe, **_EARLY_EXTRA}, "early_last": momentum_state.get("early_last") or {},
             "tight_universe": {**tight_universe, **_TIGHT_EXTRA}, "tight_last": momentum_state.get("tight_last") or {},
             "tight_scan": momentum_state.get("tight_scan") or {},
+            "base_universe": {**base_universe, **_BASE_EXTRA}, "base_last": momentum_state.get("base_last") or {},
+            "base_scan": momentum_state.get("base_scan") or {},
             "early_scan": momentum_state.get("early_scan") or {},
             "rev_scan": momentum_state.get("rev_scan") or {},
             "last_sector_report_date": momentum_state.get("last_sector_report_date"), "ipo_watch": ipo_watch,
@@ -2925,6 +2931,7 @@ def build_reversal_extras(skip) -> dict:
     out, names = {}, sorted(extra)
     _EARLY_EXTRA.clear()        # SETUP 10 levels of the same stocks, filled below
     _TIGHT_EXTRA.clear()        # SETUP 11 bases of the same stocks (patch_github_tight_breakout.py)
+    _BASE_EXTRA.clear()         # SETUP 12 bases of the same stocks (patch_github_reversal_base.py)
     _REV_FETCH_STATS.update(asked=0, missing=0)
     for i in range(0, len(names), 250):
         chunk = names[i:i + 250]
@@ -2949,6 +2956,13 @@ def build_reversal_extras(skip) -> dict:
                     if ft:
                         ft["x"] = 1
                         _TIGHT_EXTRA[sym] = ft
+                except Exception:
+                    pass
+                try:
+                    fb = detect_reversal_base(df.dropna(subset=["Close", "High", "Low"]))
+                    if fb:
+                        fb["x"] = 1
+                        _BASE_EXTRA[sym] = fb
                 except Exception:
                     pass
             except Exception:
@@ -3441,6 +3455,182 @@ def check_reversal_early_scanner(momentum_state: dict, fyers) -> dict:
         last[s] = today
     momentum_state["early_scan"] = {"date": today, "at": now_ist.strftime("%H:%M"), "set_up": len(uni), "priced": len(quotes),
                                     "src": src, "hits": len(hits)}
+    return momentum_state
+
+
+# ----------------------------------------------------------------------
+# SETUP 12: REVERSAL BASE - higher lows, the top tested again and again (patch_github_reversal_base.py, 16 Dec 2026)
+# ----------------------------------------------------------------------
+BASE_FALL_X = 1.7             # year's high before the bottom >= 1.7x the bottom (as SETUP 9)
+BASE_LOW_WINDOW = 60
+BASE_LOW_AGE = (8, 60)        # bottom made this many sessions ago
+BASE_RSI_OS = 30.0            # daily RSI at or under this within 3 sessions of the bottom
+BASE_BOUNCE = 1.15            # the top >= bottom x this
+BASE_MIN_LEN = 10             # the top is at least this many sessions old
+BASE_LOW_RISE = 1.02          # lowest low since the top >= bottom x this
+BASE_DEPTH = (0.08, 0.35)     # lowest low since the top is this share under the top
+BASE_HALF_TOL = 0.98          # later half's low >= earlier half's low x this (no new lows inside the base)
+BASE_ZONE = 0.06              # a test = a high within this share under the top
+BASE_PULLBACK = 0.03          # between two tests price went this far under the zone
+BASE_GAP = 3                  # and at least this many sessions passed
+BASE_MIN_TESTS = 2            # re-tests of the top (the first bounce high is not counted), today's included
+BASE_RSI_MIN = 50.0           # today's daily RSI above this
+BASE_MAX_ABOVE = 1.10         # price at most this x the top (no chasing)
+BASE_MIN_TV = 10e5
+BASE_MIN_PRICE = 10.0
+BASE_AFTER = (14, 45)
+BASE_COOL_DAYS = 28
+BASE_SEND_TELEGRAM = True
+BASE_MAX_LINES = 25
+_BASE_EXTRA = {}              # filled by build_reversal_extras() for the laptop's extra stocks
+
+
+def detect_reversal_base(df: pd.DataFrame) -> dict:
+    """SETUP 12 levels from COMPLETED daily bars (today is not in df), or None. The live check adds today's high, price and RSI."""
+    c = df["Close"].astype(float)
+    C, H, L = c.values, df["High"].astype(float).values, df["Low"].astype(float).values
+    V = df["Volume"].astype(float).fillna(0).values
+    n = len(C)
+    if n < 262 or np.isnan(C[-20:]).any():
+        return None
+    lo_i = n - BASE_LOW_WINDOW + int(np.nanargmin(L[n - BASE_LOW_WINDOW:n]))
+    lo = float(L[lo_i])
+    if not (BASE_LOW_AGE[0] <= n - lo_i <= BASE_LOW_AGE[1]) or lo <= 0:
+        return None
+    a = max(0, lo_i - 252)
+    hi = float(np.nanmax(H[a:lo_i])) if lo_i > 0 else 0.0
+    if hi < BASE_FALL_X * lo:
+        return None
+    s200 = c.rolling(200).mean().values
+    if not (s200[n - 1] < s200[n - 61]):
+        return None
+    r = get_rsi_series(c, RSI_PERIOD).values
+    rsi_low = float(np.nanmin(r[max(0, lo_i - 3):lo_i + 4]))
+    if rsi_low > BASE_RSI_OS:
+        return None
+    b_i = lo_i + int(np.nanargmax(H[lo_i:n]))
+    top = float(H[b_i])
+    if top < lo * BASE_BOUNCE or n - b_i < BASE_MIN_LEN:
+        return None
+    bl = L[b_i + 1:n]
+    bl_i = b_i + 1 + int(np.nanargmin(bl))
+    base_low = float(L[bl_i])
+    depth = (top - base_low) / top
+    if base_low < lo * BASE_LOW_RISE or not (BASE_DEPTH[0] <= depth <= BASE_DEPTH[1]):
+        return None
+    mid = b_i + 1 + (n - b_i - 1) // 2
+    early_low, late_low = float(np.nanmin(L[b_i + 1:mid])), float(np.nanmin(L[mid:n]))
+    if late_low < early_low * BASE_HALF_TOL:
+        return None
+    tv20 = float(np.nanmean(C[-20:] * V[-20:]))
+    if tv20 < BASE_MIN_TV:
+        return None
+    floor = top * (1 - BASE_ZONE)
+    clusters, last = 0, None
+    for i in range(b_i, n):
+        if H[i] < floor:
+            continue
+        if last is None:
+            clusters = 1
+        elif i - last >= BASE_GAP and float(np.nanmin(L[last + 1:i])) <= floor * (1 - BASE_PULLBACK):
+            clusters += 1
+        last = i
+    new_ok = bool(n - last >= BASE_GAP and float(np.nanmin(L[last + 1:n])) <= floor * (1 - BASE_PULLBACK))      # a touch today would be a NEW test
+    if clusters - 1 + (1 if new_ok else 0) < BASE_MIN_TESTS:
+        return None          # cannot reach the needed re-tests even with a touch today
+    rng = lambda x, y: (float(np.nanmax(H[x:y])) - float(np.nanmin(L[x:y]))) / float(np.nanmax(H[x:y])) * 100
+    d = c.diff()
+    dd = lambda i: df.index[i].strftime("%Y-%m-%d")
+    return {"lo": round(lo, 2), "lo_date": dd(lo_i), "hi": round(hi, 2), "rsi_low": round(rsi_low, 1), **_os35_fields(r, H, lo_i),
+            "top": round(top, 2), "top_date": dd(b_i), "base_low": round(base_low, 2), "base_low_date": dd(bl_i), "floor": round(floor, 2),
+            "tests": int(clusters - 1), "new_ok": new_ok, "last_touch": dd(last), "base_len": int(n - b_i),
+            "tight": bool(rng(mid, n) <= rng(b_i + 1, mid)),
+            "rsi_prev": round(float(r[-1]), 2), "prev_close": round(float(C[-1]), 4), "tv20_lakh": round(tv20 / 1e5, 1),
+            "ag": round(float(d.where(d > 0, 0.0).ewm(com=RSI_PERIOD - 1, min_periods=1, adjust=False).mean().iloc[-1]), 6),
+            "al": round(float((-d.where(d < 0, 0.0)).ewm(com=RSI_PERIOD - 1, min_periods=1, adjust=False).mean().iloc[-1]), 6)}
+
+
+def reversal_base_hit(f: dict, q: dict):
+    """(today's RSI, re-tests counting today) if the rule holds at this price and day high, else None."""
+    price = q["price"]
+    day_high = max(float(q.get("high") or 0), price)
+    if price < BASE_MIN_PRICE or price > f["top"] * BASE_MAX_ABOVE or price < f["base_low"] or day_high < f["floor"]:
+        return None
+    tests = f["tests"] + (1 if f["new_ok"] else 0)
+    if tests < BASE_MIN_TESTS:
+        return None
+    dlt = price - f["prev_close"]
+    ag = (f["ag"] * (RSI_PERIOD - 1) + max(dlt, 0.0)) / RSI_PERIOD
+    al = (f["al"] * (RSI_PERIOD - 1) + max(-dlt, 0.0)) / RSI_PERIOD
+    rsi_now = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    return (rsi_now, tests) if rsi_now > BASE_RSI_MIN else None
+
+
+def check_reversal_base_scanner(momentum_state: dict, fyers) -> dict:
+    """SETUP 12, once a day after BASE_AFTER."""
+    now_ist = get_ist_now()
+    today = now_ist.strftime("%Y-%m-%d")
+    if (momentum_state.get("base_scan") or {}).get("date") == today or not is_market_hours_now():
+        return momentum_state
+    if (now_ist.hour, now_ist.minute) < BASE_AFTER:
+        return momentum_state
+    uni = momentum_state.get("base_universe") or {}
+    last = momentum_state.setdefault("base_last", {})
+    cut = (now_ist.date() - datetime.timedelta(days=BASE_COOL_DAYS)).isoformat()
+    syms = [s for s in uni if str(last.get(s, "")) < cut]
+    if not syms:
+        momentum_state["base_scan"] = {"date": today, "at": now_ist.strftime("%H:%M"), "set_up": len(uni), "hits": 0}
+        return momentum_state
+    quotes = _rev_quotes(fyers, syms) if fyers else {}
+    src = "fyers"
+    if len(quotes) < 0.8 * len(syms):
+        quotes.update(_rev_quotes_yahoo([s for s in syms if s not in quotes]))
+        src = "fyers+yahoo" if fyers else "yahoo"
+    if len(quotes) < 0.5 * len(syms) and now_ist.time() < datetime.time(15, 25):
+        log.warning("Reversal base scan: prices for only %d of %d stocks; will try again on the next run.", len(quotes), len(syms))
+        return momentum_state
+    hits = []
+    for s, q in quotes.items():
+        f = uni.get(s) or {}
+        try:
+            h = reversal_base_hit(f, q)
+        except Exception:
+            h = None
+        if h is not None:
+            hits.append((s, q, f, h))
+    hits.sort(key=lambda x: _os35_key((x[0], x[1], x[2])))
+    log.info("Reversal base scan (%s): %d set up, %d priced, %d hits.", src, len(syms), len(quotes), len(hits))
+
+    def _nm(sym):
+        try:
+            return _list_name(sym).replace("<b>", "").replace("</b>", "")
+        except Exception:
+            return sym.replace("&", "&amp;").replace("<", "&lt;")
+
+    def _line(q, f, h):
+        rn, tests = h
+        return (f"₹{q['price']:.2f} ({(q['price'] / f['prev_close'] - 1) * 100:+.1f}%) | fell {f['hi']:g} → {f['lo']:g} "
+                f"(-{(1 - f['lo'] / f['hi']) * 100:.0f}%, RSI {f['rsi_low']:g} on {f['lo_date'][5:]}) | base {f['base_low']:g}-{f['top']:g} "
+                f"({f['base_len']} sessions), top tested {tests}x (zone from {f['floor']:g}) | RSI {f['rsi_prev']:.0f} → {rn:.0f}"
+                f"{' | range tightening' if f.get('tight') else ''}")
+    if hits and BASE_SEND_TELEGRAM:
+        lines = [f"🧱 <b>Downtrend reversal - BASE</b>: {len(hits)} stock(s) testing the top of a base with higher lows, RSI above 50 "
+                 f"(of {len(uni)} set up)\n<i>A base after the bottom: the move is not confirmed until the top breaks on volume.</i>"]
+        for s, q, f, h in hits[:BASE_MAX_LINES]:
+            lines.append(f"• <b>{_nm(s)}</b> {_line(q, f, h)}{_os35_tag(f)}")
+        if len(hits) > BASE_MAX_LINES:
+            lines.append(f"... and {len(hits) - BASE_MAX_LINES} more (all are in the trigger list)")
+        if not send_telegram_message("\n".join(lines)):
+            log.error("Reversal base message NOT delivered; will retry next run.")
+            return momentum_state
+    global _LAST_ALERT_TEXT
+    for s, q, f, h in hits:
+        safe = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        _LAST_ALERT_TEXT = f"<b>{safe}</b> Downtrend reversal, base (higher lows, top tested)\n{_line(q, f, h)}"
+        _log_trigger("reversal_base", q["price"], (momentum_state.get("watchlist") or {}).get(s) or {})
+        last[s] = today
+    momentum_state["base_scan"] = {"date": today, "at": now_ist.strftime("%H:%M"), "set_up": len(uni), "priced": len(quotes),
+                                   "src": src, "hits": len(hits)}
     return momentum_state
 
 
@@ -4001,6 +4191,10 @@ def main():
                     momentum_state = check_tight_breakout_scanner(momentum_state, fyers)
                 except Exception as e:
                     log.exception("Tight base breakout scanner failed: %s", e)
+                try:      # SETUP 12 (patch_github_reversal_base.py)
+                    momentum_state = check_reversal_base_scanner(momentum_state, fyers)
+                except Exception as e:
+                    log.exception("Reversal base scanner failed: %s", e)
                 check_nse_bse_arbitrage(momentum_state, state, fyers)
                 MOMENTUM_STATE_FILE.write_text(json.dumps(momentum_state, indent=2))
             STATE_FILE.write_text(json.dumps(state, indent=2))
@@ -4047,6 +4241,10 @@ def main():
                     momentum_state = check_tight_breakout_scanner(momentum_state, fyers)
                 except Exception as e:
                     log.exception("Tight base breakout scanner failed: %s", e)
+                try:      # SETUP 12 (patch_github_reversal_base.py)
+                    momentum_state = check_reversal_base_scanner(momentum_state, fyers)
+                except Exception as e:
+                    log.exception("Reversal base scanner failed: %s", e)
                 check_nse_bse_arbitrage(momentum_state, state, fyers)
                 MOMENTUM_STATE_FILE.write_text(json.dumps(momentum_state, indent=2))
             STATE_FILE.write_text(json.dumps(state, indent=2))
