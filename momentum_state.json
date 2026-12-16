@@ -32328,7 +32328,12 @@
       "rsi_ema_200": 46.1603,
       "ag": 0.736148,
       "al": 0.94918,
-      "last_close": 133.34
+      "last_close": 133.34,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:03:29.972735",
+      "rsi_bounce_last_price": 134.47999572753906
     },
     "WEBELSOLAR": {
       "mcap_cr": 3075.1799375077057,
@@ -33388,7 +33393,12 @@
       "ag": 1.830946,
       "al": 2.832221,
       "last_close": 272.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:03:32.011708",
+      "rsi_bounce_last_price": 274.79998779296875
     },
     "CORONA": {
       "mcap_cr": 13350.0,
@@ -34169,7 +34179,12 @@
       "ag": 2.142203,
       "al": 3.710781,
       "last_close": 303.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:03:34.716552",
+      "rsi_bounce_last_price": 311.0
     },
     "GUJTHEM": {
       "mcap_cr": 4441.0,
@@ -34483,7 +34498,12 @@
       "ag": 0.480189,
       "al": 0.430324,
       "last_close": 57.49,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:03:36.318714",
+      "rsi_bounce_last_price": 58.0
     },
     "JAGSNPHARM": {
       "mcap_cr": 1406.0,
@@ -34838,7 +34858,12 @@
       "ag": 6.761823,
       "al": 10.157976,
       "last_close": 578.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:03:38.341372",
+      "rsi_bounce_last_price": 581.4500122070312
     },
     "PATELRMART": {
       "mcap_cr": 791.0,
@@ -35025,7 +35050,12 @@
       "ag": 1.378184,
       "al": 1.890257,
       "last_close": 176.19,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T05:03:39.787333",
+      "rsi_bounce_last_price": 176.58999633789062
     },
     "WEALTH": {
       "mcap_cr": 910.0,
@@ -38659,10 +38689,14 @@
       "HPL": {
         "price": 315.26,
         "at": "10:17"
+      },
+      "HITECH": {
+        "price": 80.12,
+        "at": "10:33"
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-16",
