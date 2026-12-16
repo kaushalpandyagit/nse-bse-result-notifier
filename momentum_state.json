@@ -28605,7 +28605,12 @@
       "rsi_ema_200": 50.7913,
       "ag": 3.55402,
       "al": 6.893773,
-      "last_close": 525.8
+      "last_close": 525.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T07:31:19.360626",
+      "rsi_bounce_last_price": 534.25
     },
     "IIFLCAPS": {
       "mcap_cr": 12327.471615740295,

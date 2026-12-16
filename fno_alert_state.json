@@ -3549,7 +3549,13 @@
     "trigger_date": "2026-12-15",
     "ref_high": 80.0,
     "ref_low": 75.52,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-16T07:30:02.576802",
+    "fno_high_breach_last_price": 80.9800033569336
   },
   "CANHLIFE": {
     "trigger_date": "2026-12-15",

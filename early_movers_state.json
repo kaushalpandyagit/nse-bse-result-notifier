@@ -1635,7 +1635,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 92.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-16T07:30:05.475884",
+    "em_low_breach_last_price": 465.04998779296875
   },
   "ONIXSOLAR": {
     "trigger_date": "2026-12-10",
@@ -1889,7 +1895,13 @@
     "price_change_pct": -2.47,
     "deliv_pct": 60.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-16T07:30:06.887904",
+    "em_low_breach_last_price": 106.55000305175781
   },
   "IRIS": {
     "trigger_date": "2026-12-14",
