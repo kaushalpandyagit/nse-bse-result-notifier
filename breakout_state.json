@@ -2,7 +2,7 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T03:45:55.387993",
+    "custom_last_alert": "2026-12-16T04:04:38.866233",
     "custom_last_price": 91.94999694824219,
     "session_date": "2026-12-16",
     "alert_slots": [
@@ -68,7 +68,7 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T03:46:01.707223",
+    "custom_last_alert": "2026-12-16T04:04:42.709912",
     "custom_last_price": 109.63999938964844,
     "session_date": "2026-12-16",
     "alert_slots": [
@@ -114,8 +114,8 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T03:46:04.846485",
-    "custom_last_price": 60.08000183105469,
+    "custom_last_alert": "2026-12-16T04:04:44.833500",
+    "custom_last_price": 61.75,
     "session_date": "2026-12-16",
     "alert_slots": [
       "H1"
@@ -124,7 +124,7 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T03:46:06.318392",
+    "custom_last_alert": "2026-12-16T04:04:46.148405",
     "custom_last_price": 178.25,
     "session_date": "2026-12-16",
     "alert_slots": [
@@ -2592,28 +2592,37 @@
   "NAHARINDUS": {
     "result_date": "2026-12-16T00:00:00",
     "filed_at": "2026-12-15T17:41:32",
-    "day_high": 128.5,
-    "day_low": 128.5,
-    "baseline_rsi": 55.05740689663576,
-    "mcap_cr": 555.19171585,
+    "day_high": 129.0,
+    "day_low": 127.5,
+    "baseline_rsi": 52.748445542243424,
+    "mcap_cr": 550.87115775,
+    "exchange": "NSE"
+  },
+  "NATHBIOGEN": {
+    "result_date": "2026-12-16T00:00:00",
+    "filed_at": "2026-12-15T17:05:09",
+    "day_high": 123.30000305175781,
+    "day_low": 118.11000061035156,
+    "baseline_rsi": 33.13784416159139,
+    "mcap_cr": 234.0742029,
     "exchange": "NSE"
   },
   "NDLVENTURE": {
     "result_date": "2026-12-16T00:00:00",
     "filed_at": "2026-12-15T17:00:56",
     "day_high": 121.98999786376953,
-    "day_low": 120.44999694824219,
-    "baseline_rsi": 54.533052524215584,
-    "mcap_cr": 405.57466466923677,
+    "day_low": 118.62000274658203,
+    "baseline_rsi": 53.479096901639686,
+    "mcap_cr": 401.4330696723053,
     "exchange": "NSE"
   },
   "NECLIFE": {
     "result_date": "2026-12-16T00:00:00",
     "filed_at": "2026-12-15T17:18:58",
-    "day_high": 9.260000228881836,
+    "day_high": 9.380000114440918,
     "day_low": 9.260000228881836,
-    "baseline_rsi": 29.6340540998946,
-    "mcap_cr": 179.88566266628075,
+    "baseline_rsi": 30.67139916198761,
+    "mcap_cr": 180.8569712215147,
     "exchange": "NSE"
   },
   "RELINFRA": {
@@ -2628,10 +2637,10 @@
   "SUPREMEINF": {
     "result_date": "2026-12-16T00:00:00",
     "filed_at": "2026-12-15T17:08:26",
-    "day_high": 54.599998474121094,
+    "day_high": 57.33000183105469,
     "day_low": 53.5099983215332,
-    "baseline_rsi": 40.04887529223204,
-    "mcap_cr": 512.1491275572396,
+    "baseline_rsi": 49.09834408618085,
+    "mcap_cr": 548.7107333511932,
     "exchange": "NSE"
   },
   "NATHBIOGEN": {
