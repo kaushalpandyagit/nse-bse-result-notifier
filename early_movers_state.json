@@ -1819,7 +1819,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 75.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-16T03:46:36.649178",
+    "em_low_breach_last_price": 352.92999267578125
   },
   "SURAJLTD": {
     "trigger_date": "2026-12-14",
