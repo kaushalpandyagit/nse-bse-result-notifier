@@ -3225,7 +3225,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 842.95,
     "ref_low": 773.35,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-16T04:17:44.383051",
+    "fno_low_breach_last_price": 773.0
   },
   "PRUDMOULI": {
     "trigger_date": "2026-12-10",
@@ -3435,7 +3441,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 270.5,
     "ref_low": 260.6,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-16T04:17:48.995273",
+    "fno_low_breach_last_price": 258.45001220703125
   },
   "NFL": {
     "trigger_date": "2026-12-14",

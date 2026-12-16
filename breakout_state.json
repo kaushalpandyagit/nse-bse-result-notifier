@@ -238,11 +238,11 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-15T07:18:35.906525",
-    "spread_last_price": 4.903347477604903,
-    "session_date": "2026-12-15",
+    "spread_last_alert": "2026-12-16T04:19:31.512302",
+    "spread_last_price": 3.3003300330033,
+    "session_date": "2026-12-16",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_PRADPME": {
@@ -350,12 +350,11 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-12-15T09:47:54.569004",
-    "spread_last_price": 3.206604893147833,
-    "session_date": "2026-12-15",
+    "spread_last_alert": "2026-12-16T04:19:45.386875",
+    "spread_last_price": 3.011821454356447,
+    "session_date": "2026-12-16",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "custom_alert_BASILIC_open_change_rs": {
@@ -649,9 +648,9 @@
   },
   "etf_inav_alerts": {},
   "arb_PILANIINVS": {
-    "spread_last_alert": "2026-11-30T05:03:31.876930",
-    "spread_last_price": 3.4372047601744184,
-    "session_date": "2026-11-30",
+    "spread_last_alert": "2026-12-16T04:19:27.124163",
+    "spread_last_price": 2.7655635581844047,
+    "session_date": "2026-12-16",
     "alert_slots": [
       "H1"
     ]
@@ -2633,6 +2632,15 @@
     "day_low": 53.5099983215332,
     "baseline_rsi": 40.04887529223204,
     "mcap_cr": 512.1491275572396,
+    "exchange": "NSE"
+  },
+  "NATHBIOGEN": {
+    "result_date": "2026-12-16T00:00:00",
+    "filed_at": "2026-12-15T17:05:09",
+    "day_high": 129.6999969482422,
+    "day_low": 118.11000061035156,
+    "baseline_rsi": 47.228263563013094,
+    "mcap_cr": 245.1118540476242,
     "exchange": "NSE"
   }
 }

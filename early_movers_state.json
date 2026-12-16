@@ -911,7 +911,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 81.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-16T04:17:56.787373",
+    "em_low_breach_last_price": 0.4099999964237213
   },
   "KICL": {
     "trigger_date": "2026-12-04",
@@ -1977,7 +1983,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 73.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-16T04:17:59.066020",
+    "em_low_breach_last_price": 170.58999633789062
   },
   "HMVL": {
     "trigger_date": "2026-12-15",
@@ -2007,7 +2019,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 71.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-16T04:18:00.603165",
+    "em_high_breach_last_price": 120.08999633789062
   },
   "ELIN": {
     "trigger_date": "2026-12-15",
