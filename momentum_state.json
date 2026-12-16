@@ -27676,7 +27676,12 @@
       "rsi_ema_200": 48.7006,
       "ag": 2.085408,
       "al": 2.245921,
-      "last_close": 406.7
+      "last_close": 406.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:31:07.680524",
+      "rsi_bounce_last_price": 414.6000061035156
     },
     "EMBASSY": {
       "mcap_cr": 35064.485341056,
@@ -29457,7 +29462,12 @@
       "rsi_ema_200": 53.8854,
       "ag": 2.092991,
       "al": 1.857941,
-      "last_close": 233.27
+      "last_close": 233.27,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:31:09.172863",
+      "rsi_bounce_last_price": 233.3000030517578
     },
     "LTFOODS": {
       "mcap_cr": 14937.085174213624,
@@ -30455,7 +30465,12 @@
       "rsi_ema_200": 55.8443,
       "ag": 250.354771,
       "al": 255.078009,
-      "last_close": 24875.0
+      "last_close": 24875.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:31:10.557650",
+      "rsi_bounce_last_price": 25275.0
     },
     "PURVA": {
       "mcap_cr": 4694.377961997659,
@@ -33213,7 +33228,12 @@
       "ag": 9.876278,
       "al": 14.584301,
       "last_close": 1652.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:31:12.756980",
+      "rsi_bounce_last_price": 1668.699951171875
     },
     "CANTABIL": {
       "mcap_cr": 2182.0,
@@ -34091,7 +34111,12 @@
       "ag": 0.145263,
       "al": 0.199307,
       "last_close": 52.64,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:31:14.235440",
+      "rsi_bounce_last_price": 52.970001220703125
     },
     "GUFICBIO": {
       "mcap_cr": 4303.0,
@@ -34339,7 +34364,12 @@
       "ag": 0.180134,
       "al": 0.293934,
       "last_close": 27.41,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:31:15.758959",
+      "rsi_bounce_last_price": 27.43000030517578
     },
     "IGPL": {
       "mcap_cr": 1631.0,
@@ -38308,16 +38338,6 @@
       "v50": 240812,
       "prev_close": 669.85,
       "tv20_lakh": 1269.4
-    },
-    "ALIVUS": {
-      "base_high": 1459.0,
-      "base_low": 1374.2,
-      "range_pct": 6.2,
-      "hi52": 1554.0,
-      "v50": 285255,
-      "prev_close": 1399.9,
-      "tv20_lakh": 3005.3,
-      "x": 1
     },
     "ALIVUS": {
       "base_high": 1459.0,

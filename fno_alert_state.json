@@ -611,7 +611,13 @@
     "trigger_date": "2026-12-15",
     "ref_high": 59.0,
     "ref_low": 55.2,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-16T04:29:56.395364",
+    "fno_low_breach_last_price": 54.79999923706055
   },
   "SPORTKING": {
     "trigger_date": "2026-11-02",
@@ -3357,7 +3363,13 @@
     "trigger_date": "2026-12-11",
     "ref_high": 139.85,
     "ref_low": 127.21,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-16T04:30:01.643430",
+    "fno_low_breach_last_price": 126.73999786376953
   },
   "ARCHIES": {
     "trigger_date": "2026-12-11",
