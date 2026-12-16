@@ -2039,7 +2039,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 80.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-16T10:01:22.570877",
+    "em_high_breach_last_price": 67.80000305175781
   },
   "MYSORPETRO": {
     "trigger_date": "2026-12-15",
