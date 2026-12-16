@@ -27943,7 +27943,12 @@
       "rsi_ema_200": 50.3936,
       "ag": 2.249949,
       "al": 2.078077,
-      "last_close": 290.65
+      "last_close": 290.65,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T06:02:49.440217",
+      "rsi_bounce_last_price": 290.95001220703125
     },
     "GABRIEL": {
       "mcap_cr": 28436.603412387,
@@ -27956,7 +27961,12 @@
       "rsi_ema_200": 54.3707,
       "ag": 15.287373,
       "al": 15.34063,
-      "last_close": 1472.6
+      "last_close": 1472.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T06:02:50.565970",
+      "rsi_bounce_last_price": 1477.4000244140625
     },
     "GAEL": {
       "mcap_cr": 6013.631051255035,
@@ -35048,7 +35058,12 @@
       "ag": 5.855098,
       "al": 9.267761,
       "last_close": 647.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T06:02:56.437473",
+      "rsi_bounce_last_price": 654.4000244140625
     },
     "VRAJ": {
       "mcap_cr": 405.0,
@@ -38736,7 +38751,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-16",

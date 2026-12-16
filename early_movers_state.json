@@ -1999,7 +1999,13 @@
     "price_change_pct": 2.46,
     "deliv_pct": 81.3,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-16T06:01:27.036068",
+    "em_high_breach_last_price": 99.76000213623047
   },
   "WSI": {
     "trigger_date": "2026-12-15",
