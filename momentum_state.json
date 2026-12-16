@@ -28295,7 +28295,12 @@
       "rsi_ema_200": 53.6888,
       "ag": 52.931424,
       "al": 72.032432,
-      "last_close": 7097.5
+      "last_close": 7097.5,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:31:16.153745",
+      "rsi_bounce_last_price": 7159.5
     },
     "GSFC": {
       "mcap_cr": 5267.872824994309,
@@ -30239,7 +30244,12 @@
       "rsi_ema_200": 53.6188,
       "ag": 0.132265,
       "al": 0.232328,
-      "last_close": 13.32
+      "last_close": 13.32,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:31:17.732431",
+      "rsi_bounce_last_price": 13.75
     },
     "PDSL": {
       "mcap_cr": 6419.410949377497,
