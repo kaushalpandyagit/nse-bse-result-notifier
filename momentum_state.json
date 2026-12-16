@@ -31637,7 +31637,12 @@
       "rsi_ema_200": 47.8965,
       "ag": 1.179357,
       "al": 1.208137,
-      "last_close": 123.77
+      "last_close": 123.77,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:47:25.875617",
+      "rsi_bounce_last_price": 124.5
     },
     "TARIL": {
       "mcap_cr": 8563.73087760663,
@@ -31754,7 +31759,12 @@
       "rsi_ema_200": 48.9819,
       "ag": 11.62089,
       "al": 17.796268,
-      "last_close": 1545.7
+      "last_close": 1545.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:47:26.955282",
+      "rsi_bounce_last_price": 1546.9000244140625
     },
     "TEJASNET": {
       "mcap_cr": 7154.043387944028,
@@ -32092,7 +32102,12 @@
       "rsi_ema_200": 50.0513,
       "ag": 2.032555,
       "al": 4.141311,
-      "last_close": 428.6
+      "last_close": 428.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:47:28.064408",
+      "rsi_bounce_last_price": 436.04998779296875
     },
     "UTIAMC": {
       "mcap_cr": 10577.698205752551,
@@ -33831,7 +33846,12 @@
       "ag": 0.572754,
       "al": 0.722163,
       "last_close": 45.28,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:47:29.670612",
+      "rsi_bounce_last_price": 45.380001068115234
     },
     "FILATEX": {
       "mcap_cr": 5213.0,
@@ -34729,7 +34749,12 @@
       "ag": 3.081779,
       "al": 3.101122,
       "last_close": 432.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T04:47:31.439536",
+      "rsi_bounce_last_price": 440.45001220703125
     },
     "MOL": {
       "mcap_cr": 1310.0,
@@ -38626,9 +38651,18 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-16",
-    "sent": {},
+    "sent": {
+      "BALAXI": {
+        "price": 31.0,
+        "at": "10:17"
+      },
+      "HPL": {
+        "price": 315.26,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-16",
