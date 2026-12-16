@@ -26988,7 +26988,12 @@
       "rsi_ema_200": 51.0271,
       "ag": 0.519697,
       "al": 0.558046,
-      "last_close": 190.85
+      "last_close": 190.85,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:18:07.981244",
+      "rsi_bounce_last_price": 191.97999572753906
     },
     "CCL": {
       "mcap_cr": 12978.39315914629,
@@ -31190,7 +31195,12 @@
       "rsi_ema_200": 49.9567,
       "ag": 1.251155,
       "al": 1.506623,
-      "last_close": 172.75
+      "last_close": 172.75,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-16T09:18:10.253729",
+      "rsi_bounce_last_price": 173.0
     },
     "SHILCTECH": {
       "mcap_cr": 3768.40188,
@@ -37538,7 +37548,10 @@
     "LAOPALA": "2026-12-15",
     "PRECAM": "2026-12-15",
     "HUDCO": "2026-12-15",
-    "SJVN": "2026-12-15"
+    "SJVN": "2026-12-15",
+    "JISLJALEQS": "2026-12-16",
+    "BALAXI": "2026-12-16",
+    "HPL": "2026-12-16"
   },
   "early_universe": {
     "DCAL": {
@@ -38753,31 +38766,32 @@
     "LT": "2026-12-15",
     "GRANULES": "2026-12-15",
     "SHRIPISTON": "2026-12-15",
-    "KAMDHENU": "2026-12-15"
+    "KAMDHENU": "2026-12-15",
+    "CHOICEIN": "2026-12-16"
   },
   "tight_scan": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "at": "14:48",
-    "set_up": 127,
-    "priced": 111,
-    "src": "yahoo",
-    "hits": 4
-  },
-  "early_scan": {
-    "date": "2026-12-14",
-    "at": "14:47",
-    "set_up": 2,
-    "priced": 2,
+    "set_up": 115,
+    "priced": 101,
     "src": "yahoo",
     "hits": 1
   },
-  "rev_scan": {
-    "date": "2026-12-15",
+  "early_scan": {
+    "date": "2026-12-16",
     "at": "14:48",
-    "set_up": 107,
-    "priced": 77,
+    "set_up": 8,
+    "priced": 4,
     "src": "yahoo",
-    "hits": 5
+    "hits": 0
+  },
+  "rev_scan": {
+    "date": "2026-12-16",
+    "at": "14:48",
+    "set_up": 122,
+    "priced": 79,
+    "src": "yahoo",
+    "hits": 3
   },
   "last_sector_report_date": "2026-12-15",
   "ipo_watch": {
@@ -38835,7 +38849,7 @@
         "at": "10:33"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {

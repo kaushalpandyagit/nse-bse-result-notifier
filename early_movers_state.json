@@ -1731,7 +1731,13 @@
     "price_change_pct": 2.49,
     "deliv_pct": 97.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-16T09:16:15.970958",
+    "em_low_breach_last_price": 131.5500030517578
   },
   "FABTECH": {
     "trigger_date": "2026-12-11",
