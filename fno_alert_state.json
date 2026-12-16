@@ -3537,7 +3537,13 @@
     "trigger_date": "2026-12-15",
     "ref_high": 47.0,
     "ref_low": 44.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-16",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-16T08:30:07.004793",
+    "fno_low_breach_last_price": 43.13999938964844
   },
   "BANARBEADS": {
     "trigger_date": "2026-12-15",
