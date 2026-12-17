@@ -26662,7 +26662,12 @@
       "rsi_ema_200": 43.6044,
       "ag": 0.511634,
       "al": 1.124042,
-      "last_close": 157.89
+      "last_close": 157.89,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:47:19.458210",
+      "rsi_bounce_last_price": 159.0800018310547
     },
     "AXISCADES": {
       "mcap_cr": 7756.943985271643,
@@ -37590,7 +37595,12 @@
       "ag": 1.326708,
       "al": 2.847425,
       "last_close": 271.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:47:25.462254",
+      "rsi_bounce_last_price": 272.04998779296875
     },
     "TATVA": {
       "mcap_cr": 3968.0,
@@ -43135,10 +43145,14 @@
       "WSI": {
         "price": 67.74,
         "at": "12:01"
+      },
+      "NDTV": {
+        "price": 61.41,
+        "at": "12:17"
       }
     },
     "followup": false,
-    "last_check": "12:01"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-17",
