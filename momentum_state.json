@@ -1169,7 +1169,11 @@
       "rsi_al": 5.321794,
       "rs_rank": 94.7,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-17T09:46:12.934079",
+      "zanger_last_price": 921.9500122070312
     },
     "ALKYLAMINE": {
       "sma50": 1634.69,
@@ -23297,7 +23301,11 @@
       "rsi_al": 2.641057,
       "rs_rank": 97.2,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-17T09:47:10.931360",
+      "zanger_last_price": 783.4500122070312
     },
     "THERMAX": {
       "sma50": 2962.7539990234377,
@@ -27813,7 +27821,12 @@
       "rsi_ema_200": 47.987,
       "ag": 2.555884,
       "al": 3.648188,
-      "last_close": 425.45
+      "last_close": 425.45,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:47:30.521361",
+      "rsi_bounce_last_price": 434.3999938964844
     },
     "ELECTCAST": {
       "mcap_cr": 3733.835023967483,
@@ -32304,7 +32317,12 @@
       "rsi_ema_200": 47.9556,
       "ag": 0.257755,
       "al": 0.562521,
-      "last_close": 52.25
+      "last_close": 52.25,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:47:32.733957",
+      "rsi_bounce_last_price": 52.09000015258789
     },
     "UNIMECH": {
       "mcap_cr": 9581.792039552454,
@@ -32873,7 +32891,12 @@
       "ag": 1.260164,
       "al": 1.381372,
       "last_close": 126.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:47:33.991425",
+      "rsi_bounce_last_price": 129.24000549316406
     },
     "AFSL": {
       "mcap_cr": 1025.0,
@@ -34720,7 +34743,12 @@
       "ag": 0.180134,
       "al": 0.293934,
       "last_close": 27.41,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:47:35.893402",
+      "rsi_bounce_last_price": 27.530000686645508
     },
     "IGPL": {
       "mcap_cr": 1631.0,
@@ -38413,7 +38441,12 @@
       "ag": 0.578605,
       "al": 0.531036,
       "last_close": 58.54,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:47:38.617165",
+      "rsi_bounce_last_price": 58.540000915527344
     },
     "YASHO": {
       "mcap_cr": 4411.0,
