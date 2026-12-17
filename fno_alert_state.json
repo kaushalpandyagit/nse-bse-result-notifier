@@ -2828,16 +2828,10 @@
     "fno_low_breach_last_price": 266.0
   },
   "ISHANCH": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 38.44,
-    "ref_low": 33.75,
-    "status": "Breached Low",
-    "session_date": "2026-12-11",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-12-11T04:20:30.479681",
-    "fno_low_breach_last_price": 33.599998474121094
+    "trigger_date": "2026-12-17",
+    "ref_high": 38.59,
+    "ref_low": 34.65,
+    "status": "Active"
   },
   "RELIABLE": {
     "trigger_date": "2026-12-03",
@@ -3602,9 +3596,9 @@
     "status": "Active"
   },
   "ADVANIHOTR": {
-    "trigger_date": "2026-12-16",
-    "ref_high": 48.88,
-    "ref_low": 46.5,
+    "trigger_date": "2026-12-17",
+    "ref_high": 48.75,
+    "ref_low": 47.27,
     "status": "Active"
   },
   "KJMCFIN": {
@@ -3653,6 +3647,54 @@
     "trigger_date": "2026-12-16",
     "ref_high": 432.15,
     "ref_low": 425.0,
+    "status": "Active"
+  },
+  "SIEMENS": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 4064.4,
+    "ref_low": 3787.1,
+    "status": "Active"
+  },
+  "VIDHIING": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 285.9,
+    "ref_low": 274.1,
+    "status": "Active"
+  },
+  "PROTEAN": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 739.4,
+    "ref_low": 667.25,
+    "status": "Active"
+  },
+  "NAHARPOLY": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 234.0,
+    "ref_low": 214.5,
+    "status": "Active"
+  },
+  "GODIGIT": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 251.85,
+    "ref_low": 247.4,
+    "status": "Active"
+  },
+  "DEEPINDS": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 661.8,
+    "ref_low": 623.75,
+    "status": "Active"
+  },
+  "SUPREMEIND": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 2994.0,
+    "ref_low": 2877.5,
+    "status": "Active"
+  },
+  "AVG": {
+    "trigger_date": "2026-12-17",
+    "ref_high": 142.4,
+    "ref_low": 134.51,
     "status": "Active"
   }
 }
