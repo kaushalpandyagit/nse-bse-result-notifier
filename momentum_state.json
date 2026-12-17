@@ -32887,7 +32887,12 @@
       "ag": 0.104064,
       "al": 0.112608,
       "last_close": 201.07,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:31:42.459525",
+      "rsi_bounce_last_price": 201.49000549316406
     },
     "AGARWALEYE": {
       "mcap_cr": 18291.0,
@@ -34138,7 +34143,12 @@
       "ag": 0.65886,
       "al": 0.88689,
       "last_close": 71.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:31:44.239679",
+      "rsi_bounce_last_price": 73.01000213623047
     },
     "FCL": {
       "mcap_cr": 5451.0,
