@@ -92,10 +92,12 @@
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-15T10:15:53.889169",
-    "custom_last_price": 2622.0,
+    "custom_last_alert": "2026-12-17T04:01:11.837798",
+    "custom_last_price": 2593.0,
     "session_date": "2026-12-17",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
@@ -234,12 +236,11 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-16T09:31:28.280630",
-    "spread_last_price": 4.281118565543179,
-    "session_date": "2026-12-16",
+    "spread_last_alert": "2026-12-17T04:03:17.797946",
+    "spread_last_price": 9.198229217904574,
+    "session_date": "2026-12-17",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_PRADPME": {
@@ -259,9 +260,9 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-15T04:17:37.886443",
-    "spread_last_price": 2.9863855950812526,
-    "session_date": "2026-12-15",
+    "spread_last_alert": "2026-12-17T04:03:32.210080",
+    "spread_last_price": 3.645147123407998,
+    "session_date": "2026-12-17",
     "alert_slots": [
       "H1"
     ]
@@ -283,12 +284,11 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-16T07:04:42.479341",
-    "spread_last_price": 4.175365344467641,
-    "session_date": "2026-12-16",
+    "spread_last_alert": "2026-12-17T04:03:26.583880",
+    "spread_last_price": 5.385427666314678,
+    "session_date": "2026-12-17",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALAMINES": {
@@ -404,9 +404,9 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-12-14T04:18:19.143153",
-    "spread_last_price": 2.6547686632434706,
-    "session_date": "2026-12-14",
+    "spread_last_alert": "2026-12-17T04:03:35.692656",
+    "spread_last_price": 2.9519436834060353,
+    "session_date": "2026-12-17",
     "alert_slots": [
       "H1"
     ]
