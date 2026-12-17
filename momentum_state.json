@@ -610,7 +610,12 @@
       "rsi_al": 5.144751,
       "rs_rank": 94.2,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-17T05:01:38.094104",
+      "ema21_pullback_last_price": 1312.9000244140625,
+      "ema21_sent": true
     },
     "ACI": {
       "sma50": 464.35100036621094,
@@ -32907,7 +32912,12 @@
       "ag": 3.494844,
       "al": 3.605349,
       "last_close": 204.87,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:03:00.498764",
+      "rsi_bounce_last_price": 208.1300048828125
     },
     "AMRUTANJAN": {
       "mcap_cr": 1494.0,
@@ -34577,7 +34587,12 @@
       "ag": 7.706227,
       "al": 6.585442,
       "last_close": 1069.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:03:02.387960",
+      "rsi_bounce_last_price": 1074.0
     },
     "INDNIPPON": {
       "mcap_cr": 2921.0,
@@ -42992,7 +43007,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-17",

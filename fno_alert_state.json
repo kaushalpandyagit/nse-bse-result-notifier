@@ -3599,7 +3599,13 @@
     "trigger_date": "2026-12-16",
     "ref_high": 75.26,
     "ref_low": 66.18,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-17T05:01:31.508449",
+    "fno_low_breach_last_price": 66.0
   },
   "BHAGCHEM": {
     "trigger_date": "2026-12-16",
