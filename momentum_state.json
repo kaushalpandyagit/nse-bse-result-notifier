@@ -33488,7 +33488,12 @@
       "ag": 1.011475,
       "al": 1.311492,
       "last_close": 274.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:17:36.093043",
+      "rsi_bounce_last_price": 275.45001220703125
     },
     "CARRARO": {
       "mcap_cr": 2954.0,
@@ -33997,7 +34002,12 @@
       "ag": 0.33841,
       "al": 0.476051,
       "last_close": 40.22,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:17:37.616528",
+      "rsi_bounce_last_price": 40.63999938964844
     },
     "ESCONET": {
       "mcap_cr": 450.0,
@@ -37373,7 +37383,12 @@
       "ag": 1.52632,
       "al": 2.412363,
       "last_close": 251.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:17:41.117753",
+      "rsi_bounce_last_price": 252.0
     },
     "SRHHYPOLTD": {
       "mcap_cr": 840.0,
@@ -43187,7 +43202,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:47"
   },
   "gapup_try": {
     "date": "2026-12-17",
