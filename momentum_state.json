@@ -26567,7 +26567,12 @@
       "rsi_ema_200": 53.0294,
       "ag": 17.424934,
       "al": 16.36481,
-      "last_close": 1713.6
+      "last_close": 1713.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:02:38.541436",
+      "rsi_bounce_last_price": 1757.800048828125
     },
     "ATLANTAELE": {
       "mcap_cr": 10964.689946485902,
@@ -36073,7 +36078,12 @@
       "ag": 0.304623,
       "al": 0.542501,
       "last_close": 47.82,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:02:43.312060",
+      "rsi_bounce_last_price": 48.0
     },
     "ONWARDTEC": {
       "mcap_cr": 797.0,
@@ -37716,7 +37726,12 @@
       "ag": 0.838284,
       "al": 1.084031,
       "last_close": 119.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:02:45.205314",
+      "rsi_bounce_last_price": 121.69000244140625
     },
     "TFCILTD": {
       "mcap_cr": 8082.0,
@@ -38142,7 +38157,12 @@
       "ag": 5.436876,
       "al": 9.255781,
       "last_close": 638.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:02:46.609516",
+      "rsi_bounce_last_price": 651.9500122070312
     },
     "VRAJ": {
       "mcap_cr": 405.0,
@@ -38217,7 +38237,12 @@
       "ag": 21.233623,
       "al": 25.652378,
       "last_close": 2167.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:02:47.755920",
+      "rsi_bounce_last_price": 2197.89990234375
     },
     "WINDMACHIN": {
       "mcap_cr": 3041.0,
