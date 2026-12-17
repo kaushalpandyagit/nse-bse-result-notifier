@@ -114,11 +114,12 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-17T03:45:56.848067",
-    "custom_last_price": 64.0,
+    "custom_last_alert": "2026-12-17T07:01:12.187382",
+    "custom_last_price": 59.400001525878906,
     "session_date": "2026-12-17",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
@@ -238,11 +239,12 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-17T04:03:17.797946",
-    "spread_last_price": 9.198229217904574,
+    "spread_last_alert": "2026-12-17T07:02:57.636947",
+    "spread_last_price": 8.823529411764707,
     "session_date": "2026-12-17",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_PRADPME": {

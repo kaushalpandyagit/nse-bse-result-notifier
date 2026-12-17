@@ -11149,10 +11149,11 @@
       "rs_rank": 90.0,
       "session_date": "2026-12-17",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
-      "vol_breakout_last_alert": "2026-12-17T05:31:01.438126",
-      "vol_breakout_last_price": 2635.0
+      "vol_breakout_last_alert": "2026-12-17T07:01:48.944095",
+      "vol_breakout_last_price": 2675.89990234375
     },
     "INOXWIND": {
       "sma50": 59.217999954223636,
@@ -28413,7 +28414,12 @@
       "rsi_ema_200": 53.4263,
       "ag": 52.931424,
       "al": 72.032432,
-      "last_close": 7097.5
+      "last_close": 7097.5,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:02:28.897401",
+      "rsi_bounce_last_price": 7240.0
     },
     "GSFC": {
       "mcap_cr": 5222.048152255691,
@@ -33173,7 +33179,12 @@
       "ag": 1.412438,
       "al": 1.653141,
       "last_close": 214.88,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:02:31.604831",
+      "rsi_bounce_last_price": 219.61000061035156
     },
     "AVADHSUGAR": {
       "mcap_cr": 1874.0,
@@ -35606,7 +35617,12 @@
       "ag": 1.164353,
       "al": 1.33703,
       "last_close": 147.93,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:02:34.193371",
+      "rsi_bounce_last_price": 148.97000122070312
     },
     "MAYURUNIQ": {
       "mcap_cr": 2964.0,
@@ -35972,7 +35988,12 @@
       "ag": 6.055345,
       "al": 9.143356,
       "last_close": 576.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:02:35.448921",
+      "rsi_bounce_last_price": 578.9000244140625
     },
     "NRL": {
       "mcap_cr": 1227.0,
@@ -37511,7 +37532,12 @@
       "ag": 2.227924,
       "al": 3.899262,
       "last_close": 285.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:02:37.557217",
+      "rsi_bounce_last_price": 294.95001220703125
     },
     "SVLL": {
       "mcap_cr": 831.0,
@@ -38250,7 +38276,12 @@
       "ag": 7.548614,
       "al": 9.590642,
       "last_close": 1023.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:02:39.289894",
+      "rsi_bounce_last_price": 1031.199951171875
     },
     "ZIMLAB": {
       "mcap_cr": 831.0,
@@ -43149,10 +43180,14 @@
       "NDTV": {
         "price": 61.41,
         "at": "12:17"
+      },
+      "ASHOKA": {
+        "price": 108.7,
+        "at": "12:32"
       }
     },
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:32"
   },
   "gapup_try": {
     "date": "2026-12-17",
