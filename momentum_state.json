@@ -10861,7 +10861,12 @@
       "rsi_al": 2.406404,
       "rs_rank": 92.9,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-17T04:31:02.525615",
+      "ema21_pullback_last_price": 689.25,
+      "ema21_sent": true
     },
     "INDIACEM": {
       "sma50": 310.66899841308594,
@@ -34781,7 +34786,12 @@
       "ag": 3.083731,
       "al": 6.767451,
       "last_close": 481.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:32:22.265696",
+      "rsi_bounce_last_price": 499.1499938964844
     },
     "JINDALPHOT": {
       "mcap_cr": 1135.0,
@@ -34823,7 +34833,12 @@
       "ag": 0.65441,
       "al": 1.081454,
       "last_close": 99.77,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:32:23.860765",
+      "rsi_bounce_last_price": 100.79000091552734
     },
     "JSWHL": {
       "mcap_cr": 11839.0,
@@ -37842,7 +37857,12 @@
       "ag": 0.85069,
       "al": 1.072835,
       "last_close": 135.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:32:28.038443",
+      "rsi_bounce_last_price": 136.99000549316406
     },
     "VINDHYATEL": {
       "mcap_cr": 2843.0,
