@@ -3503,7 +3503,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 216.5,
     "ref_low": 193.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-17T05:30:12.492043",
+    "fno_low_breach_last_price": 189.5
   },
   "ADL": {
     "trigger_date": "2026-12-14",

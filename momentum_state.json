@@ -11148,7 +11148,11 @@
       "rsi_al": 12.360159,
       "rs_rank": 90.0,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "vol_breakout_last_alert": "2026-12-17T05:31:01.438126",
+      "vol_breakout_last_price": 2635.0
     },
     "INOXWIND": {
       "sma50": 59.217999954223636,
@@ -29610,7 +29614,12 @@
       "rsi_ema_200": 51.2556,
       "ag": 0.583066,
       "al": 0.846867,
-      "last_close": 79.1
+      "last_close": 79.1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:32:13.352324",
+      "rsi_bounce_last_price": 81.25
     },
     "LLOYDSENT": {
       "mcap_cr": 8454.816266802218,
@@ -35879,7 +35888,12 @@
       "ag": 14.341398,
       "al": 19.89679,
       "last_close": 1674.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:32:18.210589",
+      "rsi_bounce_last_price": 1717.800048828125
     },
     "NRAIL": {
       "mcap_cr": 986.0,
