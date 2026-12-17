@@ -37449,7 +37449,12 @@
       "ag": 2.673242,
       "al": 3.988274,
       "last_close": 337.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T07:31:34.625549",
+      "rsi_bounce_last_price": 341.0
     },
     "STERTOOLS": {
       "mcap_cr": 755.0,
