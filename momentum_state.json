@@ -26966,7 +26966,12 @@
       "rsi_ema_200": 49.1261,
       "ag": 4.723904,
       "al": 4.642779,
-      "last_close": 593.75
+      "last_close": 593.75,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:17.845652",
+      "rsi_bounce_last_price": 601.7999877929688
     },
     "BSOFT": {
       "mcap_cr": 7489.483418289551,
@@ -27725,7 +27730,12 @@
       "rsi_ema_200": 49.8579,
       "ag": 0.787198,
       "al": 1.372864,
-      "last_close": 113.77
+      "last_close": 113.77,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:19.107130",
+      "rsi_bounce_last_price": 116.30999755859375
     },
     "EIDPARRY": {
       "mcap_cr": 11426.53454885786,
@@ -30061,7 +30071,12 @@
       "rsi_ema_200": 43.3054,
       "ag": 0.110223,
       "al": 0.222088,
-      "last_close": 23.25
+      "last_close": 23.25,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:20.966915",
+      "rsi_bounce_last_price": 23.5
     },
     "NEULANDLAB": {
       "mcap_cr": 29316.296365,
@@ -32675,7 +32690,12 @@
       "rsi_ema_200": 47.1798,
       "ag": 1.808465,
       "al": 4.128446,
-      "last_close": 424.3
+      "last_close": 424.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:22.909544",
+      "rsi_bounce_last_price": 431.3999938964844
     },
     "63MOONS": {
       "mcap_cr": 4246.0,
@@ -33405,7 +33425,12 @@
       "ag": 3.196564,
       "al": 2.751519,
       "last_close": 318.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:24.486440",
+      "rsi_bounce_last_price": 319.8999938964844
     },
     "BOSCH-HCIL": {
       "mcap_cr": 4704.0,
@@ -36620,7 +36645,12 @@
       "ag": 4.433241,
       "al": 7.054528,
       "last_close": 559.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:27.549024",
+      "rsi_bounce_last_price": 559.0999755859375
     },
     "RML": {
       "mcap_cr": 3169.0,
@@ -37747,7 +37777,12 @@
       "ag": 0.82033,
       "al": 1.126293,
       "last_close": 133.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:29.636701",
+      "rsi_bounce_last_price": 136.0
     },
     "UDS": {
       "mcap_cr": 1438.0,
@@ -37887,7 +37922,12 @@
       "ag": 64.05577,
       "al": 55.457535,
       "last_close": 7340.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:31:30.783314",
+      "rsi_bounce_last_price": 7348.0
     },
     "VALIANTORG": {
       "mcap_cr": 936.0,
@@ -43091,10 +43131,14 @@
       "AGARIND": {
         "price": 395.0,
         "at": "10:48"
+      },
+      "WSI": {
+        "price": 67.74,
+        "at": "12:01"
       }
     },
     "followup": false,
-    "last_check": "11:33"
+    "last_check": "12:01"
   },
   "gapup_try": {
     "date": "2026-12-17",
