@@ -31781,7 +31781,12 @@
       "rsi_ema_200": 56.8431,
       "ag": 14.444218,
       "al": 13.734028,
-      "last_close": 1595.0
+      "last_close": 1595.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:47:48.496794",
+      "rsi_bounce_last_price": 1633.5999755859375
     },
     "TANLA": {
       "mcap_cr": 7767.8838393,
@@ -34672,7 +34677,12 @@
       "ag": 0.823707,
       "al": 1.00488,
       "last_close": 76.04,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:47:51.840667",
+      "rsi_bounce_last_price": 78.4000015258789
     },
     "INDSWFTLAB": {
       "mcap_cr": 2786.0,
@@ -34981,7 +34991,12 @@
       "ag": 1.568613,
       "al": 2.866144,
       "last_close": 219.94,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:47:53.351442",
+      "rsi_bounce_last_price": 221.7899932861328
     },
     "KAPSTON": {
       "mcap_cr": 1778.0,
@@ -36860,7 +36875,12 @@
       "ag": 0.489987,
       "al": 0.910986,
       "last_close": 85.11,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:47:56.360044",
+      "rsi_bounce_last_price": 87.56999969482422
     },
     "SARVESHWAR": {
       "mcap_cr": 417.0,
@@ -43049,7 +43069,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:48"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-17",
