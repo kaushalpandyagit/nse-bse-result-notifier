@@ -28499,7 +28499,12 @@
       "rsi_ema_200": 49.8339,
       "ag": 3.828349,
       "al": 6.378121,
-      "last_close": 721.35
+      "last_close": 721.35,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:47:59.708723",
+      "rsi_bounce_last_price": 733.0499877929688
     },
     "HCC": {
       "mcap_cr": 3821.8039424279104,
@@ -29811,7 +29816,12 @@
       "rsi_ema_200": 51.8664,
       "ag": 2.132175,
       "al": 2.735199,
-      "last_close": 280.8
+      "last_close": 280.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:48:01.236423",
+      "rsi_bounce_last_price": 284.79998779296875
     },
     "MASTEK": {
       "mcap_cr": 4866.978130493335,
@@ -33105,7 +33115,12 @@
       "ag": 0.406467,
       "al": 0.817333,
       "last_close": 80.82,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:48:04.084883",
+      "rsi_bounce_last_price": 81.0
     },
     "ARIS": {
       "mcap_cr": 1680.0,
@@ -33147,7 +33162,12 @@
       "ag": 4.378989,
       "al": 4.324953,
       "last_close": 364.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:48:05.272031",
+      "rsi_bounce_last_price": 364.95001220703125
     },
     "ASKAUTOLTD": {
       "mcap_cr": 12159.0,
@@ -33863,7 +33883,12 @@
       "ag": 2.334384,
       "al": 2.836559,
       "last_close": 398.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:48:07.346314",
+      "rsi_bounce_last_price": 401.0
     },
     "DODLA": {
       "mcap_cr": 6348.0,
@@ -34139,7 +34164,12 @@
       "ag": 1.848849,
       "al": 3.64395,
       "last_close": 408.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:48:08.682551",
+      "rsi_bounce_last_price": 411.6499938964844
     },
     "FROG": {
       "mcap_cr": 459.0,
@@ -38078,7 +38108,12 @@
       "ag": 19.578161,
       "al": 21.126493,
       "last_close": 3505.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:48:12.144342",
+      "rsi_bounce_last_price": 3515.0
     },
     "VHLTD": {
       "mcap_cr": 1049.0,
@@ -43251,7 +43286,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:18"
   },
   "gapup_try": {
     "date": "2026-12-17",

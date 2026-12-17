@@ -22,10 +22,12 @@
   "custom_alert_BASILIC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-15T08:45:56.758891",
-    "custom_last_price": 131.0,
+    "custom_last_alert": "2026-12-17T08:45:55.717822",
+    "custom_last_price": 135.5500030517578,
     "session_date": "2026-12-17",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BEACON_price": {
     "alerted": false,
@@ -153,10 +155,12 @@
   "custom_alert_SPCL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T08:46:04.807721",
-    "custom_last_price": 42.150001525878906,
+    "custom_last_alert": "2026-12-17T08:46:04.036388",
+    "custom_last_price": 41.29999923706055,
     "session_date": "2026-12-17",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_SSEGL_price": {
     "alerted": false,
@@ -165,10 +169,12 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T08:46:06.152476",
-    "custom_last_price": 88.75,
+    "custom_last_alert": "2026-12-17T08:46:05.833667",
+    "custom_last_price": 85.8499984741211,
     "session_date": "2026-12-17",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_CIRCULAR_news": {
     "alerted": true,
@@ -365,10 +371,12 @@
   "custom_alert_BASILIC_open_change_rs": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-15T08:45:56.102577",
-    "custom_last_price": 131.0,
+    "custom_last_alert": "2026-12-17T08:45:54.986467",
+    "custom_last_price": 135.5500030517578,
     "session_date": "2026-12-17",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
@@ -2608,5 +2616,13 @@
     "baseline_rsi": null,
     "mcap_cr": 908.247748192709,
     "exchange": "NSE"
+  },
+  "arb_AMAGI": {
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H2"
+    ],
+    "spread_last_alert": "2026-12-17T08:48:22.957067",
+    "spread_last_price": 2.671757884567236
   }
 }

@@ -1995,7 +1995,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 66.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-17T08:46:25.648523",
+    "em_high_breach_last_price": 80.19999694824219
   },
   "UNIINFO": {
     "trigger_date": "2026-12-16",
