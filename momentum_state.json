@@ -6385,7 +6385,11 @@
       "rsi_al": 2.484203,
       "rs_rank": 99.8,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-17T09:16:29.666949",
+      "rsi_high60_last_price": 421.0
     },
     "DOMS": {
       "sma50": 2095.7519873046876,
@@ -11153,7 +11157,9 @@
         "H2"
       ],
       "vol_breakout_last_alert": "2026-12-17T07:01:48.944095",
-      "vol_breakout_last_price": 2675.89990234375
+      "vol_breakout_last_price": 2675.89990234375,
+      "rsi_high60_last_alert": "2026-12-17T09:16:39.977853",
+      "rsi_high60_last_price": 2647.800048828125
     },
     "INOXWIND": {
       "sma50": 59.217999954223636,
@@ -17189,7 +17195,11 @@
       "rsi_al": 7.549912,
       "rs_rank": 98.7,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-17T09:16:52.468509",
+      "rsi_high60_last_price": 1635.9000244140625
     },
     "PICCADIL": {
       "sma50": 542.4899969482422,
@@ -31873,7 +31883,12 @@
       "rsi_ema_200": 47.9734,
       "ag": 1.402609,
       "al": 1.130587,
-      "last_close": 127.83
+      "last_close": 127.83,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:17:19.765466",
+      "rsi_bounce_last_price": 128.0399932861328
     },
     "TARIL": {
       "mcap_cr": 8475.182506196687,
@@ -32515,7 +32530,12 @@
       "rsi_ema_200": 49.0183,
       "ag": 3.106825,
       "al": 2.69789,
-      "last_close": 532.15
+      "last_close": 532.15,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:17:21.071734",
+      "rsi_bounce_last_price": 535.0
     },
     "WAAREERTL": {
       "mcap_cr": 7319.592592125,
@@ -35262,7 +35282,12 @@
       "ag": 2.476135,
       "al": 4.440437,
       "last_close": 463.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:17:23.403415",
+      "rsi_bounce_last_price": 477.54998779296875
     },
     "KMSUGAR": {
       "mcap_cr": 312.0,
@@ -36713,7 +36738,12 @@
       "ag": 1.124666,
       "al": 1.996581,
       "last_close": 287.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:17:25.057024",
+      "rsi_bounce_last_price": 288.8500061035156
     },
     "RGL": {
       "mcap_cr": 1577.0,
@@ -38002,7 +38032,12 @@
       "ag": 1.387097,
       "al": 2.080014,
       "last_close": 129.46,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:17:26.821057",
+      "rsi_bounce_last_price": 131.8800048828125
     },
     "UNIVPHOTO": {
       "mcap_cr": 565.0,
@@ -41227,7 +41262,10 @@
     "SJVN": "2026-12-15",
     "JISLJALEQS": "2026-12-16",
     "BALAXI": "2026-12-16",
-    "HPL": "2026-12-16"
+    "HPL": "2026-12-16",
+    "TRENT": "2026-12-17",
+    "ASHOKA": "2026-12-17",
+    "MOSCHIP": "2026-12-17"
   },
   "early_universe": {
     "ENSER": {
@@ -42580,15 +42618,18 @@
     "GRANULES": "2026-12-15",
     "SHRIPISTON": "2026-12-15",
     "KAMDHENU": "2026-12-15",
-    "CHOICEIN": "2026-12-16"
+    "CHOICEIN": "2026-12-16",
+    "ANANDRATHI": "2026-12-17",
+    "HARSHA": "2026-12-17",
+    "CHALET": "2026-12-17"
   },
   "tight_scan": {
-    "date": "2026-12-16",
-    "at": "14:48",
-    "set_up": 115,
-    "priced": 101,
+    "date": "2026-12-17",
+    "at": "14:47",
+    "set_up": 134,
+    "priced": 117,
     "src": "yahoo",
-    "hits": 1
+    "hits": 3
   },
   "base_universe": {
     "INTELLECT": {
@@ -43232,21 +43273,31 @@
       "x": 1
     }
   },
-  "base_last": {},
-  "base_scan": {},
+  "base_last": {
+    "RPPINFRA": "2026-12-17",
+    "PACEDIGITK": "2026-12-17"
+  },
+  "base_scan": {
+    "date": "2026-12-17",
+    "at": "14:47",
+    "set_up": 27,
+    "priced": 25,
+    "src": "yahoo",
+    "hits": 2
+  },
   "early_scan": {
-    "date": "2026-12-16",
-    "at": "14:48",
-    "set_up": 8,
-    "priced": 4,
+    "date": "2026-12-17",
+    "at": "14:47",
+    "set_up": 5,
+    "priced": 3,
     "src": "yahoo",
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-16",
-    "at": "14:48",
-    "set_up": 122,
-    "priced": 79,
+    "date": "2026-12-17",
+    "at": "14:47",
+    "set_up": 155,
+    "priced": 108,
     "src": "yahoo",
     "hits": 3
   },
@@ -43310,7 +43361,7 @@
         "at": "13:19"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:18"
   },
   "gapup_try": {
