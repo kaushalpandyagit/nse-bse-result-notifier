@@ -124,10 +124,12 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T07:01:17.438821",
-    "custom_last_price": 171.0,
+    "custom_last_alert": "2026-12-17T04:16:04.083328",
+    "custom_last_price": 175.4499969482422,
     "session_date": "2026-12-17",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
     "alerted": false,

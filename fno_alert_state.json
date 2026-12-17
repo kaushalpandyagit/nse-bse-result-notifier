@@ -181,7 +181,13 @@
     "trigger_date": "2026-12-16",
     "ref_high": 3973.8,
     "ref_low": 3815.2,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-17T04:16:10.487184",
+    "fno_high_breach_last_price": 3984.300048828125
   },
   "AVANTEL": {
     "trigger_date": "2026-10-26",

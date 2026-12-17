@@ -25366,7 +25366,12 @@
       "rsi_al": 2.041004,
       "rs_rank": 99.6,
       "session_date": "2026-12-17",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-17T04:17:14.829250",
+      "ema21_pullback_last_price": 284.0,
+      "ema21_sent": true
     },
     "WESTLIFE": {
       "sma50": 616.258994140625,
@@ -31145,7 +31150,12 @@
       "rsi_ema_200": 51.2603,
       "ag": 9.44672,
       "al": 11.92753,
-      "last_close": 1141.4
+      "last_close": 1141.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:17:27.733431",
+      "rsi_bounce_last_price": 1156.800048828125
     },
     "SFL": {
       "mcap_cr": 5853.2976304,
@@ -34299,7 +34309,12 @@
       "ag": 3.053987,
       "al": 4.200039,
       "last_close": 339.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:17:29.953110",
+      "rsi_bounce_last_price": 343.95001220703125
     },
     "GULFOILLUB": {
       "mcap_cr": 5519.0,
@@ -35004,7 +35019,12 @@
       "ag": 2.011472,
       "al": 2.544048,
       "last_close": 205.34,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:17:31.486113",
+      "rsi_bounce_last_price": 207.8800048828125
     },
     "KINGFA": {
       "mcap_cr": 8386.0,
@@ -35382,7 +35402,12 @@
       "ag": 3.372754,
       "al": 3.318719,
       "last_close": 445.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:17:32.770773",
+      "rsi_bounce_last_price": 450.0
     },
     "MARINE": {
       "mcap_cr": 6334.0,
@@ -37107,7 +37132,12 @@
       "ag": 2.50562,
       "al": 3.680289,
       "last_close": 411.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:17:34.461175",
+      "rsi_bounce_last_price": 413.6000061035156
     },
     "SOLARA": {
       "mcap_cr": 2976.0,
