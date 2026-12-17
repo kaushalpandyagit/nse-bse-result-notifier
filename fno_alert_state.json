@@ -3581,7 +3581,13 @@
     "trigger_date": "2026-12-15",
     "ref_high": 136.49,
     "ref_low": 126.95,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-17T06:16:12.724236",
+    "fno_low_breach_last_price": 126.79000091552734
   },
   "CPEDU": {
     "trigger_date": "2026-12-15",

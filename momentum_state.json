@@ -32960,7 +32960,12 @@
       "ag": 3.439796,
       "al": 3.680199,
       "last_close": 525.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:17:41.856014",
+      "rsi_bounce_last_price": 532.9500122070312
     },
     "ANDHRAPAP": {
       "mcap_cr": 1200.0,
@@ -36596,7 +36601,12 @@
       "ag": 1.331438,
       "al": 1.543518,
       "last_close": 142.38,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:17:45.413781",
+      "rsi_bounce_last_price": 145.6300048828125
     },
     "RISHABH": {
       "mcap_cr": 2327.0,
