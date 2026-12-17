@@ -763,7 +763,7 @@
     "price_change_pct": 2.46,
     "deliv_pct": 94.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Expired"
   },
   "GHCL": {
     "trigger_date": "2026-12-02",
@@ -1353,7 +1353,7 @@
     "price_change_pct": -2.48,
     "deliv_pct": 65.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Expired"
   },
   "KRITINUT": {
     "trigger_date": "2026-12-09",
@@ -2035,7 +2035,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 69.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-17T03:46:14.030790",
+    "em_high_breach_last_price": 35.70000076293945
   },
   "SCHAEFFLER": {
     "trigger_date": "2026-12-16",
@@ -2055,7 +2061,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 100.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-17",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-17T03:46:15.280590",
+    "em_high_breach_last_price": 228.8800048828125
   },
   "BAJAJINDEF": {
     "trigger_date": "2026-12-16",
