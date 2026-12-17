@@ -26874,7 +26874,12 @@
       "rsi_ema_200": 47.2549,
       "ag": 3.231406,
       "al": 4.431971,
-      "last_close": 510.5
+      "last_close": 510.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:47:27.709384",
+      "rsi_bounce_last_price": 512.9000244140625
     },
     "BLS": {
       "mcap_cr": 10710.959684325,
@@ -31347,7 +31352,12 @@
       "rsi_ema_200": 49.0514,
       "ag": 6.438136,
       "al": 6.318169,
-      "last_close": 836.65
+      "last_close": 836.65,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:47:29.826125",
+      "rsi_bounce_last_price": 854.8499755859375
     },
     "SJS": {
       "mcap_cr": 7049.60977545,
@@ -33505,7 +33515,12 @@
       "ag": 1.700164,
       "al": 3.169207,
       "last_close": 264.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:47:31.592860",
+      "rsi_bounce_last_price": 275.5
     },
     "CORONA": {
       "mcap_cr": 13350.0,
@@ -34632,7 +34647,12 @@
       "ag": 3.28743,
       "al": 4.898675,
       "last_close": 308.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T04:47:33.266077",
+      "rsi_bounce_last_price": 314.1000061035156
     },
     "INFINIUM": {
       "mcap_cr": 492.0,
@@ -42965,9 +42985,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-17",
-    "sent": {},
+    "sent": {
+      "HILTON": {
+        "price": 18.2,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-17",
