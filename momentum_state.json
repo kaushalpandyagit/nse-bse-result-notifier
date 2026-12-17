@@ -30733,7 +30733,12 @@
       "rsi_ema_200": 53.513,
       "ag": 2.700996,
       "al": 3.651144,
-      "last_close": 319.85
+      "last_close": 319.85,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:03:23.666664",
+      "rsi_bounce_last_price": 327.75
     },
     "RAILTEL": {
       "mcap_cr": 7353.982638409474,
@@ -30876,7 +30881,12 @@
       "rsi_ema_200": 51.9512,
       "ag": 3.07803,
       "al": 4.708017,
-      "last_close": 307.65
+      "last_close": 307.65,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:03:25.028439",
+      "rsi_bounce_last_price": 312.6499938964844
     },
     "REFEX": {
       "mcap_cr": 2764.019423060623,
@@ -33448,7 +33458,12 @@
       "ag": 1.904694,
       "al": 1.851627,
       "last_close": 151.47,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:03:27.742078",
+      "rsi_bounce_last_price": 152.3800048828125
     },
     "BODALCHEM": {
       "mcap_cr": 1740.0,
@@ -36820,7 +36835,12 @@
       "ag": 5.974014,
       "al": 5.347367,
       "last_close": 860.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:03:31.462514",
+      "rsi_bounce_last_price": 871.0499877929688
     },
     "RSYSTEMS": {
       "mcap_cr": 3147.0,
@@ -37166,7 +37186,12 @@
       "ag": 9.956036,
       "al": 17.378662,
       "last_close": 1366.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T09:03:32.936883",
+      "rsi_bounce_last_price": 1374.4000244140625
     },
     "SEJALLTD": {
       "mcap_cr": 988.0,
