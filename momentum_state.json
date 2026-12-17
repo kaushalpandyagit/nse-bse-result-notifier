@@ -34602,7 +34602,12 @@
       "ag": 0.219568,
       "al": 0.415755,
       "last_close": 33.72,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:03:27.133940",
+      "rsi_bounce_last_price": 34.04999923706055
     },
     "IMPAL": {
       "mcap_cr": 1347.0,
@@ -35641,7 +35646,12 @@
       "ag": 0.201356,
       "al": 0.340154,
       "last_close": 33.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:03:29.114315",
+      "rsi_bounce_last_price": 35.279998779296875
     },
     "MMP": {
       "mcap_cr": 1080.0,
@@ -35833,7 +35843,12 @@
       "ag": 1.348697,
       "al": 1.551525,
       "last_close": 228.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T06:03:30.617004",
+      "rsi_bounce_last_price": 228.60000610351562
     },
     "NAHARSPING": {
       "mcap_cr": 1018.0,
@@ -43069,7 +43084,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:33"
   },
   "gapup_try": {
     "date": "2026-12-17",
