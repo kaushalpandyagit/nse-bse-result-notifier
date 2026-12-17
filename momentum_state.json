@@ -26050,7 +26050,12 @@
       "rsi_ema_200": 49.1727,
       "ag": 2.786147,
       "al": 3.335473,
-      "last_close": 444.2
+      "last_close": 444.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T08:31:05.366377",
+      "rsi_bounce_last_price": 447.3500061035156
     },
     "AARTIPHARM": {
       "mcap_cr": 10426.365341512525,
