@@ -27144,7 +27144,12 @@
       "rsi_ema_200": 54.4216,
       "ag": 2.492209,
       "al": 2.495728,
-      "last_close": 381.6
+      "last_close": 381.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:18:04.410597",
+      "rsi_bounce_last_price": 382.29998779296875
     },
     "CELLO": {
       "mcap_cr": 7696.493566125,
@@ -30164,7 +30169,12 @@
       "rsi_ema_200": 52.1325,
       "ag": 12.343043,
       "al": 14.290829,
-      "last_close": 1770.2
+      "last_close": 1770.2,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:18:06.903111",
+      "rsi_bounce_last_price": 1771.199951171875
     },
     "NUVOCO": {
       "mcap_cr": 11743.293874658368,
@@ -30463,7 +30473,12 @@
       "rsi_ema_200": 52.7828,
       "ag": 6.516266,
       "al": 7.774597,
-      "last_close": 1122.5
+      "last_close": 1122.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:18:08.427161",
+      "rsi_bounce_last_price": 1131.5
     },
     "PNCINFRA": {
       "mcap_cr": 3219.56652075,
@@ -37584,7 +37599,12 @@
       "ag": 10.556357,
       "al": 14.216762,
       "last_close": 1932.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-17T05:18:16.504939",
+      "rsi_bounce_last_price": 1949.9000244140625
     },
     "TIRUPATIFL": {
       "mcap_cr": 937.0,
@@ -43004,10 +43024,18 @@
       "HILTON": {
         "price": 18.2,
         "at": "10:17"
+      },
+      "TRENT": {
+        "price": 3231.0,
+        "at": "10:48"
+      },
+      "AGARIND": {
+        "price": 395.0,
+        "at": "10:48"
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "10:48"
   },
   "gapup_try": {
     "date": "2026-12-17",
