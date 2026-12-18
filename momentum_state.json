@@ -27066,7 +27066,12 @@
       "rsi_ema_200": 46.5758,
       "ag": 1.610868,
       "al": 3.128785,
-      "last_close": 339.3
+      "last_close": 339.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:17:20.563942",
+      "rsi_bounce_last_price": 347.3999938964844
     },
     "CEMPRO": {
       "mcap_cr": 24819.643261042747,
@@ -30262,7 +30267,12 @@
       "rsi_ema_200": 53.1524,
       "ag": 0.147208,
       "al": 0.208895,
-      "last_close": 13.7
+      "last_close": 13.7,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:17:22.620667",
+      "rsi_bounce_last_price": 13.859999656677246
     },
     "PDSL": {
       "mcap_cr": 6601.632007451248,
@@ -33367,7 +33377,12 @@
       "ag": 0.939227,
       "al": 1.564243,
       "last_close": 269.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:17:25.387847",
+      "rsi_bounce_last_price": 276.29998779296875
     },
     "CARRARO": {
       "mcap_cr": 2954.0,
@@ -34575,7 +34590,12 @@
       "ag": 0.974118,
       "al": 1.099617,
       "last_close": 163.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:17:27.059524",
+      "rsi_bounce_last_price": 163.72000122070312
     },
     "MOBIKWIK": {
       "mcap_cr": 1743.0,
@@ -38138,7 +38158,7 @@
     "date": "2026-12-18",
     "sent": {},
     "followup": false,
-    "last_check": "10:32"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-18",
