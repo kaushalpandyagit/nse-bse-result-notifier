@@ -4617,7 +4617,11 @@
       "rsi_al": 44.502985,
       "rs_rank": 91.9,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-18T06:46:40.342607",
+      "zanger_last_price": 5181.39990234375
     },
     "CERA": {
       "sma50": 4901.874013671875,
@@ -10107,7 +10111,11 @@
       "rsi_al": 4.033583,
       "rs_rank": 91.0,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-18T06:47:04.697006",
+      "zanger_last_price": 578.9500122070312
     },
     "HONAUT": {
       "sma50": 30465.7,
@@ -29215,7 +29223,12 @@
       "rsi_ema_200": 45.2299,
       "ag": 18.072347,
       "al": 35.993656,
-      "last_close": 2595.8999
+      "last_close": 2595.8999,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T06:48:00.656348",
+      "rsi_bounce_last_price": 2640.0
     },
     "KEC": {
       "mcap_cr": 8044.564324951172,
@@ -33379,7 +33392,12 @@
       "ag": 8.554184,
       "al": 14.857615,
       "last_close": 1617.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T06:48:04.189124",
+      "rsi_bounce_last_price": 1646.5999755859375
     },
     "CANTABIL": {
       "mcap_cr": 2182.0,
@@ -38191,9 +38209,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-18",
-    "sent": {},
+    "sent": {
+      "JSLL": {
+        "price": 319.85,
+        "at": "12:18"
+      }
+    },
     "followup": false,
-    "last_check": "11:48"
+    "last_check": "12:18"
   },
   "gapup_try": {
     "date": "2026-12-18",

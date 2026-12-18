@@ -3683,7 +3683,13 @@
     "trigger_date": "2026-12-17",
     "ref_high": 4064.4,
     "ref_low": 3787.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T06:46:21.227534",
+    "fno_low_breach_last_price": 3782.39990234375
   },
   "VIDHIING": {
     "trigger_date": "2026-12-17",
