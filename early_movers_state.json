@@ -327,7 +327,13 @@
     "price_change_pct": -2.38,
     "deliv_pct": 69.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-18T05:30:02.844498",
+    "em_low_breach_last_price": 80.04000091552734
   },
   "VGUARD": {
     "trigger_date": "2026-11-30",

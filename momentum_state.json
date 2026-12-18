@@ -34009,7 +34009,12 @@
       "ag": 1.729876,
       "al": 1.981621,
       "last_close": 354.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:31:26.700037",
+      "rsi_bounce_last_price": 362.0
     },
     "GKWLIMITED": {
       "mcap_cr": 985.0,
