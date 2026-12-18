@@ -120,11 +120,12 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-18T04:16:00.735830",
-    "custom_last_price": 62.0,
+    "custom_last_alert": "2026-12-18T08:30:05.002784",
+    "custom_last_price": 63.0,
     "session_date": "2026-12-18",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {

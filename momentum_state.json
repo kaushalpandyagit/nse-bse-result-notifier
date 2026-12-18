@@ -25562,7 +25562,12 @@
       "rsi_al": 6.57298,
       "rs_rank": 90.6,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "vcp_breakout_last_alert": "2026-12-18T08:31:07.912695",
+      "vcp_breakout_last_price": 1125.5,
+      "vcp_sent": true
     },
     "ZAGGLE": {
       "sma50": 162.66580017089845,
@@ -30731,7 +30736,12 @@
       "rsi_ema_200": 46.4497,
       "ag": 10.132053,
       "al": 16.592878,
-      "last_close": 2211.7
+      "last_close": 2211.7,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T08:31:14.607674",
+      "rsi_bounce_last_price": 2216.0
     },
     "RAYMONDLSL": {
       "mcap_cr": 3873.6081804,

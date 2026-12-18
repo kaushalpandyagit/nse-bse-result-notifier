@@ -3521,7 +3521,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 77.0,
     "ref_low": 67.27,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T08:30:13.394399",
+    "fno_low_breach_last_price": 67.0
   },
   "SAYAJIIND": {
     "trigger_date": "2026-12-14",
