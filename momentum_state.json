@@ -23310,7 +23310,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 2.095065,
       "rsi_al": 1.411691,
-      "rs_rank": 85.7
+      "rs_rank": 85.7,
+      "session_date": "2026-12-18",
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-18T04:18:20.165355",
+      "ema21_pullback_last_price": 131.4600067138672,
+      "ema21_sent": true
     },
     "THYROCARE": {
       "sma50": 502.3710003662109,
@@ -27970,7 +27977,12 @@
       "rsi_ema_200": 50.3978,
       "ag": 2.530313,
       "al": 2.198953,
-      "last_close": 293.85
+      "last_close": 293.85,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:18:44.084220",
+      "rsi_bounce_last_price": 295.8500061035156
     },
     "GABRIEL": {
       "mcap_cr": 29063.246398963,
@@ -30462,7 +30474,12 @@
       "rsi_ema_200": 50.6754,
       "ag": 3.429641,
       "al": 4.476028,
-      "last_close": 383.85
+      "last_close": 383.85,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:18:47.335246",
+      "rsi_bounce_last_price": 387.1000061035156
     },
     "PREMIERENE": {
       "mcap_cr": 34541.816701606454,
@@ -31322,7 +31339,12 @@
       "rsi_ema_200": 57.2428,
       "ag": 12.814862,
       "al": 13.782242,
-      "last_close": 888.35
+      "last_close": 888.35,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:18:48.946457",
+      "rsi_bounce_last_price": 889.2999877929688
     },
     "SMLMAH": {
       "mcap_cr": 7896.5570088,
@@ -32811,7 +32833,12 @@
       "ag": 7.59641,
       "al": 8.55648,
       "last_close": 1399.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:18:51.932994",
+      "rsi_bounce_last_price": 1425.699951171875
     },
     "AMANTA": {
       "mcap_cr": 850.0,
@@ -33700,7 +33727,12 @@
       "ag": 1.861791,
       "al": 1.974957,
       "last_close": 289.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:18:54.832796",
+      "rsi_bounce_last_price": 291.6000061035156
     },
     "DWARKESH": {
       "mcap_cr": 873.0,
@@ -34032,7 +34064,12 @@
       "ag": 0.125252,
       "al": 0.217872,
       "last_close": 51.96,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:18:56.788470",
+      "rsi_bounce_last_price": 52.970001220703125
     },
     "GUFICBIO": {
       "mcap_cr": 4153.0,
@@ -34219,7 +34256,12 @@
       "ag": 0.164605,
       "al": 0.268035,
       "last_close": 27.32,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:18:58.268573",
+      "rsi_bounce_last_price": 27.56999969482422
     },
     "IGPL": {
       "mcap_cr": 1631.0,

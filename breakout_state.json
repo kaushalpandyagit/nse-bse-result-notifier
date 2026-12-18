@@ -68,10 +68,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-17T08:01:18.173420",
-    "custom_last_price": 110.0,
+    "custom_last_alert": "2026-12-18T04:15:57.463663",
+    "custom_last_price": 105.6500015258789,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_GPIL_news": {
     "alerted": false,
@@ -112,18 +114,22 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-17T07:01:12.187382",
-    "custom_last_price": 59.400001525878906,
+    "custom_last_alert": "2026-12-18T04:16:00.735830",
+    "custom_last_price": 62.0,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-17T08:01:20.280659",
-    "custom_last_price": 173.0,
+    "custom_last_alert": "2026-12-18T04:16:02.296394",
+    "custom_last_price": 178.0,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
     "alerted": false,

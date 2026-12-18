@@ -3647,7 +3647,13 @@
     "trigger_date": "2026-12-16",
     "ref_high": 432.15,
     "ref_low": 425.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-18T04:16:24.028874",
+    "fno_high_breach_last_price": 435.6499938964844
   },
   "SIEMENS": {
     "trigger_date": "2026-12-17",
@@ -3707,7 +3713,13 @@
     "trigger_date": "2026-12-17",
     "ref_high": 142.4,
     "ref_low": 134.51,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-18T04:16:30.164898",
+    "fno_high_breach_last_price": 145.0
   },
   "RPPINFRA": {
     "trigger_date": "2026-12-17",
