@@ -2039,7 +2039,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 61.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-18T04:30:17.803276",
+    "em_high_breach_last_price": 2237.300048828125
   },
   "KHAICHEM": {
     "trigger_date": "2026-12-17",

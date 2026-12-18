@@ -3353,7 +3353,13 @@
     "trigger_date": "2026-12-14",
     "ref_high": 28.49,
     "ref_low": 26.73,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T04:30:02.840023",
+    "fno_low_breach_last_price": 26.649999618530273
   },
   "KHADIM": {
     "trigger_date": "2026-12-11",
@@ -3587,7 +3593,13 @@
     "trigger_date": "2026-12-15",
     "ref_high": 181.0,
     "ref_low": 172.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T04:30:06.441238",
+    "fno_low_breach_last_price": 170.27999877929688
   },
   "BIMETAL": {
     "trigger_date": "2026-12-15",
@@ -3599,7 +3611,13 @@
     "trigger_date": "2026-12-17",
     "ref_high": 48.75,
     "ref_low": 47.27,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-18T04:30:08.450136",
+    "fno_high_breach_last_price": 48.790000915527344
   },
   "KJMCFIN": {
     "trigger_date": "2026-12-16",

@@ -29313,7 +29313,12 @@
       "rsi_ema_200": 57.1689,
       "ag": 4.678304,
       "al": 5.327859,
-      "last_close": 688.05
+      "last_close": 688.05,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:31:56.779670",
+      "rsi_bounce_last_price": 709.4500122070312
     },
     "KNRCON": {
       "mcap_cr": 2787.034843087006,
