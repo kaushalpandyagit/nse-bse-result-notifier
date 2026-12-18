@@ -27058,7 +27058,12 @@
       "rsi_ema_200": 54.5541,
       "ag": 2.492209,
       "al": 2.495728,
-      "last_close": 381.6
+      "last_close": 381.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T06:31:20.311416",
+      "rsi_bounce_last_price": 385.1499938964844
     },
     "CELLO": {
       "mcap_cr": 7698.749086512637,

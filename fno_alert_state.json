@@ -3299,7 +3299,13 @@
     "trigger_date": "2026-12-10",
     "ref_high": 2236.0,
     "ref_low": 2180.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T06:29:55.158943",
+    "fno_low_breach_last_price": 2178.0
   },
   "MGEL": {
     "trigger_date": "2026-12-10",
@@ -3719,7 +3725,13 @@
     "trigger_date": "2026-12-17",
     "ref_high": 661.8,
     "ref_low": 623.75,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T06:30:01.317054",
+    "fno_low_breach_last_price": 621.5
   },
   "SUPREMEIND": {
     "trigger_date": "2026-12-17",
