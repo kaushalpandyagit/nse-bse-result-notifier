@@ -17,18 +17,22 @@
   "custom_alert_ALLETEC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-16T08:45:58.455789",
-    "custom_last_price": 112.75,
+    "custom_last_alert": "2026-12-18T08:45:54.390741",
+    "custom_last_price": 111.5,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BASILIC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-17T08:45:55.717822",
-    "custom_last_price": 135.5500030517578,
+    "custom_last_alert": "2026-12-18T08:45:56.316379",
+    "custom_last_price": 133.5,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BEACON_price": {
     "alerted": false,
@@ -170,10 +174,12 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-17T08:46:05.833667",
-    "custom_last_price": 85.8499984741211,
+    "custom_last_alert": "2026-12-18T08:46:01.414690",
+    "custom_last_price": 83.9000015258789,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_CIRCULAR_news": {
     "alerted": true,
@@ -370,10 +376,12 @@
   "custom_alert_BASILIC_open_change_rs": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-17T08:45:54.986467",
-    "custom_last_price": 135.5500030517578,
+    "custom_last_alert": "2026-12-18T08:45:55.523580",
+    "custom_last_price": 133.5,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
