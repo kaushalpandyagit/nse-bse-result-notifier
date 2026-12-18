@@ -26190,7 +26190,12 @@
       "rsi_ema_200": 53.0285,
       "ag": 4.575742,
       "al": 5.346311,
-      "last_close": 475.45
+      "last_close": 475.45,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T06:18:42.964692",
+      "rsi_bounce_last_price": 494.8999938964844
     },
     "AETHER": {
       "mcap_cr": 26229.63062360193,
@@ -32957,7 +32962,12 @@
       "ag": 3.423555,
       "al": 7.155721,
       "last_close": 428.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T06:18:48.299286",
+      "rsi_bounce_last_price": 438.3999938964844
     },
     "ARFIN": {
       "mcap_cr": 1706.0,
@@ -38178,7 +38188,7 @@
     "date": "2026-12-18",
     "sent": {},
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:48"
   },
   "gapup_try": {
     "date": "2026-12-18",
