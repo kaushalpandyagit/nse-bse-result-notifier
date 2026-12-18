@@ -3401,7 +3401,13 @@
     "trigger_date": "2026-12-15",
     "ref_high": 554.0,
     "ref_low": 545.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-18T09:46:10.035639",
+    "fno_high_breach_last_price": 555.0
   },
   "SAIL": {
     "trigger_date": "2026-12-11",
@@ -3725,7 +3731,13 @@
     "trigger_date": "2026-12-17",
     "ref_high": 739.4,
     "ref_low": 667.25,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-18T09:46:13.636285",
+    "fno_high_breach_last_price": 739.7999877929688
   },
   "NAHARPOLY": {
     "trigger_date": "2026-12-17",

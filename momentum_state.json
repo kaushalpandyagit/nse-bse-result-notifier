@@ -1167,7 +1167,11 @@
       "rsi_al": 4.79762,
       "rs_rank": 95.5,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-18T09:46:19.223292",
+      "zanger_last_price": 936.0
     },
     "ALKYLAMINE": {
       "sma50": 1629.1680004882812,
@@ -10113,10 +10117,11 @@
       "rs_rank": 91.0,
       "session_date": "2026-12-18",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
-      "zanger_last_alert": "2026-12-18T06:47:04.697006",
-      "zanger_last_price": 578.9500122070312
+      "zanger_last_alert": "2026-12-18T09:46:42.761686",
+      "zanger_last_price": 571.7999877929688
     },
     "HONAUT": {
       "sma50": 30465.7,
@@ -20671,7 +20676,11 @@
       "rsi_al": 4.008891,
       "rs_rank": 98.5,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-18T09:47:09.788262",
+      "zanger_last_price": 951.5999755859375
     },
     "SHRIPISTON": {
       "sma50": 4334.673994140625,
@@ -26707,7 +26716,12 @@
       "rsi_ema_200": 47.7068,
       "ag": 0.909635,
       "al": 1.586564,
-      "last_close": 152.65
+      "last_close": 152.65,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:47:29.847676",
+      "rsi_bounce_last_price": 153.11000061035156
     },
     "BATAINDIA": {
       "mcap_cr": 7724.505154,
@@ -29045,7 +29059,12 @@
       "rsi_ema_200": 49.5711,
       "ag": 2.410185,
       "al": 2.915096,
-      "last_close": 352.25
+      "last_close": 352.25,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:47:31.398299",
+      "rsi_bounce_last_price": 351.8500061035156
     },
     "JKTYRE": {
       "mcap_cr": 10424.548893717954,
@@ -29567,7 +29586,12 @@
       "rsi_ema_200": 51.1418,
       "ag": 3.361745,
       "al": 4.655922,
-      "last_close": 561.8
+      "last_close": 561.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:47:32.668449",
+      "rsi_bounce_last_price": 574.2999877929688
     },
     "LLOYDSENGG": {
       "mcap_cr": 12317.157219816925,
@@ -29725,7 +29749,12 @@
       "rsi_ema_200": 48.8933,
       "ag": 3.326871,
       "al": 3.784825,
-      "last_close": 477.9
+      "last_close": 477.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:47:33.734879",
+      "rsi_bounce_last_price": 484.75
     },
     "MAPMYINDIA": {
       "mcap_cr": 4373.899874066876,
@@ -30164,7 +30193,12 @@
       "rsi_ema_200": 52.0843,
       "ag": 11.461397,
       "al": 13.441478,
-      "last_close": 1767.8
+      "last_close": 1767.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:47:35.088500",
+      "rsi_bounce_last_price": 1780.0
     },
     "NUVOCO": {
       "mcap_cr": 11677.220858316632,
@@ -33198,7 +33232,12 @@
       "ag": 1.13682,
       "al": 1.749194,
       "last_close": 143.31,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:47:37.372350",
+      "rsi_bounce_last_price": 148.63999938964844
     },
     "AVTNPL": {
       "mcap_cr": 1586.0,
