@@ -609,10 +609,11 @@
       "rs_rank": 93.8,
       "session_date": "2026-12-18",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
-      "zanger_last_alert": "2026-12-18T05:01:36.083812",
-      "zanger_last_price": 1389.0
+      "zanger_last_alert": "2026-12-18T09:30:07.535064",
+      "zanger_last_price": 1373.0
     },
     "ACI": {
       "sma50": 464.35100036621094,
@@ -20277,7 +20278,11 @@
       "rsi_al": 1.453029,
       "rs_rank": 95.3,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-18T09:31:00.515270",
+      "rsi_high60_last_price": 335.54998779296875
     },
     "SHAILY": {
       "sma50": 3181.9320166015623,
@@ -28323,7 +28328,12 @@
       "rsi_ema_200": 48.5139,
       "ag": 7.744505,
       "al": 11.66364,
-      "last_close": 1740.9
+      "last_close": 1740.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:31:22.792940",
+      "rsi_bounce_last_price": 1740.0
     },
     "GRSE": {
       "mcap_cr": 24950.572238671873,
@@ -28978,7 +28988,12 @@
       "rsi_ema_200": 51.2536,
       "ag": 0.692016,
       "al": 0.602568,
-      "last_close": 94.02
+      "last_close": 94.02,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:31:24.242830",
+      "rsi_bounce_last_price": 94.87999725341797
     },
     "JBMA": {
       "mcap_cr": 10217.734387430713,
@@ -31094,7 +31109,12 @@
       "rsi_ema_200": 49.2658,
       "ag": 1.850004,
       "al": 2.101465,
-      "last_close": 202.22
+      "last_close": 202.22,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:31:26.202097",
+      "rsi_bounce_last_price": 204.67999267578125
     },
     "SARDAEN": {
       "mcap_cr": 16010.44321752646,
@@ -32627,7 +32647,12 @@
       "rsi_ema_200": 49.7258,
       "ag": 6.024951,
       "al": 5.849318,
-      "last_close": 555.0
+      "last_close": 555.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:31:27.705959",
+      "rsi_bounce_last_price": 562.2999877929688
     },
     "ZENTEC": {
       "mcap_cr": 16621.673342542017,
