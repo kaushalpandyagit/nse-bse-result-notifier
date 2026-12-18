@@ -1929,7 +1929,13 @@
     "price_change_pct": 2.38,
     "deliv_pct": 94.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-18T03:46:29.243189",
+    "em_low_breach_last_price": 34.0099983215332
   },
   "SCHAEFFLER": {
     "trigger_date": "2026-12-16",
