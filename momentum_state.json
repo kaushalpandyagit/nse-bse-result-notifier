@@ -34397,7 +34397,12 @@
       "ag": 0.607667,
       "al": 1.109922,
       "last_close": 98.29,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T04:47:50.306452",
+      "rsi_bounce_last_price": 100.0
     },
     "KABRAEXTRU": {
       "mcap_cr": 2923.0,
@@ -38114,7 +38119,7 @@
     "date": "2026-12-18",
     "sent": {},
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-18",

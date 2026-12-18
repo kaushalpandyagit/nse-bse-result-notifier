@@ -102,10 +102,12 @@
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-11-02T18:52:58.103212",
-    "custom_last_price": NaN,
+    "custom_last_alert": "2026-12-18T04:46:07.917883",
+    "custom_last_price": 109.5,
     "session_date": "2026-12-18",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_LAKSHYA_price": {
     "alerted": false,
