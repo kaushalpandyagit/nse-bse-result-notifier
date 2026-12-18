@@ -30311,7 +30311,12 @@
       "rsi_ema_200": 50.1933,
       "ag": 3.267287,
       "al": 3.848035,
-      "last_close": 242.47
+      "last_close": 242.47,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T06:02:36.357695",
+      "rsi_bounce_last_price": 248.75999450683594
     },
     "PGEL": {
       "mcap_cr": 16294.966525,
@@ -32600,7 +32605,12 @@
       "rsi_ema_200": 46.555,
       "ag": 2.116483,
       "al": 3.559732,
-      "last_close": 432.4
+      "last_close": 432.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T06:02:37.753670",
+      "rsi_bounce_last_price": 436.3999938964844
     },
     "63MOONS": {
       "mcap_cr": 4246.0,
@@ -38168,7 +38178,7 @@
     "date": "2026-12-18",
     "sent": {},
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-18",
