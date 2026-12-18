@@ -3713,7 +3713,13 @@
     "trigger_date": "2026-12-17",
     "ref_high": 234.0,
     "ref_low": 214.5,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T07:46:14.932274",
+    "fno_low_breach_last_price": 209.0
   },
   "GODIGIT": {
     "trigger_date": "2026-12-17",
