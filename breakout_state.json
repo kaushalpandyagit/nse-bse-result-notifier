@@ -69,11 +69,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-18T04:15:57.463663",
-    "custom_last_price": 105.6500015258789,
+    "custom_last_alert": "2026-12-18T07:16:08.454818",
+    "custom_last_price": 108.48999786376953,
     "session_date": "2026-12-18",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_GPIL_news": {
