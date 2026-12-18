@@ -608,7 +608,11 @@
       "rsi_al": 4.926845,
       "rs_rank": 93.8,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-18T05:01:36.083812",
+      "zanger_last_price": 1389.0
     },
     "ACI": {
       "sma50": 464.35100036621094,
@@ -29879,7 +29883,12 @@
       "rsi_ema_200": 55.8399,
       "ag": 1.931237,
       "al": 3.833401,
-      "last_close": 362.95
+      "last_close": 362.95,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:02:33.892202",
+      "rsi_bounce_last_price": 369.1000061035156
     },
     "NBCC": {
       "mcap_cr": 19747.799835205078,
@@ -33475,7 +33484,12 @@
       "ag": 2.039439,
       "al": 2.942835,
       "last_close": 271.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:02:36.693676",
+      "rsi_bounce_last_price": 276.0
     },
     "CORONA": {
       "mcap_cr": 13350.0,
@@ -34608,7 +34622,12 @@
       "ag": 0.743478,
       "al": 1.278784,
       "last_close": 130.03,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T05:02:38.764387",
+      "rsi_bounce_last_price": 130.61000061035156
     },
     "NRAIL": {
       "mcap_cr": 986.0,
@@ -38119,7 +38138,7 @@
     "date": "2026-12-18",
     "sent": {},
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:32"
   },
   "gapup_try": {
     "date": "2026-12-18",
