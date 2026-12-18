@@ -162,12 +162,10 @@
     "fno_high_breach_last_price": 117.2699966430664
   },
   "TUTIALKA": {
-    "trigger_date": "2026-10-23",
-    "ref_high": 49.4,
-    "ref_low": 44.0,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-11-03T04:05:30.885939",
-    "fno_high_breach_last_price": 49.9900016784668
+    "trigger_date": "2026-12-18",
+    "ref_high": 46.66,
+    "ref_low": 45.05,
+    "status": "Active"
   },
   "HINDWAREAP": {
     "trigger_date": "2026-10-26",
@@ -902,16 +900,10 @@
     "fno_low_breach_last_price": 397.45001220703125
   },
   "RHIM": {
-    "trigger_date": "2026-11-05",
-    "ref_high": 374.0,
-    "ref_low": 358.45,
-    "status": "Breached Low",
-    "session_date": "2026-11-06",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-06T03:46:24.544759",
-    "fno_low_breach_last_price": 359.29998779296875
+    "trigger_date": "2026-12-18",
+    "ref_high": 357.8,
+    "ref_low": 336.15,
+    "status": "Active"
   },
   "BIL": {
     "trigger_date": "2026-11-05",
@@ -3810,5 +3802,53 @@
     ],
     "fno_low_breach_last_alert": "2026-12-18T05:30:01.693837",
     "fno_low_breach_last_price": 48.630001068115234
+  },
+  "TRENT": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 3286.3,
+    "ref_low": 3147.0,
+    "status": "Active"
+  },
+  "METROBRAND": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 860.0,
+    "ref_low": 810.0,
+    "status": "Active"
+  },
+  "EPL": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 222.39,
+    "ref_low": 212.1,
+    "status": "Active"
+  },
+  "TATACAP": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 348.7,
+    "ref_low": 337.5,
+    "status": "Active"
+  },
+  "BPL": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 37.51,
+    "ref_low": 33.3,
+    "status": "Active"
+  },
+  "BEDMUTHA": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 104.85,
+    "ref_low": 101.06,
+    "status": "Active"
+  },
+  "ZOTA": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 1338.3,
+    "ref_low": 1277.0,
+    "status": "Active"
+  },
+  "BORANA": {
+    "trigger_date": "2026-12-18",
+    "ref_high": 268.84,
+    "ref_low": 249.98,
+    "status": "Active"
   }
 }
