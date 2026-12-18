@@ -3665,7 +3665,13 @@
     "trigger_date": "2026-12-16",
     "ref_high": 27.0,
     "ref_low": 24.5,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-18T08:16:19.750596",
+    "fno_high_breach_last_price": 28.299999237060547
   },
   "MARATHON": {
     "trigger_date": "2026-12-16",

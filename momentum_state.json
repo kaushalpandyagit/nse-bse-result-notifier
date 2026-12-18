@@ -27414,7 +27414,12 @@
       "rsi_ema_200": 51.7814,
       "ag": 1.618742,
       "al": 3.496508,
-      "last_close": 195.19
+      "last_close": 195.19,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T08:18:11.363666",
+      "rsi_bounce_last_price": 200.1199951171875
     },
     "CYIENT": {
       "mcap_cr": 15141.974668528443,
@@ -33940,7 +33945,12 @@
       "ag": 3.097575,
       "al": 5.773235,
       "last_close": 611.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T08:18:15.798551",
+      "rsi_bounce_last_price": 611.8499755859375
     },
     "FCL": {
       "mcap_cr": 5451.0,
@@ -38230,7 +38240,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:33"
+    "last_check": "13:48"
   },
   "gapup_try": {
     "date": "2026-12-18",
