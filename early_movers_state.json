@@ -1893,7 +1893,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 88.9,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-18T04:01:46.342767",
+    "em_high_breach_last_price": 11.850000381469727
   },
   "MEIL": {
     "trigger_date": "2026-12-16",
@@ -2017,7 +2023,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 82.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-18T04:01:48.318600",
+    "em_low_breach_last_price": 56.11000061035156
   },
   "SASKEN": {
     "trigger_date": "2026-12-17",
@@ -2037,7 +2049,13 @@
     "price_change_pct": 2.43,
     "deliv_pct": 67.4,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-18T04:01:49.794530",
+    "em_high_breach_last_price": 47.56999969482422
   },
   "APCL": {
     "trigger_date": "2026-12-17",
@@ -2047,7 +2065,13 @@
     "price_change_pct": 2.43,
     "deliv_pct": 86.6,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-18T04:01:51.072458",
+    "em_high_breach_last_price": 86.19999694824219
   },
   "PERNIASPOP": {
     "trigger_date": "2026-12-17",
@@ -2057,6 +2081,12 @@
     "price_change_pct": 2.41,
     "deliv_pct": 60.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-18T04:01:52.414635",
+    "em_high_breach_last_price": 555.9000244140625
   }
 }
