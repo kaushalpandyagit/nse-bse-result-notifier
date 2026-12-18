@@ -17181,7 +17181,11 @@
       "rsi_al": 7.010633,
       "rs_rank": 98.7,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-18T09:16:49.247586",
+      "rsi_high60_last_price": 1690.5999755859375
     },
     "PICCADIL": {
       "sma50": 539.2329968261719,
@@ -24211,7 +24215,11 @@
       "rsi_al": 23.332362,
       "rs_rank": 95.7,
       "session_date": "2026-12-18",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-18T09:17:03.646712",
+      "rsi_trendline_last_price": 2010.800048828125
     },
     "USHAMART": {
       "sma50": 469.5209991455078,
@@ -26585,7 +26593,12 @@
       "rsi_ema_200": 44.0968,
       "ag": 0.511634,
       "al": 1.124042,
-      "last_close": 157.89
+      "last_close": 157.89,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:17:12.082103",
+      "rsi_bounce_last_price": 157.5500030517578
     },
     "AXISCADES": {
       "mcap_cr": 7732.554803156714,
@@ -29225,7 +29238,12 @@
       "rsi_ema_200": 53.6885,
       "ag": 2.838324,
       "al": 4.194346,
-      "last_close": 327.15
+      "last_close": 327.15,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:17:14.380568",
+      "rsi_bounce_last_price": 330.8999938964844
     },
     "KAYNES": {
       "mcap_cr": 17426.08667016482,
@@ -34195,7 +34213,12 @@
       "ag": 2.731394,
       "al": 3.34528,
       "last_close": 414.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:17:17.430877",
+      "rsi_bounce_last_price": 414.1000061035156
     },
     "GUJTHEM": {
       "mcap_cr": 4737.0,
@@ -36576,7 +36599,9 @@
     "HPL": "2026-12-16",
     "TRENT": "2026-12-17",
     "ASHOKA": "2026-12-17",
-    "MOSCHIP": "2026-12-17"
+    "MOSCHIP": "2026-12-17",
+    "NFL": "2026-12-18",
+    "JSLL": "2026-12-18"
   },
   "early_universe": {
     "ENSER": {
@@ -37768,15 +37793,19 @@
     "CHOICEIN": "2026-12-16",
     "ANANDRATHI": "2026-12-17",
     "HARSHA": "2026-12-17",
-    "CHALET": "2026-12-17"
+    "CHALET": "2026-12-17",
+    "ALKEM": "2026-12-18",
+    "ACE": "2026-12-18",
+    "BSE": "2026-12-18",
+    "SHREEJISPG": "2026-12-18"
   },
   "tight_scan": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "at": "14:47",
-    "set_up": 134,
-    "priced": 117,
+    "set_up": 123,
+    "priced": 106,
     "src": "yahoo",
-    "hits": 3
+    "hits": 4
   },
   "base_universe": {
     "INTELLECT": {
@@ -38184,28 +38213,28 @@
     "PACEDIGITK": "2026-12-17"
   },
   "base_scan": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "at": "14:47",
-    "set_up": 27,
-    "priced": 25,
+    "set_up": 17,
+    "priced": 16,
     "src": "yahoo",
-    "hits": 2
+    "hits": 0
   },
   "early_scan": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "at": "14:47",
-    "set_up": 5,
-    "priced": 3,
+    "set_up": 2,
+    "priced": 1,
     "src": "yahoo",
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "at": "14:47",
-    "set_up": 155,
-    "priced": 108,
+    "set_up": 88,
+    "priced": 55,
     "src": "yahoo",
-    "hits": 3
+    "hits": 2
   },
   "last_sector_report_date": "2026-12-18",
   "ipo_watch": {
@@ -38259,7 +38288,7 @@
         "at": "13:01"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {

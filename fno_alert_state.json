@@ -3215,7 +3215,13 @@
     "trigger_date": "2026-12-09",
     "ref_high": 42.4,
     "ref_low": 37.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-18T09:16:09.968052",
+    "fno_low_breach_last_price": 36.630001068115234
   },
   "MANCREDIT": {
     "trigger_date": "2026-12-09",
