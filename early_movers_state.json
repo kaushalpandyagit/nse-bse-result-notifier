@@ -1257,7 +1257,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 79.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-18",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-18T09:01:29.901729",
+    "em_low_breach_last_price": 63.9900016784668
   },
   "DBSTOCKBRO": {
     "trigger_date": "2026-12-09",

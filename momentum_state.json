@@ -27658,7 +27658,12 @@
       "rsi_ema_200": 49.8558,
       "ag": 0.730969,
       "al": 1.308373,
-      "last_close": 113.3
+      "last_close": 113.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:02:47.860483",
+      "rsi_bounce_last_price": 113.37999725341797
     },
     "EIDPARRY": {
       "mcap_cr": 11482.5910263,
@@ -34814,7 +34819,12 @@
       "ag": 7.467991,
       "al": 11.850761,
       "last_close": 1636.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-18T09:02:52.236114",
+      "rsi_bounce_last_price": 1651.699951171875
     },
     "PTL": {
       "mcap_cr": 517.0,
