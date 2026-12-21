@@ -32474,7 +32474,12 @@
       "rsi_ema_200": 46.8626,
       "ag": 2.061734,
       "al": 3.305465,
-      "last_close": 433.75
+      "last_close": 433.75,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:47:34.860901",
+      "rsi_bounce_last_price": 438.3500061035156
     },
     "63MOONS": {
       "mcap_cr": 4246.0,
@@ -33414,7 +33419,12 @@
       "ag": 1.140987,
       "al": 1.785056,
       "last_close": 215.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:47:36.343556",
+      "rsi_bounce_last_price": 220.0
     },
     "CYIENTDLM": {
       "mcap_cr": 6646.0,
@@ -33662,7 +33672,12 @@
       "ag": 1.60532,
       "al": 1.99907,
       "last_close": 285.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:47:37.339609",
+      "rsi_bounce_last_price": 289.8500061035156
     },
     "DWARKESH": {
       "mcap_cr": 873.0,
@@ -40063,7 +40078,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:47"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-21",
