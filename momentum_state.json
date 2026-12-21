@@ -33859,7 +33859,12 @@
       "ag": 0.650343,
       "al": 0.886145,
       "last_close": 71.29,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T06:02:28.064879",
+      "rsi_bounce_last_price": 72.3499984741211
     },
     "FAIRCHEMOR": {
       "mcap_cr": 767.0,
@@ -40078,7 +40083,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-21",
