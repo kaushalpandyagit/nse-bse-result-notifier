@@ -29079,7 +29079,12 @@
       "rsi_ema_200": 45.0203,
       "ag": 18.852893,
       "al": 33.422681,
-      "last_close": 2624.8999
+      "last_close": 2624.8999,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T04:31:59.718374",
+      "rsi_bounce_last_price": 2635.800048828125
     },
     "KEC": {
       "mcap_cr": 7848.907162475586,
@@ -34783,7 +34788,12 @@
       "ag": 20.614597,
       "al": 28.427051,
       "last_close": 4395.7002,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T04:32:04.265314",
+      "rsi_bounce_last_price": 4450.0
     },
     "KILITCH": {
       "mcap_cr": 709.0,
@@ -35760,7 +35770,12 @@
       "ag": 0.554416,
       "al": 0.497046,
       "last_close": 56.84,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T04:32:06.982825",
+      "rsi_bounce_last_price": 56.91999816894531
     },
     "ORIENTBELL": {
       "mcap_cr": 520.0,
