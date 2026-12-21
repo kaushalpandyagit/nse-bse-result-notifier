@@ -35333,7 +35333,12 @@
       "ag": 2.416832,
       "al": 2.876034,
       "last_close": 273.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T06:47:29.327384",
+      "rsi_bounce_last_price": 277.95001220703125
     },
     "MBEL": {
       "mcap_cr": 1656.0,
@@ -40085,10 +40090,14 @@
       "GRSE": {
         "price": 2207.2,
         "at": "10:47"
+      },
+      "KEC": {
+        "price": 306.55,
+        "at": "12:17"
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-21",
