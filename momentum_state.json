@@ -33367,7 +33367,12 @@
       "ag": 1.984005,
       "al": 2.798158,
       "last_close": 271.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:31:34.968982",
+      "rsi_bounce_last_price": 275.3999938964844
     },
     "CORONA": {
       "mcap_cr": 16781.0,
@@ -34610,7 +34615,12 @@
       "ag": 4.148016,
       "al": 6.454114,
       "last_close": 492.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:31:37.261073",
+      "rsi_bounce_last_price": 496.04998779296875
     },
     "JINDALPHOT": {
       "mcap_cr": 1135.0,
