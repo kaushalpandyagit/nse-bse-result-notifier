@@ -1975,7 +1975,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 82.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-21T04:20:08.367033",
+    "em_low_breach_last_price": 210.0
   },
   "TIRUPATIFL": {
     "trigger_date": "2026-12-18",
