@@ -2507,7 +2507,11 @@
       "rsi_al": 14.924893,
       "rs_rank": 90.1,
       "session_date": "2026-12-21",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-21T04:46:21.488299",
+      "zanger_last_price": 2898.10009765625
     },
     "BAJAJCON": {
       "sma50": 408.25799865722655,
@@ -26459,7 +26463,12 @@
       "rsi_ema_200": 50.9106,
       "ag": 11.70605,
       "al": 16.407778,
-      "last_close": 1805.0
+      "last_close": 1805.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T04:47:19.278690",
+      "rsi_bounce_last_price": 1825.0
     },
     "AZAD": {
       "mcap_cr": 18702.8727728,
@@ -36009,7 +36018,12 @@
       "ag": 2.577117,
       "al": 2.688829,
       "last_close": 302.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T04:47:23.018979",
+      "rsi_bounce_last_price": 309.0
     },
     "PRIZOR": {
       "mcap_cr": 1859.0,
@@ -40005,9 +40019,14 @@
   "market_up": true,
   "rev_intraday": {
     "date": "2026-12-21",
-    "sent": {},
+    "sent": {
+      "MAZDOCK": {
+        "price": 1898.0,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-21",

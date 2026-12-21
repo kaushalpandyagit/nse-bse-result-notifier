@@ -1997,7 +1997,13 @@
     "price_change_pct": 2.49,
     "deliv_pct": 64.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-21T04:46:15.007420",
+    "em_low_breach_last_price": 65.47000122070312
   },
   "GROWWCAPM": {
     "trigger_date": "2026-12-18",

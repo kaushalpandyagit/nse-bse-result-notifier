@@ -3837,7 +3837,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 222.39,
     "ref_low": 212.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-21T04:46:11.315577",
+    "fno_low_breach_last_price": 211.39999389648438
   },
   "TATACAP": {
     "trigger_date": "2026-12-18",
