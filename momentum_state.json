@@ -26902,7 +26902,12 @@
       "rsi_ema_200": 50.8649,
       "ag": 0.505646,
       "al": 0.529711,
-      "last_close": 191.03
+      "last_close": 191.03,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T09:03:39.804033",
+      "rsi_bounce_last_price": 191.0500030517578
     },
     "CCL": {
       "mcap_cr": 12507.6882112,
@@ -35611,7 +35616,12 @@
       "ag": 0.214662,
       "al": 0.311493,
       "last_close": 39.67,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T09:03:44.077202",
+      "rsi_bounce_last_price": 40.31999969482422
     },
     "NAHARINDUS": {
       "mcap_cr": 545.0,
