@@ -14024,7 +14024,11 @@
       "rsi_al": 2.077337,
       "rs_rank": 95.9,
       "session_date": "2026-12-21",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "vol_breakout_last_alert": "2026-12-21T08:30:39.867329",
+      "vol_breakout_last_price": 238.32000732421875
     },
     "LTFOODS": {
       "sma50": 412.37499938964845,
@@ -27839,7 +27843,12 @@
       "rsi_ema_200": 43.0116,
       "ag": 1.295031,
       "al": 1.626611,
-      "last_close": 160.47
+      "last_close": 160.47,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T08:31:22.589926",
+      "rsi_bounce_last_price": 160.9499969482422
     },
     "FIVESTAR": {
       "mcap_cr": 10185.028176,
@@ -40150,7 +40159,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:33"
+    "last_check": "14:01"
   },
   "gapup_try": {
     "date": "2026-12-21",
