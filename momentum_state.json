@@ -2515,7 +2515,9 @@
       "zanger_last_price": 2898.10009765625,
       "vcp_breakout_last_alert": "2026-12-21T07:16:17.356868",
       "vcp_breakout_last_price": 2870.89990234375,
-      "vcp_sent": true
+      "vcp_sent": true,
+      "rsi_high60_last_alert": "2026-12-21T09:16:31.783231",
+      "rsi_high60_last_price": 2871.199951171875
     },
     "BAJAJCON": {
       "sma50": 408.25799865722655,
@@ -20963,7 +20965,11 @@
       "rsi_al": 12.483922,
       "rs_rank": 96.6,
       "session_date": "2026-12-21",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-21T09:17:51.992036",
+      "rsi_trendline_last_price": 903.2000122070312
     },
     "SMLMAH": {
       "sma50": 4954.32509765625,
@@ -33682,7 +33688,12 @@
       "ag": 7.057753,
       "al": 8.200481,
       "last_close": 1016.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T09:18:31.798013",
+      "rsi_bounce_last_price": 1037.800048828125
     },
     "DPABHUSHAN": {
       "mcap_cr": 4566.0,
@@ -38401,7 +38412,11 @@
     "ASHOKA": "2026-12-17",
     "MOSCHIP": "2026-12-17",
     "NFL": "2026-12-18",
-    "JSLL": "2026-12-18"
+    "JSLL": "2026-12-18",
+    "SRM": "2026-12-21",
+    "MAZDOCK": "2026-12-21",
+    "SWSOLAR": "2026-12-21",
+    "AVANTIFEED": "2026-12-21"
   },
   "early_universe": {
     "HCC": {
@@ -39756,15 +39771,16 @@
     "ALKEM": "2026-12-18",
     "ACE": "2026-12-18",
     "BSE": "2026-12-18",
-    "SHREEJISPG": "2026-12-18"
+    "SHREEJISPG": "2026-12-18",
+    "BELRISE": "2026-12-21"
   },
   "tight_scan": {
-    "date": "2026-12-18",
-    "at": "14:47",
-    "set_up": 123,
-    "priced": 106,
+    "date": "2026-12-21",
+    "at": "14:48",
+    "set_up": 131,
+    "priced": 114,
     "src": "yahoo",
-    "hits": 4
+    "hits": 1
   },
   "base_universe": {
     "ICICILIFE": {
@@ -40098,31 +40114,33 @@
   },
   "base_last": {
     "RPPINFRA": "2026-12-17",
-    "PACEDIGITK": "2026-12-17"
+    "PACEDIGITK": "2026-12-17",
+    "TECHNOE": "2026-12-21",
+    "TRITURBINE": "2026-12-21"
   },
   "base_scan": {
-    "date": "2026-12-18",
-    "at": "14:47",
-    "set_up": 17,
-    "priced": 16,
+    "date": "2026-12-21",
+    "at": "14:48",
+    "set_up": 14,
+    "priced": 13,
     "src": "yahoo",
-    "hits": 0
+    "hits": 2
   },
   "early_scan": {
-    "date": "2026-12-18",
-    "at": "14:47",
-    "set_up": 2,
-    "priced": 1,
+    "date": "2026-12-21",
+    "at": "14:48",
+    "set_up": 8,
+    "priced": 7,
     "src": "yahoo",
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-18",
-    "at": "14:47",
-    "set_up": 88,
-    "priced": 55,
+    "date": "2026-12-21",
+    "at": "14:48",
+    "set_up": 86,
+    "priced": 52,
     "src": "yahoo",
-    "hits": 2
+    "hits": 4
   },
   "last_sector_report_date": "2026-12-18",
   "ipo_watch": {
@@ -40168,7 +40186,7 @@
         "at": "13:17"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
