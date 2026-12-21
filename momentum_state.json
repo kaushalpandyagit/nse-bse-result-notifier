@@ -35146,7 +35146,12 @@
       "ag": 8.190568,
       "al": 18.052957,
       "last_close": 1163.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T06:17:37.880426",
+      "rsi_bounce_last_price": 1174.5999755859375
     },
     "MAHLOG": {
       "mcap_cr": 3493.0,
@@ -40083,7 +40088,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-21",
