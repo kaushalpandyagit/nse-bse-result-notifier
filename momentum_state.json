@@ -2508,10 +2508,14 @@
       "rs_rank": 90.1,
       "session_date": "2026-12-21",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "zanger_last_alert": "2026-12-21T04:46:21.488299",
-      "zanger_last_price": 2898.10009765625
+      "zanger_last_price": 2898.10009765625,
+      "vcp_breakout_last_alert": "2026-12-21T07:16:17.356868",
+      "vcp_breakout_last_price": 2870.89990234375,
+      "vcp_sent": true
     },
     "BAJAJCON": {
       "sma50": 408.25799865722655,
@@ -26450,7 +26454,12 @@
       "rsi_ema_200": 44.4978,
       "ag": 0.535337,
       "al": 1.126342,
-      "last_close": 157.11
+      "last_close": 157.11,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T07:17:24.482928",
+      "rsi_bounce_last_price": 157.35000610351562
     },
     "AXISCADES": {
       "mcap_cr": 7751.381402778357,
@@ -34388,7 +34397,12 @@
       "ag": 3.175054,
       "al": 4.468831,
       "last_close": 539.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T07:17:27.519468",
+      "rsi_bounce_last_price": 549.5999755859375
     },
     "HTMEDIA": {
       "mcap_cr": 536.0,
@@ -34833,7 +34847,12 @@
       "ag": 46.829369,
       "al": 44.828052,
       "last_close": 4432.2998,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T07:17:29.047280",
+      "rsi_bounce_last_price": 4556.2001953125
     },
     "KICL": {
       "mcap_cr": 1957.0,
@@ -35582,7 +35601,12 @@
       "ag": 0.77802,
       "al": 0.78724,
       "last_close": 126.54,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T07:17:30.386569",
+      "rsi_bounce_last_price": 128.85000610351562
     },
     "NAHARPOLY": {
       "mcap_cr": 557.0,

@@ -3873,7 +3873,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 1338.3,
     "ref_low": 1277.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-21T07:16:09.060161",
+    "fno_high_breach_last_price": 1345.5999755859375
   },
   "BORANA": {
     "trigger_date": "2026-12-18",
