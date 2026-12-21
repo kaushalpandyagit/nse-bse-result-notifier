@@ -29210,7 +29210,12 @@
       "rsi_ema_200": 57.3144,
       "ag": 5.979856,
       "al": 4.947298,
-      "last_close": 710.95
+      "last_close": 710.95,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:17:33.330384",
+      "rsi_bounce_last_price": 714.5
     },
     "KNRCON": {
       "mcap_cr": 2728.256914678192,
@@ -34769,7 +34774,12 @@
       "ag": 1.678629,
       "al": 3.580969,
       "last_close": 289.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:17:36.277746",
+      "rsi_bounce_last_price": 298.75
     },
     "KDDL": {
       "mcap_cr": 5412.0,
@@ -40032,10 +40042,18 @@
       "SRM": {
         "price": 415.0,
         "at": "10:32"
+      },
+      "TATAELXSI": {
+        "price": 3845.1,
+        "at": "10:47"
+      },
+      "GRSE": {
+        "price": 2207.2,
+        "at": "10:47"
       }
     },
     "followup": false,
-    "last_check": "10:32"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-21",
