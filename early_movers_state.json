@@ -7,7 +7,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 66.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-21T10:01:29.303013",
+    "em_low_breach_last_price": 124.0
   },
   "HILTON": {
     "trigger_date": "2026-12-10",
@@ -1485,7 +1491,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 81.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-21T10:01:30.742766",
+    "em_low_breach_last_price": 145.2100067138672
   },
   "INGERRAND": {
     "trigger_date": "2026-12-14",
@@ -1607,7 +1619,13 @@
     "price_change_pct": 2.49,
     "deliv_pct": 81.5,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-21T10:01:31.982773",
+    "em_high_breach_last_price": 76.5
   },
   "ARIHANTSUP": {
     "trigger_date": "2026-12-15",
