@@ -903,7 +903,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 357.8,
     "ref_low": 336.15,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-21T03:46:20.898028",
+    "fno_low_breach_last_price": 335.70001220703125
   },
   "BIL": {
     "trigger_date": "2026-11-05",
@@ -1161,7 +1167,7 @@
     "trigger_date": "2026-12-09",
     "ref_high": 370.0,
     "ref_low": 345.2,
-    "status": "Active"
+    "status": "Expired"
   },
   "KMEW": {
     "trigger_date": "2026-11-10",
@@ -3669,7 +3675,13 @@
     "trigger_date": "2026-12-16",
     "ref_high": 89.0,
     "ref_low": 84.6,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-21T03:46:27.534847",
+    "fno_low_breach_last_price": 84.43000030517578
   },
   "SIEL": {
     "trigger_date": "2026-12-16",
