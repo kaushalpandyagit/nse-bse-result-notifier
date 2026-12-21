@@ -36355,7 +36355,12 @@
       "ag": 3.044065,
       "al": 5.485331,
       "last_close": 403.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T05:02:42.951416",
+      "rsi_bounce_last_price": 404.95001220703125
     },
     "RUCHIRA": {
       "mcap_cr": 305.0,
@@ -40023,10 +40028,14 @@
       "MAZDOCK": {
         "price": 1898.0,
         "at": "10:17"
+      },
+      "SRM": {
+        "price": 415.0,
+        "at": "10:32"
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:32"
   },
   "gapup_try": {
     "date": "2026-12-21",
