@@ -16,7 +16,7 @@
   "custom_alert_ALLETEC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T03:45:58.840930",
+    "custom_last_alert": "2026-12-21T04:05:38.833878",
     "custom_last_price": 105.25,
     "session_date": "2026-12-21",
     "alert_slots": [
@@ -62,7 +62,7 @@
   "custom_alert_EMMIL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T03:46:04.087561",
+    "custom_last_alert": "2026-12-21T04:05:42.375611",
     "custom_last_price": 100.0,
     "session_date": "2026-12-21",
     "alert_slots": [
@@ -72,8 +72,8 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T03:46:05.381880",
-    "custom_last_price": 106.11000061035156,
+    "custom_last_alert": "2026-12-21T04:05:43.700713",
+    "custom_last_price": 111.0,
     "session_date": "2026-12-21",
     "alert_slots": [
       "H1"
@@ -98,10 +98,12 @@
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-18T08:01:20.019767",
-    "custom_last_price": 2631.10009765625,
+    "custom_last_alert": "2026-12-21T04:05:44.945533",
+    "custom_last_price": 2597.10009765625,
     "session_date": "2026-12-21",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
@@ -118,7 +120,7 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T03:46:08.338529",
+    "custom_last_alert": "2026-12-21T04:05:46.440854",
     "custom_last_price": 61.0099983215332,
     "session_date": "2026-12-21",
     "alert_slots": [
@@ -166,7 +168,7 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T03:46:13.517582",
+    "custom_last_alert": "2026-12-21T04:05:50.611732",
     "custom_last_price": 80.4000015258789,
     "session_date": "2026-12-21",
     "alert_slots": [
@@ -2544,10 +2546,10 @@
   "BELRISE": {
     "result_date": "2026-12-21T00:00:00",
     "filed_at": "2026-12-19T16:59:03",
-    "day_high": 261.6499938964844,
-    "day_low": 255.4199981689453,
-    "baseline_rsi": 70.78855356598197,
-    "mcap_cr": 24899.32733526037,
+    "day_high": 262.0,
+    "day_low": 250.13999938964844,
+    "baseline_rsi": 68.61844101284586,
+    "mcap_cr": 24560.822687853655,
     "exchange": "NSE"
   }
 }

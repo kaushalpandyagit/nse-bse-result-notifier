@@ -165,7 +165,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 46.66,
     "ref_low": 45.05,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-21T04:05:55.123035",
+    "fno_high_breach_last_price": 46.95000076293945
   },
   "HINDWAREAP": {
     "trigger_date": "2026-10-26",
@@ -908,8 +914,8 @@
     "alert_slots": [
       "H1"
     ],
-    "fno_low_breach_last_alert": "2026-12-21T03:46:20.898028",
-    "fno_low_breach_last_price": 335.70001220703125
+    "fno_low_breach_last_alert": "2026-12-21T04:05:56.159448",
+    "fno_low_breach_last_price": 335.95001220703125
   },
   "BIL": {
     "trigger_date": "2026-11-05",
@@ -3680,8 +3686,8 @@
     "alert_slots": [
       "H1"
     ],
-    "fno_low_breach_last_alert": "2026-12-21T03:46:27.534847",
-    "fno_low_breach_last_price": 84.43000030517578
+    "fno_low_breach_last_alert": "2026-12-21T04:06:00.912233",
+    "fno_low_breach_last_price": 84.01000213623047
   },
   "SIEL": {
     "trigger_date": "2026-12-16",
@@ -3837,7 +3843,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 348.7,
     "ref_low": 337.5,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-21T04:06:04.298774",
+    "fno_low_breach_last_price": 336.8500061035156
   },
   "BPL": {
     "trigger_date": "2026-12-18",
