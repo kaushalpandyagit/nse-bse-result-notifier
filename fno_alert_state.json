@@ -816,16 +816,10 @@
     "fno_low_breach_last_price": 10.0600004196167
   },
   "RUSTOMJEE": {
-    "trigger_date": "2026-11-04",
-    "ref_high": 382.0,
-    "ref_low": 354.75,
-    "status": "Breached Low",
-    "session_date": "2026-11-06",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-06T03:46:18.933834",
-    "fno_low_breach_last_price": 352.5
+    "trigger_date": "2026-12-21",
+    "ref_high": 425.8,
+    "ref_low": 400.0,
+    "status": "Active"
   },
   "AAVAS": {
     "trigger_date": "2026-11-04",
@@ -1848,16 +1842,10 @@
     "fno_low_breach_last_price": 1846.5
   },
   "GKWLIMITED": {
-    "trigger_date": "2026-11-18",
-    "ref_high": 1710.0,
-    "ref_low": 1639.6,
-    "status": "Breached Low",
-    "session_date": "2026-11-25",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-25T05:16:03.415517",
-    "fno_low_breach_last_price": 1616.5
+    "trigger_date": "2026-12-21",
+    "ref_high": 1687.9,
+    "ref_low": 1580.0,
+    "status": "Active"
   },
   "ENIL": {
     "trigger_date": "2026-11-20",
@@ -3898,5 +3886,53 @@
     ],
     "fno_low_breach_last_alert": "2026-12-21T04:30:04.686024",
     "fno_low_breach_last_price": 248.8800048828125
+  },
+  "SYSTMTXC": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 94.9,
+    "ref_low": 88.01,
+    "status": "Active"
+  },
+  "DIAMONDYD": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 1065.0,
+    "ref_low": 1035.4,
+    "status": "Active"
+  },
+  "BASF": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 3020.6,
+    "ref_low": 2969.0,
+    "status": "Active"
+  },
+  "SHIVATEX": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 149.99,
+    "ref_low": 139.25,
+    "status": "Active"
+  },
+  "RVTH": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 648.9,
+    "ref_low": 590.0,
+    "status": "Active"
+  },
+  "HONAUT": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 29960.0,
+    "ref_low": 28260.0,
+    "status": "Active"
+  },
+  "AIIL": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 543.75,
+    "ref_low": 510.0,
+    "status": "Active"
+  },
+  "ICEMAKE": {
+    "trigger_date": "2026-12-21",
+    "ref_high": 742.45,
+    "ref_low": 689.85,
+    "status": "Active"
   }
 }
