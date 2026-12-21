@@ -33588,7 +33588,12 @@
       "ag": 0.321488,
       "al": 0.468776,
       "last_close": 39.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T07:47:17.141999",
+      "rsi_bounce_last_price": 40.400001525878906
     },
     "DHAMPURSUG": {
       "mcap_cr": 1155.0,
@@ -34716,7 +34721,12 @@
       "ag": 0.592937,
       "al": 1.079167,
       "last_close": 97.62,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T07:47:18.768737",
+      "rsi_bounce_last_price": 98.98999786376953
     },
     "JSWHL": {
       "mcap_cr": 11839.0,
@@ -40133,10 +40143,14 @@
       "KEC": {
         "price": 306.55,
         "at": "12:17"
+      },
+      "AVANTIFEED": {
+        "price": 822.85,
+        "at": "13:17"
       }
     },
     "followup": false,
-    "last_check": "13:01"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-12-21",
