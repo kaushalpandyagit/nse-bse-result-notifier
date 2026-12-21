@@ -98,11 +98,12 @@
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T04:05:44.945533",
-    "custom_last_price": 2597.10009765625,
+    "custom_last_alert": "2026-12-21T07:01:15.175153",
+    "custom_last_price": 2624.300048828125,
     "session_date": "2026-12-21",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_KOTHARIPET_rsi": {
@@ -122,21 +123,23 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T04:05:46.440854",
-    "custom_last_price": 61.0099983215332,
+    "custom_last_alert": "2026-12-21T07:01:17.091753",
+    "custom_last_price": 65.0,
     "session_date": "2026-12-21",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T04:19:48.918655",
-    "custom_last_price": 170.60000610351562,
+    "custom_last_alert": "2026-12-21T07:01:18.430658",
+    "custom_last_price": 175.0,
     "session_date": "2026-12-21",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
@@ -272,11 +275,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-21T04:47:41.745651",
-    "spread_last_price": 2.9694797649382876,
+    "spread_last_alert": "2026-12-21T07:03:39.729437",
+    "spread_last_price": 3.5282839860988484,
     "session_date": "2026-12-21",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -296,11 +300,12 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-21T04:47:32.096692",
-    "spread_last_price": 3.305137012319658,
+    "spread_last_alert": "2026-12-21T07:03:41.311204",
+    "spread_last_price": 4.983330620659722,
     "session_date": "2026-12-21",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALAMINES": {
@@ -489,11 +494,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-21T04:19:53.054074",
-    "custom_last_price": 153.5,
+    "custom_last_alert": "2026-12-21T07:01:22.814450",
+    "custom_last_price": 150.0,
     "session_date": "2026-12-21",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {
