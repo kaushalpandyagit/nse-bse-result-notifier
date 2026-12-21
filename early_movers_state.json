@@ -2021,7 +2021,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 91.9,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-21T03:46:41.448411",
+    "em_low_breach_last_price": 178.10000610351562
   },
   "VEEGALAND": {
     "trigger_date": "2026-12-18",
