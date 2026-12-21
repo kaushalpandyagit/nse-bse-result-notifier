@@ -3867,7 +3867,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 104.85,
     "ref_low": 101.06,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-21",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-21T07:30:01.948379",
+    "fno_low_breach_last_price": 101.0
   },
   "ZOTA": {
     "trigger_date": "2026-12-18",

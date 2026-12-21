@@ -26168,7 +26168,12 @@
       "rsi_ema_200": 54.6108,
       "ag": 2.366153,
       "al": 4.215839,
-      "last_close": 536.7
+      "last_close": 536.7,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-21T07:31:24.231287",
+      "rsi_bounce_last_price": 547.0
     },
     "AMBER": {
       "mcap_cr": 22794.2485036,
@@ -40131,7 +40136,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:33"
+    "last_check": "13:01"
   },
   "gapup_try": {
     "date": "2026-12-21",
