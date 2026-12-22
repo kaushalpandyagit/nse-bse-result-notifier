@@ -1458,16 +1458,10 @@
     "fno_low_breach_last_price": 35.5099983215332
   },
   "PIONEEREMB": {
-    "trigger_date": "2026-11-13",
-    "ref_high": 21.39,
-    "ref_low": 19.4,
-    "status": "Breached Low",
-    "session_date": "2026-11-16",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-16T06:01:49.287289",
-    "fno_low_breach_last_price": 19.399999618530273
+    "trigger_date": "2026-12-22",
+    "ref_high": 16.98,
+    "ref_low": 16.02,
+    "status": "Active"
   },
   "CLSEL": {
     "trigger_date": "2026-11-13",
