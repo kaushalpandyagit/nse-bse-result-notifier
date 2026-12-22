@@ -27771,7 +27771,12 @@
       "rsi_ema_200": 49.1633,
       "ag": 1.897572,
       "al": 2.212494,
-      "last_close": 404.2
+      "last_close": 404.2,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T05:18:39.534889",
+      "rsi_bounce_last_price": 409.04998779296875
     },
     "EMBASSY": {
       "mcap_cr": 35064.485341056,
@@ -35415,7 +35420,12 @@
       "ag": 0.377281,
       "al": 0.611345,
       "last_close": 119.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T05:18:43.693097",
+      "rsi_bounce_last_price": 120.80000305175781
     },
     "NIBE": {
       "mcap_cr": 1717.0,
@@ -35653,7 +35663,12 @@
       "ag": 3.992665,
       "al": 5.628755,
       "last_close": 811.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T05:18:45.075781",
+      "rsi_bounce_last_price": 826.9000244140625
     },
     "WEL": {
       "mcap_cr": 1161.0,
@@ -39011,7 +39026,7 @@
     "date": "2026-12-22",
     "sent": {},
     "followup": false,
-    "last_check": "10:32"
+    "last_check": "10:48"
   },
   "gapup_try": {
     "date": "2026-12-22",

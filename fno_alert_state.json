@@ -2829,7 +2829,13 @@
     "trigger_date": "2026-12-17",
     "ref_high": 38.59,
     "ref_low": 34.65,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-22T05:16:16.334188",
+    "fno_low_breach_last_price": 34.45000076293945
   },
   "RELIABLE": {
     "trigger_date": "2026-12-03",
