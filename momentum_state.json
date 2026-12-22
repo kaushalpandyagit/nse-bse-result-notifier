@@ -26068,7 +26068,12 @@
       "rsi_ema_200": 57.512,
       "ag": 6.773002,
       "al": 7.701911,
-      "last_close": 797.2
+      "last_close": 797.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T07:32:06.626801",
+      "rsi_bounce_last_price": 816.3499755859375
     },
     "ABFRL": {
       "mcap_cr": 4137.1319272,
@@ -39066,7 +39071,7 @@
     "date": "2026-12-22",
     "sent": {},
     "followup": false,
-    "last_check": "12:47"
+    "last_check": "13:02"
   },
   "gapup_try": {
     "date": "2026-12-22",
