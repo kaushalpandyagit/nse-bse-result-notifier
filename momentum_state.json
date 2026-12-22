@@ -32772,7 +32772,12 @@
       "ag": 0.292816,
       "al": 0.335247,
       "last_close": 25.73,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T08:47:27.082868",
+      "rsi_bounce_last_price": 25.899999618530273
     },
     "AHLWEST": {
       "mcap_cr": 641.0,
@@ -34784,7 +34789,12 @@
       "ag": 0.592937,
       "al": 1.079167,
       "last_close": 97.62,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T08:47:28.889091",
+      "rsi_bounce_last_price": 97.69999694824219
     },
     "JSWHL": {
       "mcap_cr": 11839.0,
@@ -39101,7 +39111,7 @@
     "date": "2026-12-22",
     "sent": {},
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-22",
