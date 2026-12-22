@@ -35122,7 +35122,12 @@
       "ag": 1.95953,
       "al": 3.960084,
       "last_close": 340.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T06:02:47.066557",
+      "rsi_bounce_last_price": 343.1000061035156
     },
     "MANCREDIT": {
       "mcap_cr": 596.0,
@@ -39036,7 +39041,7 @@
     "date": "2026-12-22",
     "sent": {},
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-22",
