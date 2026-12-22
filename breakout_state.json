@@ -76,8 +76,12 @@
     ]
   },
   "custom_alert_GPIL_news": {
-    "alerted": false,
-    "last_alert": null
+    "alerted": true,
+    "last_alert": "2026-12-22T06:16:02.923056",
+    "seen_news_fingerprints": [
+      "Granting/withdrawal/surrender/cancellation/suspension of key"
+    ],
+    "last_news_fingerprint": "Granting/withdrawal/surrender/cancellation/suspension of key"
   },
   "custom_alert_GSMFOILS_news": {
     "alerted": false,
@@ -264,12 +268,11 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-21T07:03:39.729437",
-    "spread_last_price": 3.5282839860988484,
-    "session_date": "2026-12-21",
+    "spread_last_alert": "2026-12-22T06:17:43.423220",
+    "spread_last_price": 2.5886864813039336,
+    "session_date": "2026-12-22",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -440,9 +443,9 @@
     ]
   },
   "arb_GPIL": {
-    "spread_last_alert": "2026-11-16T03:51:21.737572",
-    "spread_last_price": 5.6976902340601345,
-    "session_date": "2026-11-16",
+    "spread_last_alert": "2026-12-22T06:17:45.722229",
+    "spread_last_price": 2.818524120619187,
+    "session_date": "2026-12-22",
     "alert_slots": [
       "H1"
     ]

@@ -29458,7 +29458,12 @@
       "rsi_ema_200": 44.6911,
       "ag": 3.176286,
       "al": 4.321242,
-      "last_close": 694.65
+      "last_close": 694.65,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T06:17:29.930421",
+      "rsi_bounce_last_price": 704.25
     },
     "KTKBANK": {
       "mcap_cr": 10714.0277873109,
@@ -39041,7 +39046,7 @@
     "date": "2026-12-22",
     "sent": {},
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-22",
