@@ -1981,7 +1981,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 74.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-22T04:01:56.240743",
+    "em_low_breach_last_price": 254.14999389648438
   },
   "DCAL": {
     "trigger_date": "2026-12-21",
@@ -2037,7 +2043,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 61.2,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-22T04:01:57.954158",
+    "em_low_breach_last_price": 58.65999984741211
   },
   "SRHHYPOLTD": {
     "trigger_date": "2026-12-21",
@@ -2047,7 +2059,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 83.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-22T04:01:59.075427",
+    "em_low_breach_last_price": 467.75
   },
   "UBL": {
     "trigger_date": "2026-12-21",

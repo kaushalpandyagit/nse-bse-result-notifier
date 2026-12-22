@@ -279,20 +279,19 @@
     ]
   },
   "arb_JPOLYINVST": {
-    "spread_last_alert": "2026-12-18T05:02:48.520092",
-    "spread_last_price": 2.7958509307884287,
-    "session_date": "2026-12-18",
+    "spread_last_alert": "2026-12-22T04:03:20.152105",
+    "spread_last_price": 5.326737507735149,
+    "session_date": "2026-12-22",
     "alert_slots": [
       "H1"
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-21T07:03:41.311204",
-    "spread_last_price": 4.983330620659722,
-    "session_date": "2026-12-21",
+    "spread_last_alert": "2026-12-22T04:03:15.139255",
+    "spread_last_price": 3.1021087680355213,
+    "session_date": "2026-12-22",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALAMINES": {
@@ -2341,6 +2340,51 @@
     "day_low": 273.8500061035156,
     "baseline_rsi": 31.456839538063875,
     "mcap_cr": 8256.060897756628,
+    "exchange": "NSE"
+  },
+  "COALINDIA": {
+    "result_date": "2026-12-22T00:00:00",
+    "filed_at": "2026-12-21T17:20:35",
+    "day_high": 386.8500061035156,
+    "day_low": 384.5,
+    "baseline_rsi": 43.75065506496504,
+    "mcap_cr": 237203.40954479913,
+    "exchange": "NSE"
+  },
+  "CREDITACC": {
+    "result_date": "2026-12-22T00:00:00",
+    "filed_at": "2026-12-21T17:30:31",
+    "day_high": 902.0,
+    "day_low": 882.7000122070312,
+    "baseline_rsi": 28.345333969477466,
+    "mcap_cr": 14176.98473685,
+    "exchange": "NSE"
+  },
+  "GNA": {
+    "result_date": "2026-12-22T00:00:00",
+    "filed_at": "2026-12-21T18:42:29",
+    "day_high": 479.5,
+    "day_low": 473.3999938964844,
+    "baseline_rsi": 28.45614363970617,
+    "mcap_cr": 2036.4225242028808,
+    "exchange": "NSE"
+  },
+  "INFOBEAN": {
+    "result_date": "2026-12-22T00:00:00",
+    "filed_at": "2026-12-21T17:24:00",
+    "day_high": 145.97000122070312,
+    "day_low": 143.02000427246094,
+    "baseline_rsi": 37.48196362615736,
+    "mcap_cr": 1389.746408364502,
+    "exchange": "NSE"
+  },
+  "NESCO": {
+    "result_date": "2026-12-22T00:00:00",
+    "filed_at": "2026-12-21T17:26:19",
+    "day_high": 1093.5,
+    "day_low": 1072.0,
+    "baseline_rsi": 49.839382386171486,
+    "mcap_cr": 7653.360511157227,
     "exchange": "NSE"
   }
 }
