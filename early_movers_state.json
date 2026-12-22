@@ -1939,7 +1939,13 @@
     "price_change_pct": -2.47,
     "deliv_pct": 61.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-22T03:46:38.305211",
+    "em_low_breach_last_price": 141.0500030517578
   },
   "AIROLAM": {
     "trigger_date": "2026-12-18",
@@ -1985,7 +1991,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 61.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-22T03:46:40.327792",
+    "em_low_breach_last_price": 105.41000366210938
   },
   "CHEMBONDCH": {
     "trigger_date": "2026-12-21",
