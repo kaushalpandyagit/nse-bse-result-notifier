@@ -3975,7 +3975,13 @@
     "trigger_date": "2026-12-21",
     "ref_high": 742.45,
     "ref_low": 689.85,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-22T07:01:29.884128",
+    "fno_low_breach_last_price": 687.0
   },
   "TOUCHWOOD": {
     "trigger_date": "2026-12-21",
