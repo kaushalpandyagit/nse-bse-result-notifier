@@ -26318,7 +26318,12 @@
       "rsi_ema_200": 54.4933,
       "ag": 2.929285,
       "al": 3.914708,
-      "last_close": 546.95
+      "last_close": 546.95,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T04:17:19.269916",
+      "rsi_bounce_last_price": 555.9000244140625
     },
     "AMBER": {
       "mcap_cr": 22725.4210267,
@@ -34834,7 +34839,12 @@
       "ag": 37.085187,
       "al": 44.088354,
       "last_close": 6110.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T04:17:21.831281",
+      "rsi_bounce_last_price": 6299.5
     },
     "KIRIINDUS": {
       "mcap_cr": 3093.0,
@@ -35651,7 +35661,12 @@
       "ag": 19.290219,
       "al": 22.76149,
       "last_close": 2173.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T04:17:23.442296",
+      "rsi_bounce_last_price": 2232.0
     },
     "WINDMACHIN": {
       "mcap_cr": 2890.0,
@@ -35721,7 +35736,12 @@
       "ag": 28.124034,
       "al": 36.523069,
       "last_close": 3432.1001,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T04:17:24.588816",
+      "rsi_bounce_last_price": 3490.0
     },
     "YUKEN": {
       "mcap_cr": 1368.0,

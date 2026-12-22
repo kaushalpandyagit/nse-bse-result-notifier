@@ -1913,7 +1913,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 89.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-22T04:16:21.057769",
+    "em_low_breach_last_price": 25.56999969482422
   },
   "NITIRAJ": {
     "trigger_date": "2026-12-18",
