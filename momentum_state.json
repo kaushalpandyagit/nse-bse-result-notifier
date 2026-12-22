@@ -2211,7 +2211,11 @@
       "rsi_al": 23.913317,
       "rs_rank": 90.2,
       "session_date": "2026-12-22",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-22T09:16:22.971008",
+      "rsi_high60_last_price": 2371.699951171875
     },
     "AVANTIFEED": {
       "sma50": 718.8250012207031,
@@ -26403,7 +26407,12 @@
       "rsi_ema_200": 51.5573,
       "ag": 3.124838,
       "al": 4.046647,
-      "last_close": 417.75
+      "last_close": 417.75,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:17:44.003345",
+      "rsi_bounce_last_price": 421.25
     },
     "APOLLOTYRE": {
       "mcap_cr": 27292.722427624012,
@@ -35412,7 +35421,12 @@
       "ag": 1.573828,
       "al": 1.757741,
       "last_close": 215.58,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:17:47.526361",
+      "rsi_bounce_last_price": 218.44000244140625
     },
     "MODIS": {
       "mcap_cr": 841.0,
@@ -37459,7 +37473,9 @@
     "SRM": "2026-12-21",
     "MAZDOCK": "2026-12-21",
     "SWSOLAR": "2026-12-21",
-    "AVANTIFEED": "2026-12-21"
+    "AVANTIFEED": "2026-12-21",
+    "ZAGGLE": "2026-12-22",
+    "BOROSCI": "2026-12-22"
   },
   "early_universe": {
     "HINDCOPPER": {
@@ -38779,13 +38795,14 @@
     "ACE": "2026-12-18",
     "BSE": "2026-12-18",
     "SHREEJISPG": "2026-12-18",
-    "BELRISE": "2026-12-21"
+    "BELRISE": "2026-12-21",
+    "ACUTAAS": "2026-12-22"
   },
   "tight_scan": {
-    "date": "2026-12-21",
-    "at": "14:48",
+    "date": "2026-12-22",
+    "at": "14:47",
     "set_up": 131,
-    "priced": 114,
+    "priced": 113,
     "src": "yahoo",
     "hits": 1
   },
@@ -39078,28 +39095,28 @@
     "TRITURBINE": "2026-12-21"
   },
   "base_scan": {
-    "date": "2026-12-21",
-    "at": "14:48",
-    "set_up": 14,
-    "priced": 13,
+    "date": "2026-12-22",
+    "at": "14:47",
+    "set_up": 12,
+    "priced": 9,
     "src": "yahoo",
-    "hits": 2
+    "hits": 0
   },
   "early_scan": {
-    "date": "2026-12-21",
-    "at": "14:48",
-    "set_up": 8,
-    "priced": 7,
+    "date": "2026-12-22",
+    "at": "14:47",
+    "set_up": 5,
+    "priced": 5,
     "src": "yahoo",
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-21",
-    "at": "14:48",
-    "set_up": 86,
-    "priced": 52,
+    "date": "2026-12-22",
+    "at": "14:47",
+    "set_up": 85,
+    "priced": 49,
     "src": "yahoo",
-    "hits": 4
+    "hits": 2
   },
   "last_sector_report_date": "2026-12-22",
   "ipo_watch": {
