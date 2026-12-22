@@ -3,7 +3,13 @@
     "trigger_date": "2026-12-16",
     "ref_high": 50.9,
     "ref_low": 46.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-22T04:30:05.299220",
+    "fno_low_breach_last_price": 45.9900016784668
   },
   "GRWRHITECH": {
     "trigger_date": "2026-10-22",
@@ -3903,7 +3909,13 @@
     "trigger_date": "2026-12-21",
     "ref_high": 3020.6,
     "ref_low": 2969.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-22T04:30:12.601826",
+    "fno_low_breach_last_price": 2965.0
   },
   "SHIVATEX": {
     "trigger_date": "2026-12-21",

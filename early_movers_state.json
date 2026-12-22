@@ -1861,7 +1861,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 78.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-22T04:30:15.664551",
+    "em_low_breach_last_price": 13.149999618530273
   },
   "DYNPRO": {
     "trigger_date": "2026-12-18",
