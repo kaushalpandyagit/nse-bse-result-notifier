@@ -3918,9 +3918,9 @@
     "fno_low_breach_last_price": 248.8800048828125
   },
   "SYSTMTXC": {
-    "trigger_date": "2026-12-21",
-    "ref_high": 94.9,
-    "ref_low": 88.01,
+    "trigger_date": "2026-12-22",
+    "ref_high": 93.5,
+    "ref_low": 87.21,
     "status": "Active"
   },
   "DIAMONDYD": {
@@ -4005,6 +4005,60 @@
     "trigger_date": "2026-12-21",
     "ref_high": 58.5,
     "ref_low": 53.15,
+    "status": "Active"
+  },
+  "INDOAMIN": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 123.0,
+    "ref_low": 108.4,
+    "status": "Active"
+  },
+  "MONARCH": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 313.95,
+    "ref_low": 304.05,
+    "status": "Active"
+  },
+  "DNAMEDIA": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 1.97,
+    "ref_low": 1.89,
+    "status": "Active"
+  },
+  "SRTL": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 39.5,
+    "ref_low": 37.74,
+    "status": "Active"
+  },
+  "IMAGICAA": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 35.28,
+    "ref_low": 33.98,
+    "status": "Active"
+  },
+  "YOGI": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 164.0,
+    "ref_low": 154.0,
+    "status": "Active"
+  },
+  "3PLAND": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 29.84,
+    "ref_low": 27.65,
+    "status": "Active"
+  },
+  "BELRISE": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 287.5,
+    "ref_low": 270.3,
+    "status": "Active"
+  },
+  "VLSFINANCE": {
+    "trigger_date": "2026-12-22",
+    "ref_high": 209.99,
+    "ref_low": 201.45,
     "status": "Active"
   }
 }
