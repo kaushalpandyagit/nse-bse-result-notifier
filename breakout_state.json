@@ -2437,5 +2437,13 @@
     "baseline_rsi": 42.32324297277822,
     "mcap_cr": 260.208,
     "exchange": "NSE"
+  },
+  "arb_ANURAS": {
+    "session_date": "2026-12-22",
+    "alert_slots": [
+      "H2"
+    ],
+    "spread_last_alert": "2026-12-22T07:17:35.193089",
+    "spread_last_price": 2.773482661490136
   }
 }
