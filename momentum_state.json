@@ -28950,7 +28950,12 @@
       "rsi_ema_200": 46.9712,
       "ag": 1.011396,
       "al": 1.064156,
-      "last_close": 62.16
+      "last_close": 62.16,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:02:29.674091",
+      "rsi_bounce_last_price": 62.34000015258789
     },
     "JAINREC": {
       "mcap_cr": 9524.3684664,
@@ -30138,7 +30143,12 @@
       "rsi_ema_200": 51.1033,
       "ag": 2.874534,
       "al": 3.650246,
-      "last_close": 336.6
+      "last_close": 336.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:02:30.847958",
+      "rsi_bounce_last_price": 335.70001220703125
     },
     "OLAELEC": {
       "mcap_cr": 14266.292521713776,
