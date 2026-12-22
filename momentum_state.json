@@ -33558,7 +33558,12 @@
       "ag": 1.140987,
       "al": 1.785056,
       "last_close": 215.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T08:02:43.230421",
+      "rsi_bounce_last_price": 217.5500030517578
     },
     "CYIENTDLM": {
       "mcap_cr": 6646.0,
@@ -35498,7 +35503,12 @@
       "ag": 0.554416,
       "al": 0.497046,
       "last_close": 56.84,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T08:02:44.955529",
+      "rsi_bounce_last_price": 57.0
     },
     "ORIENTHOT": {
       "mcap_cr": 3153.0,
@@ -39071,7 +39081,7 @@
     "date": "2026-12-22",
     "sent": {},
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-22",
