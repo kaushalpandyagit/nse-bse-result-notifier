@@ -285,11 +285,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-22T06:17:43.423220",
-    "spread_last_price": 2.5886864813039336,
+    "spread_last_alert": "2026-12-22T09:31:18.039584",
+    "spread_last_price": 2.9530175008801263,
     "session_date": "2026-12-22",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -326,11 +327,12 @@
     ]
   },
   "arb_JSWHL": {
-    "spread_last_alert": "2026-12-22T04:31:33.053996",
-    "spread_last_price": 3.328117061243895,
+    "spread_last_alert": "2026-12-22T09:31:16.421618",
+    "spread_last_price": 4.934327298544551,
     "session_date": "2026-12-22",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_RPSGVENT": {
@@ -446,10 +448,8 @@
   "arb_AVL": {
     "spread_last_alert": "2026-11-11T06:31:38.372845",
     "spread_last_price": 3.7749977814729148,
-    "session_date": "2026-11-11",
-    "alert_slots": [
-      "H1"
-    ]
+    "session_date": "2026-12-22",
+    "alert_slots": []
   },
   "arb_KICL": {
     "spread_last_alert": "2026-12-07T04:32:17.488219",
