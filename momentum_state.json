@@ -32960,7 +32960,12 @@
       "ag": 0.265873,
       "al": 0.528858,
       "last_close": 58.67,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:48:18.457342",
+      "rsi_bounce_last_price": 59.20000076293945
     },
     "ANUHPHR": {
       "mcap_cr": 787.0,
@@ -33054,7 +33059,12 @@
       "ag": 3.356899,
       "al": 2.673389,
       "last_close": 339.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:48:19.528229",
+      "rsi_bounce_last_price": 340.0
     },
     "ASAHISONG": {
       "mcap_cr": 421.0,
@@ -33831,7 +33841,12 @@
       "ag": 18.094233,
       "al": 18.481832,
       "last_close": 1947.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:48:21.009084",
+      "rsi_bounce_last_price": 1985.0
     },
     "DVL": {
       "mcap_cr": 1005.0,
@@ -35338,7 +35353,12 @@
       "ag": 6.361466,
       "al": 7.084161,
       "last_close": 672.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:48:22.832179",
+      "rsi_bounce_last_price": 673.9000244140625
     },
     "MAZDA": {
       "mcap_cr": 567.0,
@@ -35422,7 +35442,12 @@
       "ag": 4.910261,
       "al": 5.441844,
       "last_close": 433.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T09:48:23.880867",
+      "rsi_bounce_last_price": 434.5
     },
     "MOBIKWIK": {
       "mcap_cr": 1743.0,
