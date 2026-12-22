@@ -10314,7 +10314,12 @@
       "rsi_al": 4.113816,
       "rs_rank": 97.9,
       "session_date": "2026-12-22",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-22T06:30:46.239410",
+      "ema21_pullback_last_price": 661.9500122070312,
+      "ema21_sent": true
     },
     "IEX": {
       "sma50": 109.0818000793457,
@@ -26006,7 +26011,12 @@
       "rsi_ema_200": 45.4377,
       "ag": 1.510531,
       "al": 3.304569,
-      "last_close": 394.4
+      "last_close": 394.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T06:31:33.184907",
+      "rsi_bounce_last_price": 398.25
     },
     "AARTIIND": {
       "mcap_cr": 16455.76175646024,
@@ -28132,7 +28142,12 @@
       "rsi_ema_200": 46.0237,
       "ag": 0.391519,
       "al": 0.560284,
-      "last_close": 87.5
+      "last_close": 87.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-22T06:31:34.239709",
+      "rsi_bounce_last_price": 88.13999938964844
     },
     "GNFC": {
       "mcap_cr": 6212.651897869049,
