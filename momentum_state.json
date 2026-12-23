@@ -28709,7 +28709,12 @@
       "rsi_ema_200": 47.1797,
       "ag": 0.748097,
       "al": 0.857375,
-      "last_close": 145.82
+      "last_close": 145.82,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T04:48:03.266696",
+      "rsi_bounce_last_price": 146.77000427246094
     },
     "IIFL": {
       "mcap_cr": 18967.758646711725,
@@ -34883,7 +34888,12 @@
       "ag": 1.806904,
       "al": 1.571398,
       "last_close": 1109.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T04:48:09.129095",
+      "rsi_bounce_last_price": 1110.699951171875
     },
     "JINDALPOLY": {
       "mcap_cr": 2911.0,
@@ -38698,7 +38708,7 @@
     "date": "2026-12-23",
     "sent": {},
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-12-23",
