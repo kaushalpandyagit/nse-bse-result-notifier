@@ -31313,7 +31313,12 @@
       "rsi_ema_200": 49.5841,
       "ag": 1.10603,
       "al": 1.453635,
-      "last_close": 171.14
+      "last_close": 171.14,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:03:31.263743",
+      "rsi_bounce_last_price": 172.0
     },
     "SHILCTECH": {
       "mcap_cr": 3607.2095737207032,
@@ -33486,7 +33491,12 @@
       "ag": 9.710493,
       "al": 14.825185,
       "last_close": 1624.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:03:34.601007",
+      "rsi_bounce_last_price": 1639.300048828125
     },
     "CANTABIL": {
       "mcap_cr": 2365.0,
@@ -34001,7 +34011,12 @@
       "ag": 0.410373,
       "al": 0.755318,
       "last_close": 94.43,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:03:37.191284",
+      "rsi_bounce_last_price": 94.5
     },
     "ELDEHSG": {
       "mcap_cr": 763.0,
@@ -38777,7 +38792,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:33"
   },
   "gapup_try": {
     "date": "2026-12-23",
