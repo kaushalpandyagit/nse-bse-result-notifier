@@ -35057,7 +35057,12 @@
       "ag": 2.548013,
       "al": 3.325186,
       "last_close": 302.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:02:50.018145",
+      "rsi_bounce_last_price": 305.0
     },
     "KDDL": {
       "mcap_cr": 5412.0,
@@ -35782,7 +35787,12 @@
       "ag": 7.557745,
       "al": 8.821447,
       "last_close": 665.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:02:51.570039",
+      "rsi_bounce_last_price": 674.0
     },
     "VRAJ": {
       "mcap_cr": 435.0,

@@ -2099,7 +2099,13 @@
     "price_change_pct": 2.42,
     "deliv_pct": 100.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-23T05:01:49.213959",
+    "em_high_breach_last_price": 106.75
   },
   "SAMPANN": {
     "trigger_date": "2026-12-22",
