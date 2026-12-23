@@ -30539,7 +30539,12 @@
       "rsi_ema_200": 49.1937,
       "ag": 2.77636,
       "al": 4.241397,
-      "last_close": 558.8
+      "last_close": 558.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T07:17:16.080006",
+      "rsi_bounce_last_price": 561.5999755859375
     },
     "POLYMED": {
       "mcap_cr": 19927.664019,
@@ -32971,7 +32976,12 @@
       "ag": 5.887959,
       "al": 5.119733,
       "last_close": 802.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T07:17:18.006504",
+      "rsi_bounce_last_price": 809.0
     },
     "ALICON": {
       "mcap_cr": 1645.0,

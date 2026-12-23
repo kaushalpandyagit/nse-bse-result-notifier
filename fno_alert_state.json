@@ -4047,7 +4047,13 @@
     "trigger_date": "2026-12-22",
     "ref_high": 35.28,
     "ref_low": 33.98,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-23T07:16:04.233515",
+    "fno_low_breach_last_price": 33.959999084472656
   },
   "YOGI": {
     "trigger_date": "2026-12-22",
