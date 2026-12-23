@@ -310,9 +310,9 @@
     ]
   },
   "arb_BALAMINES": {
-    "spread_last_alert": "2026-12-02T07:17:22.008838",
-    "spread_last_price": 3.129869706122042,
-    "session_date": "2026-12-02",
+    "spread_last_alert": "2026-12-23T09:31:51.559292",
+    "spread_last_price": 5.243943825973693,
+    "session_date": "2026-12-23",
     "alert_slots": [
       "H2"
     ]
@@ -497,11 +497,12 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-23T04:01:59.176272",
-    "custom_last_price": 145.75,
+    "custom_last_alert": "2026-12-23T09:29:53.729667",
+    "custom_last_price": 142.0,
     "session_date": "2026-12-23",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AETHER": {

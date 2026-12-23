@@ -14352,7 +14352,11 @@
       "rsi_al": 16.180521,
       "rs_rank": 95.3,
       "session_date": "2026-12-23",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-23T09:30:45.592616",
+      "rsi_trendline_last_price": 2551.199951171875
     },
     "LXCHEM": {
       "sma50": 157.5634014892578,
@@ -29051,7 +29055,12 @@
       "rsi_ema_200": 48.3153,
       "ag": 1.66305,
       "al": 2.19954,
-      "last_close": 274.05
+      "last_close": 274.05,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:31:24.935802",
+      "rsi_bounce_last_price": 280.3999938964844
     },
     "JAMNAAUTO": {
       "mcap_cr": 4645.252097653542,
@@ -29116,7 +29125,12 @@
       "rsi_ema_200": 48.7767,
       "ag": 20.63462,
       "al": 33.514946,
-      "last_close": 4975.0
+      "last_close": 4975.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:31:26.307603",
+      "rsi_bounce_last_price": 5003.5
     },
     "JKPAPER": {
       "mcap_cr": 6309.8932308,
@@ -33550,7 +33564,12 @@
       "ag": 1.398157,
       "al": 2.51624,
       "last_close": 126.04,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:31:28.970113",
+      "rsi_bounce_last_price": 128.5
     },
     "BOROLTD": {
       "mcap_cr": 3776.0,
