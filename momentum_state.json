@@ -27171,7 +27171,12 @@
       "rsi_ema_200": 46.3163,
       "ag": 2.228982,
       "al": 2.929058,
-      "last_close": 348.2
+      "last_close": 348.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:17:19.314520",
+      "rsi_bounce_last_price": 350.29998779296875
     },
     "CEMPRO": {
       "mcap_cr": 26145.642564007252,
@@ -37492,7 +37497,9 @@
     "SWSOLAR": "2026-12-21",
     "AVANTIFEED": "2026-12-21",
     "ZAGGLE": "2026-12-22",
-    "BOROSCI": "2026-12-22"
+    "BOROSCI": "2026-12-22",
+    "ATALREAL": "2026-12-23",
+    "KEC": "2026-12-23"
   },
   "early_universe": {
     "IONEXCHANG": {
@@ -38695,12 +38702,12 @@
     "ACUTAAS": "2026-12-22"
   },
   "tight_scan": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "at": "14:47",
-    "set_up": 131,
-    "priced": 113,
+    "set_up": 118,
+    "priced": 106,
     "src": "yahoo",
-    "hits": 1
+    "hits": 0
   },
   "base_universe": {
     "ICICILIFE": {
@@ -38893,18 +38900,19 @@
     "RPPINFRA": "2026-12-17",
     "PACEDIGITK": "2026-12-17",
     "TECHNOE": "2026-12-21",
-    "TRITURBINE": "2026-12-21"
+    "TRITURBINE": "2026-12-21",
+    "ATALREAL": "2026-12-23"
   },
   "base_scan": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "at": "14:47",
-    "set_up": 12,
-    "priced": 9,
+    "set_up": 8,
+    "priced": 6,
     "src": "yahoo",
-    "hits": 0
+    "hits": 1
   },
   "early_scan": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "at": "14:47",
     "set_up": 5,
     "priced": 5,
@@ -38912,10 +38920,10 @@
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "at": "14:47",
-    "set_up": 85,
-    "priced": 49,
+    "set_up": 77,
+    "priced": 46,
     "src": "yahoo",
     "hits": 2
   },
@@ -38951,7 +38959,7 @@
         "at": "13:18"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
