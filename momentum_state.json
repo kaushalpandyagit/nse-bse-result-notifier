@@ -3596,7 +3596,11 @@
       "rsi_al": 19.876499,
       "rs_rank": 92.1,
       "session_date": "2026-12-23",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-23T05:16:34.235587",
+      "zanger_last_price": 2980.0
     },
     "BRIGADE": {
       "sma50": 575.0679992675781,
@@ -29314,7 +29318,12 @@
       "rsi_ema_200": 44.8325,
       "ag": 16.726736,
       "al": 31.961393,
-      "last_close": 2588.0
+      "last_close": 2588.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:18:08.992225",
+      "rsi_bounce_last_price": 2689.60009765625
     },
     "KEC": {
       "mcap_cr": 8161.692162475586,
@@ -30473,7 +30482,12 @@
       "rsi_ema_200": 48.0541,
       "ag": 0.976808,
       "al": 1.452949,
-      "last_close": 158.54
+      "last_close": 158.54,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:18:10.545917",
+      "rsi_bounce_last_price": 161.9499969482422
     },
     "PNBHOUSING": {
       "mcap_cr": 28080.7888424,
@@ -33298,7 +33312,12 @@
       "ag": 0.379711,
       "al": 0.64694,
       "last_close": 100.54,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:18:14.516308",
+      "rsi_bounce_last_price": 103.44999694824219
     },
     "BGRENERGY": {
       "mcap_cr": 2170.0,
@@ -35291,7 +35310,12 @@
       "ag": 3.337082,
       "al": 3.637885,
       "last_close": 263.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:18:17.804472",
+      "rsi_bounce_last_price": 266.6499938964844
     },
     "KSHINTL": {
       "mcap_cr": 7031.0,
@@ -35745,7 +35769,12 @@
       "ag": 0.182169,
       "al": 0.274127,
       "last_close": 24.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:18:19.255457",
+      "rsi_bounce_last_price": 25.309999465942383
     },
     "RBZJEWEL": {
       "mcap_cr": 616.0,
@@ -38716,9 +38745,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-23",
-    "sent": {},
+    "sent": {
+      "NBCC": {
+        "price": 72.85,
+        "at": "10:48"
+      }
+    },
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:48"
   },
   "gapup_try": {
     "date": "2026-12-23",
