@@ -182,6 +182,13 @@ MARKET_HOLIDAYS_2026_2027 = {
     "2027-03-10",  # Id-ul-Fitr (Ramzan Id)
     "2027-03-22",  # Holi
     "2027-03-26",  # Good Friday
+    # HOLIDAYS_2027: NSE circular FAOP/78112, 22 Dec 2026
+    "2027-04-14",  # Dr. Ambedkar Jayanti
+    "2027-04-15",  # Ram Navami
+    "2027-04-19",  # Mahavir Jayanti
+    "2027-05-17",  # Bakri Id
+    "2027-06-16",  # Muharram
+    "2027-10-29",  # Diwali Laxmi Pujan (evening Muhurat session only)
 }
 
 # --- LOAD CUSTOM SYNTHETIC INDICES FROM BUILDER JSON ---
