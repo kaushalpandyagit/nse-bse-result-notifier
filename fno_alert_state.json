@@ -1863,7 +1863,13 @@
     "trigger_date": "2026-12-21",
     "ref_high": 1687.9,
     "ref_low": 1580.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-23T08:01:23.104261",
+    "fno_high_breach_last_price": 1689.0
   },
   "ENIL": {
     "trigger_date": "2026-11-20",
