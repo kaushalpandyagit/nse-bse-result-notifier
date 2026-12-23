@@ -33019,7 +33019,12 @@
       "ag": 0.738547,
       "al": 1.52199,
       "last_close": 135.91,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:18:35.239613",
+      "rsi_bounce_last_price": 140.0
     },
     "AMRUTANJAN": {
       "mcap_cr": 1494.0,
@@ -33477,7 +33482,12 @@
       "ag": 3.590166,
       "al": 3.140527,
       "last_close": 321.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:18:37.256269",
+      "rsi_bounce_last_price": 326.45001220703125
     },
     "BOSCH-HCIL": {
       "mcap_cr": 4398.0,
@@ -34741,7 +34751,12 @@
       "ag": 8.610035,
       "al": 14.514033,
       "last_close": 1085.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:18:40.284479",
+      "rsi_bounce_last_price": 1114.5999755859375
     },
     "INDOAMIN": {
       "mcap_cr": 787.0,
@@ -35753,7 +35768,12 @@
       "ag": 4.566671,
       "al": 5.053141,
       "last_close": 433.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:18:42.788308",
+      "rsi_bounce_last_price": 438.1000061035156
     },
     "MODIS": {
       "mcap_cr": 841.0,
@@ -38792,7 +38812,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:33"
+    "last_check": "11:48"
   },
   "gapup_try": {
     "date": "2026-12-23",
