@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-23T04:01:47.205843",
-    "custom_last_price": 95.0,
+    "custom_last_alert": "2026-12-23T07:01:25.477455",
+    "custom_last_price": 93.94999694824219,
     "session_date": "2026-12-23",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -118,11 +119,12 @@
   "custom_alert_BSE:METAINFO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-23T04:01:53.870967",
-    "custom_last_price": 65.47000122070312,
+    "custom_last_alert": "2026-12-23T07:01:31.571855",
+    "custom_last_price": 74.01000213623047,
     "session_date": "2026-12-23",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_BSE:PGFOILQ_price": {

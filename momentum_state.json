@@ -3597,10 +3597,13 @@
       "rs_rank": 92.1,
       "session_date": "2026-12-23",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "zanger_last_alert": "2026-12-23T05:16:34.235587",
-      "zanger_last_price": 2980.0
+      "zanger_last_price": 2980.0,
+      "vol_breakout_last_alert": "2026-12-23T07:01:54.832345",
+      "vol_breakout_last_price": 3030.0
     },
     "BRIGADE": {
       "sma50": 575.0679992675781,
@@ -33637,7 +33640,12 @@
       "ag": 3.100089,
       "al": 3.988521,
       "last_close": 599.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T07:03:00.495522",
+      "rsi_bounce_last_price": 610.2999877929688
     },
     "CORDSCABLE": {
       "mcap_cr": 355.0,
@@ -35610,7 +35618,12 @@
       "ag": 3.047617,
       "al": 3.069714,
       "last_close": 444.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T07:03:02.798995",
+      "rsi_bounce_last_price": 445.0
     },
     "MARINE": {
       "mcap_cr": 5843.0,
@@ -38827,7 +38840,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:33"
   },
   "gapup_try": {
     "date": "2026-12-23",
