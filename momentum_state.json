@@ -5367,7 +5367,11 @@
       "rsi_al": 3.803753,
       "rs_rank": 94.2,
       "session_date": "2026-12-23",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-23T08:46:33.439893",
+      "zanger_last_price": 600.5
     },
     "CONCOR": {
       "sma50": 424.7209997558594,
@@ -26658,7 +26662,12 @@
       "rsi_ema_200": 50.8062,
       "ag": 10.869904,
       "al": 16.028649,
-      "last_close": 1793.9
+      "last_close": 1793.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T08:47:36.789834",
+      "rsi_bounce_last_price": 1790.0
     },
     "AZAD": {
       "mcap_cr": 18506.544904761085,
@@ -29318,7 +29327,12 @@
       "rsi_ema_200": 53.1387,
       "ag": 2.534274,
       "al": 4.945983,
-      "last_close": 308.0
+      "last_close": 308.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T08:47:38.768212",
+      "rsi_bounce_last_price": 308.25
     },
     "KAYNES": {
       "mcap_cr": 18532.56788732036,
@@ -32154,7 +32168,12 @@
       "rsi_ema_200": 52.8585,
       "ag": 5.566018,
       "al": 8.540459,
-      "last_close": 734.0
+      "last_close": 734.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T08:47:40.903315",
+      "rsi_bounce_last_price": 769.0499877929688
     },
     "TITAGARH": {
       "mcap_cr": 9524.12903735669,
@@ -32972,7 +32991,12 @@
       "ag": 1.052697,
       "al": 1.435758,
       "last_close": 136.17,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T08:47:42.989797",
+      "rsi_bounce_last_price": 137.33999633789062
     },
     "ALBERTDAVD": {
       "mcap_cr": 483.0,
@@ -34608,7 +34632,12 @@
       "ag": 2.566583,
       "al": 2.756199,
       "last_close": 228.81,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T08:47:44.982276",
+      "rsi_bounce_last_price": 236.25999450683594
     },
     "HILINFRA": {
       "mcap_cr": 597.0,
@@ -38888,7 +38917,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:48"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-23",
