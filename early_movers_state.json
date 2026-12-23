@@ -1911,7 +1911,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 65.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2026-12-23T10:01:49.991463",
+    "em_high_breach_last_price": 239.97000122070312
   },
   "APOLSINHOT": {
     "trigger_date": "2026-12-21",

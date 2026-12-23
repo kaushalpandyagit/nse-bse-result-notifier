@@ -4047,7 +4047,13 @@
     "trigger_date": "2026-12-22",
     "ref_high": 39.5,
     "ref_low": 37.74,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-23T10:01:47.307719",
+    "fno_low_breach_last_price": 37.720001220703125
   },
   "IMAGICAA": {
     "trigger_date": "2026-12-22",
