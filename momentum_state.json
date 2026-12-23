@@ -31261,7 +31261,12 @@
       "rsi_ema_200": 56.5656,
       "ag": 9.188726,
       "al": 12.263442,
-      "last_close": 796.8
+      "last_close": 796.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T08:18:24.263678",
+      "rsi_bounce_last_price": 797.0
     },
     "SHADOWFAX": {
       "mcap_cr": 18958.623042183655,
@@ -38878,7 +38883,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:18"
+    "last_check": "13:48"
   },
   "gapup_try": {
     "date": "2026-12-23",
