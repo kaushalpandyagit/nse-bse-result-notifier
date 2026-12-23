@@ -1461,7 +1461,13 @@
     "trigger_date": "2026-12-22",
     "ref_high": 16.98,
     "ref_low": 16.02,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-23T04:02:02.108931",
+    "fno_low_breach_last_price": 16.010000228881836
   },
   "CLSEL": {
     "trigger_date": "2026-11-13",
@@ -4017,7 +4023,13 @@
     "trigger_date": "2026-12-22",
     "ref_high": 1.97,
     "ref_low": 1.89,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-23T04:02:10.681158",
+    "fno_high_breach_last_price": 1.9900000095367432
   },
   "SRTL": {
     "trigger_date": "2026-12-22",
@@ -4041,7 +4053,13 @@
     "trigger_date": "2026-12-22",
     "ref_high": 29.84,
     "ref_low": 27.65,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-23",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-23T04:02:14.002433",
+    "fno_high_breach_last_price": 29.989999771118164
   },
   "BELRISE": {
     "trigger_date": "2026-12-22",
