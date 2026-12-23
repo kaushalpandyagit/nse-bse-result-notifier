@@ -1018,6 +1018,43 @@ def format_stock_list(items, comment=None, third_label="OI"):
     return "\n".join(lines)
 
 
+def _mail_html(sections: list, title: str, fno_symbols=()) -> str:
+    """FNO_MAIL_LINKS: the message as HTML, each stock with the links of the F&O card in morning.html:
+    name = local chart, S = Screener.in, F = forensic box, forensic letter, alignment score."""
+    esc = _rt.html.escape
+    fno = {str(s).strip() for s in fno_symbols}
+    tags = _rt._tags()
+    box = "font-size:10px;font-weight:bold;border-radius:3px;padding:0 3px;text-decoration:none"
+    # "  HINDALCO: price ..." and "  BUY TCI S W A-12 Q2 ...: HDFC ..." (the Telegram tag after a deal's name is dropped)
+    row = re.compile(r"^(\s+(?:🟢 BUY |🔴 SELL )?)([A-Z0-9][A-Z0-9&-]{1,19})(?: S(?: [^:]*)?)?(:.*)$")
+
+    def stock(sym):
+        q = _rt.quote(sym, safe="")
+        e = tags.get(sym) or {}
+        f_css = "color:#fff;background:#4a148c;border:1px solid #4a148c" if sym in fno else "color:#b39ddb;border:1px solid #e1d5f0"
+        out = (f'<b><a href="{_rt.LOCAL}{q}" style="color:#1a237e">{esc(sym)}</a></b> '
+               f'<a href="{_rt.SCREENER}{q}/?screener=1" style="{box};color:#1565c0;border:1px solid #90caf9">S</a> '
+               f'<a href="{_rt.LOCAL}{q}&amp;fz=1" style="{box};{f_css}">F</a>')
+        color = {"C": "#2e7d32", "W": "#ef6c00", "R": "#e53935", "V": "#b71c1c"}.get(e.get("f"))
+        if color:
+            out += f' <b style="color:{color};font-size:11px">{e["f"]}</b>'
+        a = e.get("a")
+        if isinstance(a, (int, float)):
+            bg = "#089981" if a >= 25 else "#f23645" if a <= -25 else "#90a4ae"
+            out += f' <span style="{box};color:#fff;background:{bg}">A{int(a):+d}</span>'
+        return out
+
+    cards = []
+    for sec in sections:
+        lines = []
+        for i, l in enumerate(_rt.html.unescape(strip_html_tags(sec)).split("\n")):
+            m = row.match(l)
+            lines.append(esc(m.group(1).strip()) + " " + stock(m.group(2)) + esc(m.group(3)) if m else f"<b>{esc(l)}</b>" if i == 0 else esc(l))
+        cards.append('<div style="border:1px solid #dde1ea;border-radius:5px;padding:6px 8px;margin:0 0 8px">' + "<br>".join(lines) + "</div>")
+    return ('<html><body style="font-family:sans-serif;font-size:13px;line-height:1.5;color:#222;background:#fff">'
+            f"<h3 style=\"margin:0 0 8px\">{esc(title)}</h3>{''.join(cards)}</body></html>")
+
+
 def main():
     date = datetime.date.today()
     if "--date" in sys.argv:
@@ -1118,9 +1155,16 @@ def main():
 
     try:
         full_email_message = f"\U0001F4C8 <b>F&O + Delivery Analysis \u2014 {date.strftime('%d %b %Y')}</b>\n\n" + "\n\n".join(sections)
+        mail_html = None
+        try:      # FNO_MAIL_LINKS: any problem here only means the mail goes out as plain text
+            mail_html = _mail_html(sections, f"F&O + Delivery Analysis \u2014 {date.strftime('%d %b %Y')}",
+                                   fo_df["TckrSymb"].dropna().unique() if fo_df is not None else ())
+        except Exception as e:
+            log.warning("Linked mail not built, sending plain text: %s", e)
         send_email(
             subject=f"F&O + Delivery Analysis \u2014 {date.strftime('%d %b %Y')}",
             body=strip_html_tags(full_email_message),
+            html=mail_html,
         )
     except Exception as e:
         log.error("CRITICAL: Email dispatch failed. Exception: %s", e)
