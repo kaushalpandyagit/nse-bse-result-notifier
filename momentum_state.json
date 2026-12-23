@@ -31147,7 +31147,12 @@
       "rsi_ema_200": 53.3028,
       "ag": 5.676382,
       "al": 6.915974,
-      "last_close": 572.3
+      "last_close": 572.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:47:23.091834",
+      "rsi_bounce_last_price": 573.0999755859375
     },
     "SBFC": {
       "mcap_cr": 8666.525583341656,
@@ -33121,7 +33126,12 @@
       "ag": 3.117121,
       "al": 2.528861,
       "last_close": 339.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:47:24.841910",
+      "rsi_bounce_last_price": 339.29998779296875
     },
     "ARVSMART": {
       "mcap_cr": 3054.0,
@@ -34295,7 +34305,12 @@
       "ag": 0.241255,
       "al": 0.432673,
       "last_close": 35.09,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T05:47:26.778816",
+      "rsi_bounce_last_price": 35.150001525878906
     },
     "GKWLIMITED": {
       "mcap_cr": 985.0,
@@ -38762,7 +38777,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:48"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-23",
