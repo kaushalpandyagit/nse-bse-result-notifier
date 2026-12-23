@@ -1230,16 +1230,10 @@
     "fno_low_breach_last_price": 18.389999389648438
   },
   "SCANSTL": {
-    "trigger_date": "2026-11-10",
-    "ref_high": 53.62,
+    "trigger_date": "2026-12-23",
+    "ref_high": 53.25,
     "ref_low": 50.0,
-    "status": "Breached Low",
-    "session_date": "2026-11-16",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-16T04:01:52.499896",
-    "fno_low_breach_last_price": 49.959999084472656
+    "status": "Active"
   },
   "AMBIKCO": {
     "trigger_date": "2026-11-11",
@@ -4102,5 +4096,59 @@
     ],
     "fno_high_breach_last_alert": "2026-12-23T09:46:16.409549",
     "fno_high_breach_last_price": 212.49000549316406
+  },
+  "VISHAL": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 15.46,
+    "ref_low": 14.9,
+    "status": "Active"
+  },
+  "ADDIND": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 71.35,
+    "ref_low": 67.5,
+    "status": "Active"
+  },
+  "TEXINFRA": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 132.0,
+    "ref_low": 128.04,
+    "status": "Active"
+  },
+  "PARIN": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 660.0,
+    "ref_low": 639.6,
+    "status": "Active"
+  },
+  "KLBRENG-B": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 427.15,
+    "ref_low": 407.1,
+    "status": "Active"
+  },
+  "M&MFIN": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 258.6,
+    "ref_low": 245.8,
+    "status": "Active"
+  },
+  "IIRM": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 115.0,
+    "ref_low": 105.7,
+    "status": "Active"
+  },
+  "MICEL": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 34.9,
+    "ref_low": 30.26,
+    "status": "Active"
+  },
+  "NSIL": {
+    "trigger_date": "2026-12-23",
+    "ref_high": 5285.0,
+    "ref_low": 4944.0,
+    "status": "Active"
   }
 }
