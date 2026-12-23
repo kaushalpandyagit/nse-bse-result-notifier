@@ -26041,7 +26041,12 @@
       "rsi_ema_200": 45.4377,
       "ag": 1.510531,
       "al": 3.304569,
-      "last_close": 394.4
+      "last_close": 394.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:03:44.256980",
+      "rsi_bounce_last_price": 397.1000061035156
     },
     "AARTIIND": {
       "mcap_cr": 15949.738217879516,
@@ -28291,7 +28296,12 @@
       "rsi_ema_200": 46.7252,
       "ag": 2.284034,
       "al": 2.920451,
-      "last_close": 285.4
+      "last_close": 285.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:03:46.747916",
+      "rsi_bounce_last_price": 283.79998779296875
     },
     "GPIL": {
       "mcap_cr": 13697.087522507843,
@@ -29771,7 +29781,12 @@
       "rsi_ema_200": 51.8368,
       "ag": 7.670632,
       "al": 14.984977,
-      "last_close": 1716.6
+      "last_close": 1716.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:03:48.849294",
+      "rsi_bounce_last_price": 1710.699951171875
     },
     "MANYAVAR": {
       "mcap_cr": 11576.713216064672,
@@ -32804,7 +32819,12 @@
       "ag": 3.325524,
       "al": 6.181844,
       "last_close": 469.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:03:52.305842",
+      "rsi_bounce_last_price": 476.0
     },
     "ABINFRA": {
       "mcap_cr": 1082.0,
@@ -34196,7 +34216,12 @@
       "ag": 14.009151,
       "al": 19.034129,
       "last_close": 2649.1001,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:03:55.288864",
+      "rsi_bounce_last_price": 2670.89990234375
     },
     "EXCELSOFT": {
       "mcap_cr": 840.0,
@@ -34360,7 +34385,12 @@
       "ag": 2.479423,
       "al": 2.293412,
       "last_close": 360.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:03:56.473234",
+      "rsi_bounce_last_price": 364.25
     },
     "GFLLIMITED": {
       "mcap_cr": 747.0,
@@ -36034,7 +36064,12 @@
       "ag": 7.137649,
       "al": 9.730159,
       "last_close": 1005.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T09:03:59.265005",
+      "rsi_bounce_last_price": 1006.0
     },
     "ZIMLAB": {
       "mcap_cr": 818.0,
