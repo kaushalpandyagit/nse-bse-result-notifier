@@ -27718,7 +27718,12 @@
       "rsi_ema_200": 49.5115,
       "ag": 0.630274,
       "al": 1.297934,
-      "last_close": 110.77
+      "last_close": 110.77,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:32:05.887738",
+      "rsi_bounce_last_price": 111.4800033569336
     },
     "EIDPARRY": {
       "mcap_cr": 11098.207166042139,
@@ -34176,7 +34181,12 @@
       "ag": 0.633259,
       "al": 0.752839,
       "last_close": 45.59,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:32:11.876567",
+      "rsi_bounce_last_price": 45.91999816894531
     },
     "FILATEX": {
       "mcap_cr": 4928.0,
@@ -34976,7 +34986,12 @@
       "ag": 4.817668,
       "al": 4.59935,
       "last_close": 654.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-23T06:32:14.615699",
+      "rsi_bounce_last_price": 660.5999755859375
     },
     "JKIPL": {
       "mcap_cr": 382.0,
