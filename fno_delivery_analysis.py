@@ -543,7 +543,10 @@ def analyze_long_short_buildup(df: pd.DataFrame) -> dict:
     try:
         fut = df[df["FinInstrmTp"].str.strip() == "STF"].copy()
         fut["XpryDt"] = pd.to_datetime(fut["XpryDt"], errors="coerce")
-        fut = fut.sort_values("XpryDt").groupby("TckrSymb").first().reset_index()
+        all_oi = fut.groupby("TckrSymb")[["OpnIntrst", "ChngInOpnIntrst"]].sum()      # every expiry: a roll to the next month is not covering
+        fut = fut.sort_values("XpryDt").groupby("TckrSymb").first()
+        fut[["OpnIntrst", "ChngInOpnIntrst"]] = all_oi
+        fut = fut.reset_index()
 
         for _, row in fut.iterrows():
             try:
@@ -576,7 +579,56 @@ def analyze_long_short_buildup(df: pd.DataFrame) -> dict:
 
     return categories
 
-def analyze_position_flows(df: pd.DataFrame, date: datetime.date) -> str:
+def _flow_cr(df: pd.DataFrame) -> pd.Series:
+    """FNO_REPORT_FIXES: per stock, change in futures OI (all expiries) x close, Rs crore."""
+    fut = df[df["FinInstrmTp"].str.strip() == "STF"].copy()
+    chg = pd.to_numeric(fut["ChngInOpnIntrst"], errors="coerce").fillna(0)
+    px = pd.to_numeric(fut["ClsPric"], errors="coerce").fillna(0)
+    return (chg * px / 10000000.0).groupby(fut["TckrSymb"]).sum()
+
+
+def _month_flows(session, date: datetime.date, added: float, closed: float) -> tuple:
+    """(added, closed, trading days counted, weekdays that could not be read) from the 1st to `date`.
+    margin_trends_state.json: {"2026-12": {"days": {"2026-12-01": [added, closed], "2026-12-25": null (no file: holiday)}}}"""
+    state = {}
+    try:
+        state = json.loads(MARGIN_TRENDS_FILE.read_text())
+    except (OSError, ValueError):
+        pass
+    key = date.strftime("%Y-%m")
+    if not isinstance(state.get(key), dict) or "days" not in state[key]:
+        state[key] = {"days": {}}
+    days = state[key]["days"]
+    days[date.isoformat()] = [round(float(added), 2), round(float(closed), 2)]
+    missing, fails, d = [], 0, date.replace(day=1)
+    while d < date:
+        iso = d.isoformat()
+        if d.weekday() < 5 and iso not in days:
+            old = fetch_fo_bhavcopy(session, d) if fails < 3 else None      # 3 failures in a row: NSE is not answering, try next run
+            if old is not None:
+                f = _flow_cr(old)
+                days[iso], fails = [round(float(f[f > 0].sum()), 2), round(float(-f[f < 0].sum()), 2)], 0
+                time.sleep(1)
+            else:
+                fails += 1
+                missing.append(iso)
+        d += datetime.timedelta(days=1)
+    if fails < 3:      # NSE answered for the other days: a day without a file for 4+ days is a holiday, do not ask again
+        for iso in list(missing):
+            if (date - datetime.date.fromisoformat(iso)).days >= 4:
+                days[iso] = None
+                missing.remove(iso)
+    for old_key in sorted(state)[:-3]:
+        state.pop(old_key)
+    try:
+        MARGIN_TRENDS_FILE.write_text(json.dumps(state, indent=1))
+    except OSError as e:
+        log.warning("margin_trends_state.json not written: %s", e)
+    got = [v for k, v in days.items() if v and k <= date.isoformat()]
+    return sum(v[0] for v in got), sum(v[1] for v in got), len(got), len(missing)
+
+
+def analyze_position_flows(df: pd.DataFrame, date: datetime.date, session=None) -> str:
     """Calculates the ₹ Crore value of F&O position closures vs additions daily & month-to-date."""
     try:
         fut = df[df["FinInstrmTp"].str.strip() == "STF"].copy()
@@ -599,27 +651,8 @@ def analyze_position_flows(df: pd.DataFrame, date: datetime.date) -> str:
         added_count = len(added_flows)
         closed_count = len(closed_flows)
         
-        state = {}
-        if MARGIN_TRENDS_FILE.exists():
-            try: state = json.loads(MARGIN_TRENDS_FILE.read_text())
-            except Exception: pass
-        
-        month_key = date.strftime("%Y-%m")
-        if month_key not in state:
-            state[month_key] = {"mtd_added": 0.0, "mtd_closed": 0.0, "mtd_net": 0.0, "last_updated": ""}
-        
-        if state[month_key].get("last_updated") != date.isoformat():
-            state[month_key]["mtd_added"] += today_added_cr
-            state[month_key]["mtd_closed"] += today_closed_cr
-            state[month_key]["mtd_net"] += today_net
-            state[month_key]["last_updated"] = date.isoformat()
-            
-            try: MARGIN_TRENDS_FILE.write_text(json.dumps(state, indent=2))
-            except Exception: pass
-        
-        mtd_added = state[month_key]["mtd_added"]
-        mtd_closed = state[month_key]["mtd_closed"]
-        mtd_net = state[month_key]["mtd_net"]
+        mtd_added, mtd_closed, mtd_days, mtd_missing = _month_flows(session, date, today_added_cr, today_closed_cr)
+        mtd_net = mtd_added - mtd_closed
         
         month_name = date.strftime("%B")
         
@@ -630,7 +663,7 @@ def analyze_position_flows(df: pd.DataFrame, date: datetime.date) -> str:
             f"🟢 <b>Added:</b> ₹{today_added_cr:,.1f} Cr ({added_count} stocks borrowed into)",
             f"🔴 <b>Paid Down:</b> ₹{today_closed_cr:,.1f} Cr ({closed_count} stocks paid down)",
             f"📊 <b>Net Daily:</b> ₹{today_net:,.1f} Cr\n",
-            f"<b>Month-to-Date ({month_name}):</b>",
+            f"<b>Month-to-Date ({month_name}, {mtd_days} trading days" + (f", {mtd_missing} not read" if mtd_missing else "") + "):</b>",
             f"🟢 <b>MTD Added:</b> ₹{mtd_added:,.1f} Cr",
             f"🔴 <b>MTD Closed:</b> ₹{mtd_closed:,.1f} Cr",
             f"📊 <b>Total Owed (Net MTD):</b> ₹{mtd_net:,.1f} Cr\n",
@@ -1000,7 +1033,7 @@ def analyze_participant_oi(df: pd.DataFrame, date: datetime.date, session) -> st
     return "\n".join(lines)
 
 
-def format_stock_list(items, comment=None, third_label="OI"):
+def format_stock_list(items, comment=None, third_label="OI", pair="{}x avg volume"):
     if not items:
         return "  (none)"
     lines = []
@@ -1014,7 +1047,7 @@ def format_stock_list(items, comment=None, third_label="OI"):
             lines.append(line)
         else:
             symbol, val = entry
-            lines.append(f"  {symbol}: {val}x avg volume")
+            lines.append(f"  {symbol}: {pair.format(val)}")
     return "\n".join(lines)
 
 
@@ -1125,7 +1158,7 @@ def main():
             )
 
         # ====== NEW POSITIONAL MARGIN FLOW ENGINE ======
-        flows_text = analyze_position_flows(fo_df, date)
+        flows_text = analyze_position_flows(fo_df, date, session)
         if flows_text:
             sections.append(flows_text)
         # ===============================================
@@ -1136,8 +1169,8 @@ def main():
         sections.append(
             f"\U0001F4CA <b>Put-Call Ratio</b>\n{pcr_line}"
             f"<i>PCR &gt;1 = heavier downside hedging; PCR &lt;1 = heavier upside bets.</i>\n"
-            f"Highest PCR:\n" + format_stock_list(stock_pcr[:5]) +
-            f"\nLowest PCR:\n" + format_stock_list(stock_pcr[-5:])
+            f"Highest PCR:\n" + format_stock_list(stock_pcr[:5], pair="PCR {}") +
+            f"\nLowest PCR:\n" + format_stock_list(stock_pcr[-5:], pair="PCR {}")
         )
     else:
         sections.append("\U0001F4CA <b>F&O buildup/PCR unavailable</b>")
