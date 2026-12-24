@@ -13265,7 +13265,11 @@
       "rsi_al": 3.961083,
       "rs_rank": 96.4,
       "session_date": "2026-12-24",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-24T09:30:47.209273",
+      "rsi_high60_last_price": 763.7999877929688
     },
     "KNRCON": {
       "sma50": 103.27740051269531,
@@ -35366,7 +35370,12 @@
       "ag": 14.544781,
       "al": 16.495816,
       "last_close": 1703.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T09:31:33.030416",
+      "rsi_bounce_last_price": 1717.5999755859375
     },
     "NRAIL": {
       "mcap_cr": 986.0,
