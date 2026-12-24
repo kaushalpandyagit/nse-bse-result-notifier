@@ -2121,7 +2121,13 @@
     "price_change_pct": 2.44,
     "deliv_pct": 66.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-24T04:30:11.553619",
+    "em_high_breach_last_price": 3.440000057220459
   },
   "ANMOL": {
     "trigger_date": "2026-12-23",

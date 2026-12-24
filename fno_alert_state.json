@@ -4137,13 +4137,25 @@
     "trigger_date": "2026-12-23",
     "ref_high": 660.0,
     "ref_low": 639.6,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-24T04:30:06.285473",
+    "fno_low_breach_last_price": 639.0999755859375
   },
   "KLBRENG-B": {
     "trigger_date": "2026-12-23",
     "ref_high": 427.15,
     "ref_low": 407.1,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-24T04:30:07.695366",
+    "fno_high_breach_last_price": 428.6499938964844
   },
   "M&MFIN": {
     "trigger_date": "2026-12-23",

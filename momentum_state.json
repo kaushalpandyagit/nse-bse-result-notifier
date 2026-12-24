@@ -23283,7 +23283,12 @@
       "rsi_al": 3.775271,
       "rs_rank": 95.7,
       "session_date": "2026-12-24",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-24T04:30:57.740752",
+      "ema21_pullback_last_price": 747.4000244140625,
+      "ema21_sent": true
     },
     "THERMAX": {
       "sma50": 2898.3160009765625,
@@ -29569,7 +29574,12 @@
       "rsi_ema_200": 50.6251,
       "ag": 3.808557,
       "al": 6.018944,
-      "last_close": 540.5
+      "last_close": 540.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:09.677737",
+      "rsi_bounce_last_price": 548.9000244140625
     },
     "LLOYDSENGG": {
       "mcap_cr": 11761.169919536102,
@@ -32051,7 +32061,12 @@
       "rsi_ema_200": 52.7402,
       "ag": 7.657435,
       "al": 7.363968,
-      "last_close": 774.4
+      "last_close": 774.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:11.873105",
+      "rsi_bounce_last_price": 775.2000122070312
     },
     "TITAGARH": {
       "mcap_cr": 9567.22480751338,
@@ -33210,7 +33225,12 @@
       "ag": 0.619132,
       "al": 1.015019,
       "last_close": 88.13,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:13.633777",
+      "rsi_bounce_last_price": 89.75
     },
     "BEDMUTHA": {
       "mcap_cr": 331.0,
@@ -33561,7 +33581,12 @@
       "ag": 1.994762,
       "al": 3.286114,
       "last_close": 326.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:14.764237",
+      "rsi_bounce_last_price": 329.75
     },
     "CSLFINANCE": {
       "mcap_cr": 493.0,
@@ -34100,7 +34125,12 @@
       "ag": 1.75322,
       "al": 3.731179,
       "last_close": 396.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:16.352471",
+      "rsi_bounce_last_price": 400.0
     },
     "FROG": {
       "mcap_cr": 459.0,
@@ -34418,7 +34448,12 @@
       "ag": 11.202491,
       "al": 21.422823,
       "last_close": 2097.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:17.828654",
+      "rsi_bounce_last_price": 2099.89990234375
     },
     "HIKAL": {
       "mcap_cr": 2955.0,
@@ -34460,7 +34495,12 @@
       "ag": 1.549949,
       "al": 2.805994,
       "last_close": 348.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:19.036677",
+      "rsi_bounce_last_price": 353.79998779296875
     },
     "HITECHCORP": {
       "mcap_cr": 713.0,
@@ -35348,7 +35388,12 @@
       "ag": 0.324298,
       "al": 0.667807,
       "last_close": 44.02,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:21.478513",
+      "rsi_bounce_last_price": 45.47999954223633
     },
     "SOFTTECH": {
       "mcap_cr": 591.0,
@@ -35404,7 +35449,12 @@
       "ag": 1.296992,
       "al": 2.190682,
       "last_close": 188.13,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T04:31:22.723101",
+      "rsi_bounce_last_price": 190.0
     },
     "SWARAJ": {
       "mcap_cr": 1274.0,
