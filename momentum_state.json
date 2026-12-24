@@ -35308,7 +35308,12 @@
       "ag": 3.950116,
       "al": 4.917179,
       "last_close": 339.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T07:18:34.942004",
+      "rsi_bounce_last_price": 344.45001220703125
     },
     "ORIENTBELL": {
       "mcap_cr": 520.0,
@@ -38444,7 +38449,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:48"
   },
   "gapup_try": {
     "date": "2026-12-24",
