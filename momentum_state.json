@@ -28990,7 +28990,12 @@
       "rsi_ema_200": 47.0285,
       "ag": 0.900642,
       "al": 1.002461,
-      "last_close": 61.28
+      "last_close": 61.28,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T08:31:06.134921",
+      "rsi_bounce_last_price": 61.4900016784668
     },
     "JAINREC": {
       "mcap_cr": 9703.813510927332,
