@@ -26185,7 +26185,12 @@
       "rsi_ema_200": 54.3011,
       "ag": 2.276442,
       "al": 2.751199,
-      "last_close": 401.35
+      "last_close": 401.35,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:17:41.819319",
+      "rsi_bounce_last_price": 401.75
     },
     "ACUTAAS": {
       "mcap_cr": 37080.25066454268,
@@ -29004,7 +29009,12 @@
       "rsi_ema_200": 49.7341,
       "ag": 0.62939,
       "al": 1.381088,
-      "last_close": 115.35
+      "last_close": 115.35,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:17:43.529360",
+      "rsi_bounce_last_price": 116.61000061035156
     },
     "JAYNECOIND": {
       "mcap_cr": 9229.338605545148,
@@ -30485,7 +30495,12 @@
       "rsi_ema_200": 52.0205,
       "ag": 5.963968,
       "al": 8.653557,
-      "last_close": 1089.9
+      "last_close": 1089.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:17:45.578355",
+      "rsi_bounce_last_price": 1090.199951171875
     },
     "PNCINFRA": {
       "mcap_cr": 3024.853388462448,
@@ -31431,7 +31446,12 @@
       "rsi_ema_200": 57.3143,
       "ag": 10.652907,
       "al": 10.419818,
-      "last_close": 902.25
+      "last_close": 902.25,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:17:47.236350",
+      "rsi_bounce_last_price": 906.0
     },
     "SMLMAH": {
       "mcap_cr": 7909.208998753711,
@@ -33630,7 +33650,12 @@
       "ag": 0.913538,
       "al": 1.817976,
       "last_close": 210.27,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:17:49.596748",
+      "rsi_bounce_last_price": 212.5
     },
     "CYIENTDLM": {
       "mcap_cr": 6646.0,
@@ -33869,7 +33894,12 @@
       "ag": 17.052675,
       "al": 15.869018,
       "last_close": 1971.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:17:51.143483",
+      "rsi_bounce_last_price": 1981.9000244140625
     },
     "DVL": {
       "mcap_cr": 1005.0,
@@ -35456,7 +35486,12 @@
       "ag": 5.565064,
       "al": 7.118913,
       "last_close": 445.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:17:54.429780",
+      "rsi_bounce_last_price": 452.75
     },
     "STANLEY": {
       "mcap_cr": 653.0,

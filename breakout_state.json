@@ -266,9 +266,9 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-23T06:19:25.583070",
-    "spread_last_price": 3.597122302158273,
-    "session_date": "2026-12-23",
+    "spread_last_alert": "2026-12-24T05:18:09.275316",
+    "spread_last_price": 2.785782901056682,
+    "session_date": "2026-12-24",
     "alert_slots": [
       "H1"
     ]
@@ -2175,6 +2175,15 @@
     "day_low": 278.5,
     "baseline_rsi": 48.842367019455004,
     "mcap_cr": 9653.77564665,
+    "exchange": "NSE"
+  },
+  "ZEELEARN": {
+    "result_date": "2026-12-24T00:00:00",
+    "filed_at": "2026-12-24T10:41:11",
+    "day_high": 5.730000019073486,
+    "day_low": 5.619999885559082,
+    "baseline_rsi": 38.77682910435237,
+    "mcap_cr": 184.37802372948207,
     "exchange": "NSE"
   }
 }

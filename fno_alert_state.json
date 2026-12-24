@@ -3891,7 +3891,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 37.51,
     "ref_low": 33.3,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-24T05:16:14.431124",
+    "fno_high_breach_last_price": 37.939998626708984
   },
   "BEDMUTHA": {
     "trigger_date": "2026-12-18",
@@ -4119,7 +4125,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 15.46,
     "ref_low": 14.9,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-24T05:16:18.465125",
+    "fno_low_breach_last_price": 14.880000114440918
   },
   "ADDIND": {
     "trigger_date": "2026-12-23",
