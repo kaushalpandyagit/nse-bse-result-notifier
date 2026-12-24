@@ -30414,7 +30414,12 @@
       "rsi_ema_200": 50.3934,
       "ag": 2.953547,
       "al": 3.466959,
-      "last_close": 242.79
+      "last_close": 242.79,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:47:24.111850",
+      "rsi_bounce_last_price": 247.75999450683594
     },
     "PGEL": {
       "mcap_cr": 15672.703484954834,
@@ -38432,10 +38437,14 @@
       "GMDCLTD": {
         "price": 470.95,
         "at": "10:17"
+      },
+      "ABLBL": {
+        "price": 72.56,
+        "at": "12:17"
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-24",
