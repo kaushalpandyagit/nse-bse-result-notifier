@@ -33913,7 +33913,12 @@
       "ag": 1.509179,
       "al": 1.750218,
       "last_close": 286.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:31:25.324087",
+      "rsi_bounce_last_price": 289.25
     },
     "DWARKESH": {
       "mcap_cr": 873.0,
@@ -34096,7 +34101,12 @@
       "ag": 12.908401,
       "al": 16.412081,
       "last_close": 2661.1001,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:31:26.878907",
+      "rsi_bounce_last_price": 2670.199951171875
     },
     "EXCELSOFT": {
       "mcap_cr": 840.0,
@@ -34447,7 +34457,12 @@
       "ag": 2.685293,
       "al": 4.532427,
       "last_close": 324.35,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:31:28.234316",
+      "rsi_bounce_last_price": 331.8999938964844
     },
     "GULFOILLUB": {
       "mcap_cr": 5519.0,
@@ -38370,7 +38385,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "11:01"
   },
   "gapup_try": {
     "date": "2026-12-24",
