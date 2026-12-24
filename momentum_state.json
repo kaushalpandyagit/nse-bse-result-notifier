@@ -27757,7 +27757,12 @@
       "rsi_ema_200": 47.5224,
       "ag": 2.241975,
       "al": 3.512671,
-      "last_close": 417.8
+      "last_close": 417.8,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:03:19.635382",
+      "rsi_bounce_last_price": 422.75
     },
     "ELECTCAST": {
       "mcap_cr": 3503.2519640040205,
@@ -28160,7 +28165,12 @@
       "rsi_ema_200": 45.7948,
       "ag": 0.313472,
       "al": 0.576499,
-      "last_close": 85.58
+      "last_close": 85.58,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:03:20.770156",
+      "rsi_bounce_last_price": 86.16999816894531
     },
     "GNFC": {
       "mcap_cr": 6151.671604109524,
@@ -29971,7 +29981,12 @@
       "rsi_ema_200": 55.1423,
       "ag": 3.26896,
       "al": 4.517608,
-      "last_close": 368.55
+      "last_close": 368.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:03:23.200440",
+      "rsi_bounce_last_price": 376.04998779296875
     },
     "NBCC": {
       "mcap_cr": 19561.49917602539,
@@ -38320,7 +38335,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-24",
