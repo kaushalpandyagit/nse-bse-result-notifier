@@ -30440,7 +30440,12 @@
       "rsi_ema_200": 49.085,
       "ag": 32.137917,
       "al": 30.829742,
-      "last_close": 5737.5
+      "last_close": 5737.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:31:19.643250",
+      "rsi_bounce_last_price": 5752.5
     },
     "PGIL": {
       "mcap_cr": 16042.59829507932,
