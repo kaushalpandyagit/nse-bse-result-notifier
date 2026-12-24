@@ -4071,7 +4071,13 @@
     "trigger_date": "2026-12-22",
     "ref_high": 164.0,
     "ref_low": 154.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-24T04:01:33.300619",
+    "fno_high_breach_last_price": 165.0
   },
   "3PLAND": {
     "trigger_date": "2026-12-22",
