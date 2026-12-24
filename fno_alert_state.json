@@ -2832,16 +2832,10 @@
     "fno_low_breach_last_price": 1905.5
   },
   "INNOVANA": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 279.9,
-    "ref_low": 267.35,
-    "status": "Breached Low",
-    "session_date": "2026-12-04",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-12-04T05:16:14.548928",
-    "fno_low_breach_last_price": 266.0
+    "trigger_date": "2026-12-24",
+    "ref_high": 242.0,
+    "ref_low": 231.05,
+    "status": "Active"
   },
   "ISHANCH": {
     "trigger_date": "2026-12-17",
@@ -2976,16 +2970,10 @@
     "fno_low_breach_last_price": 259.20001220703125
   },
   "BENGALASM": {
-    "trigger_date": "2026-12-04",
-    "ref_high": 5712.0,
-    "ref_low": 5603.5,
-    "status": "Breached High",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_high_breach_last_alert": "2026-12-08T08:16:09.620752",
-    "fno_high_breach_last_price": 5770.0
+    "trigger_date": "2026-12-24",
+    "ref_high": 5067.5,
+    "ref_low": 4950.0,
+    "status": "Active"
   },
   "MAGNUM": {
     "trigger_date": "2026-12-04",
@@ -4233,6 +4221,54 @@
     "trigger_date": "2026-12-23",
     "ref_high": 453.15,
     "ref_low": 442.65,
+    "status": "Active"
+  },
+  "SURANAT&P": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 13.94,
+    "ref_low": 12.82,
+    "status": "Active"
+  },
+  "SBGLP": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 20.8,
+    "ref_low": 17.0,
+    "status": "Active"
+  },
+  "ATGL": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 526.5,
+    "ref_low": 487.1,
+    "status": "Active"
+  },
+  "APOORVA": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 30.45,
+    "ref_low": 27.57,
+    "status": "Active"
+  },
+  "SESHAPAPER": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 217.0,
+    "ref_low": 200.0,
+    "status": "Active"
+  },
+  "TVSELECT": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 416.9,
+    "ref_low": 372.45,
+    "status": "Active"
+  },
+  "GRPLTD": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 1829.0,
+    "ref_low": 1763.1,
+    "status": "Active"
+  },
+  "RANEHOLDIN": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 1574.8,
+    "ref_low": 1478.1,
     "status": "Active"
   }
 }

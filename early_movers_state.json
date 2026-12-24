@@ -47,22 +47,6 @@
     "em_low_breach_last_alert": "2026-12-10T06:01:22.688566",
     "em_low_breach_last_price": 281.6000061035156
   },
-  "BEARDSELL": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 28.0,
-    "ref_low": 26.27,
-    "ref_close": 26.46,
-    "price_change_pct": -2.47,
-    "deliv_pct": 72.5,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-08T05:30:02.806119",
-    "em_low_breach_last_price": 26.110000610351562
-  },
   "ADVIKCA": {
     "trigger_date": "2026-12-07",
     "ref_high": 0.84,
@@ -226,134 +210,6 @@
     "deliv_pct": 89.1,
     "direction": "up",
     "status": "Expired"
-  },
-  "TREJHARA": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 125.99,
-    "ref_low": 117.02,
-    "ref_close": 118.97,
-    "price_change_pct": -2.49,
-    "deliv_pct": 74.4,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-07",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-07T05:01:19.898369",
-    "em_low_breach_last_price": 117.0
-  },
-  "NILE": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 1200.0,
-    "ref_low": 1159.0,
-    "ref_close": 1184.9,
-    "price_change_pct": 2.47,
-    "deliv_pct": 81.4,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-08T09:46:13.198401",
-    "em_low_breach_last_price": 1147.5
-  },
-  "LOTUSDEV": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 237.0,
-    "ref_low": 226.41,
-    "ref_close": 234.55,
-    "price_change_pct": 2.45,
-    "deliv_pct": 60.3,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-08T10:01:38.853650",
-    "em_low_breach_last_price": 226.0
-  },
-  "TFL": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 11.59,
-    "ref_low": 11.0,
-    "ref_close": 11.2,
-    "price_change_pct": -2.44,
-    "deliv_pct": 90.1,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-04",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-04T03:46:30.129705",
-    "em_low_breach_last_price": 10.979999542236328
-  },
-  "USK": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 18.99,
-    "ref_low": 18.08,
-    "ref_close": 18.91,
-    "price_change_pct": 2.44,
-    "deliv_pct": 66.7,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-07",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-07T06:01:23.788608",
-    "em_low_breach_last_price": 18.0
-  },
-  "TRANSCOR": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 23.39,
-    "ref_low": 22.01,
-    "ref_close": 23.15,
-    "price_change_pct": 2.43,
-    "deliv_pct": 90.3,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-07",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-07T05:16:11.491147",
-    "em_low_breach_last_price": 22.0
-  },
-  "TECHNVISN": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 3868.9,
-    "ref_low": 3678.5,
-    "ref_close": 3783.3,
-    "price_change_pct": 2.43,
-    "deliv_pct": 73.8,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-04",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-04T04:46:25.960896",
-    "em_low_breach_last_price": 3635.0
-  },
-  "STERTOOLS": {
-    "trigger_date": "2026-12-03",
-    "ref_high": 216.78,
-    "ref_low": 205.89,
-    "ref_close": 208.28,
-    "price_change_pct": -2.42,
-    "deliv_pct": 64.3,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-08T08:16:15.227764",
-    "em_low_breach_last_price": 205.5
   },
   "SBGLP": {
     "trigger_date": "2026-12-04",
@@ -2204,5 +2060,105 @@
     ],
     "em_high_breach_last_alert": "2026-12-24T03:46:37.770122",
     "em_high_breach_last_price": 15.199999809265137
+  },
+  "SURYALA": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 380.0,
+    "ref_low": 354.0,
+    "ref_close": 363.9,
+    "price_change_pct": -2.49,
+    "deliv_pct": 87.4,
+    "direction": "down",
+    "status": "Active"
+  },
+  "AEROPLANE": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 271.45,
+    "ref_low": 262.26,
+    "ref_close": 262.82,
+    "price_change_pct": -2.48,
+    "deliv_pct": 63.5,
+    "direction": "down",
+    "status": "Active"
+  },
+  "JYOTIRES": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 936.0,
+    "ref_low": 903.0,
+    "ref_close": 910.0,
+    "price_change_pct": -2.47,
+    "deliv_pct": 67.7,
+    "direction": "down",
+    "status": "Active"
+  },
+  "LICNETFSEN": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 953.9,
+    "ref_low": 931.2,
+    "ref_close": 933.83,
+    "price_change_pct": -2.44,
+    "deliv_pct": 83.7,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SHYAMCENT": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 4.53,
+    "ref_low": 4.15,
+    "ref_close": 4.41,
+    "price_change_pct": -2.43,
+    "deliv_pct": 79.1,
+    "direction": "down",
+    "status": "Active"
+  },
+  "ARIHANT": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 818.3,
+    "ref_low": 799.95,
+    "ref_close": 801.45,
+    "price_change_pct": -2.43,
+    "deliv_pct": 75.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SEJALLTD": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 802.65,
+    "ref_low": 770.05,
+    "ref_close": 777.7,
+    "price_change_pct": -2.42,
+    "deliv_pct": 68.2,
+    "direction": "down",
+    "status": "Active"
+  },
+  "BIRLAPREC": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 51.5,
+    "ref_low": 47.9,
+    "ref_close": 50.48,
+    "price_change_pct": 2.41,
+    "deliv_pct": 89.1,
+    "direction": "up",
+    "status": "Active"
+  },
+  "BROOKS": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 64.5,
+    "ref_low": 61.15,
+    "ref_close": 61.48,
+    "price_change_pct": -2.41,
+    "deliv_pct": 67.1,
+    "direction": "down",
+    "status": "Active"
+  },
+  "VALIANTLAB": {
+    "trigger_date": "2026-12-24",
+    "ref_high": 80.66,
+    "ref_low": 77.0,
+    "ref_close": 78.65,
+    "price_change_pct": 2.38,
+    "deliv_pct": 65.1,
+    "direction": "up",
+    "status": "Active"
   }
 }
