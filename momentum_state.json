@@ -29705,7 +29705,12 @@
       "rsi_ema_200": 47.2874,
       "ag": 0.981588,
       "al": 1.945553,
-      "last_close": 138.54
+      "last_close": 138.54,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:02:33.063989",
+      "rsi_bounce_last_price": 141.99000549316406
     },
     "M&MFIN": {
       "mcap_cr": 35921.78544075,
@@ -32929,7 +32934,12 @@
       "ag": 5.46739,
       "al": 4.900466,
       "last_close": 800.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:02:35.103556",
+      "rsi_bounce_last_price": 805.9000244140625
     },
     "ALICON": {
       "mcap_cr": 1645.0,
@@ -38400,7 +38410,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-24",

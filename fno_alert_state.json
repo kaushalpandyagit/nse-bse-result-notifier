@@ -4197,7 +4197,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 34.9,
     "ref_low": 30.26,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-24T06:01:35.695178",
+    "fno_low_breach_last_price": 29.969999313354492
   },
   "NSIL": {
     "trigger_date": "2026-12-23",
