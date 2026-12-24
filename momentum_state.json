@@ -34158,7 +34158,12 @@
       "ag": 0.336734,
       "al": 0.484153,
       "last_close": 39.23,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T09:48:06.084055",
+      "rsi_bounce_last_price": 39.529998779296875
     },
     "ESCONET": {
       "mcap_cr": 406.0,
@@ -34741,7 +34746,12 @@
       "ag": 3.639717,
       "al": 4.024657,
       "last_close": 551.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T09:48:08.090965",
+      "rsi_bounce_last_price": 561.0
     },
     "HTMEDIA": {
       "mcap_cr": 536.0,
@@ -35356,7 +35366,12 @@
       "ag": 0.622926,
       "al": 0.832098,
       "last_close": 123.51,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T09:48:09.696961",
+      "rsi_bounce_last_price": 125.0
     },
     "NPST": {
       "mcap_cr": 3532.0,
