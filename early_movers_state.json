@@ -2091,7 +2091,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 88.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-24T06:16:22.701330",
+    "em_low_breach_last_price": 5.460000038146973
   },
   "ELANTAS": {
     "trigger_date": "2026-12-23",
@@ -2175,7 +2181,13 @@
     "price_change_pct": -2.42,
     "deliv_pct": 60.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-24T06:16:23.945123",
+    "em_high_breach_last_price": 102.66999816894531
   },
   "SETCO": {
     "trigger_date": "2026-12-23",

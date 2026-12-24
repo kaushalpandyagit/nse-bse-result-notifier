@@ -4149,7 +4149,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 132.0,
     "ref_low": 128.04,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-24T06:16:19.132669",
+    "fno_high_breach_last_price": 132.72999572753906
   },
   "PARIN": {
     "trigger_date": "2026-12-23",

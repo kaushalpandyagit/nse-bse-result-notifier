@@ -30040,7 +30040,12 @@
       "rsi_ema_200": 55.4062,
       "ag": 24.454054,
       "al": 39.233707,
-      "last_close": 2529.3
+      "last_close": 2529.3,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:17:38.384859",
+      "rsi_bounce_last_price": 2623.39990234375
     },
     "NEPHROPLUS": {
       "mcap_cr": 6959.6564074,
@@ -34721,7 +34726,12 @@
       "ag": 8.880748,
       "al": 13.477317,
       "last_close": 1098.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:17:41.597205",
+      "rsi_bounce_last_price": 1114.9000244140625
     },
     "INFINIUM": {
       "mcap_cr": 463.0,
@@ -34791,7 +34801,12 @@
       "ag": 4.541733,
       "al": 4.552447,
       "last_close": 538.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:17:42.772032",
+      "rsi_bounce_last_price": 543.0499877929688
     },
     "JAYAGROGN": {
       "mcap_cr": 715.0,
@@ -34973,7 +34988,12 @@
       "ag": 4.857518,
       "al": 5.29415,
       "last_close": 355.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T06:17:43.956302",
+      "rsi_bounce_last_price": 358.0
     },
     "LUXIND": {
       "mcap_cr": 3519.0,
@@ -38410,7 +38430,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-24",
