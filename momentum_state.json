@@ -34429,7 +34429,12 @@
       "ag": 2.363279,
       "al": 3.095719,
       "last_close": 409.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:47:15.301698",
+      "rsi_bounce_last_price": 410.6499938964844
     },
     "GUJAPOLLO": {
       "mcap_cr": 405.0,
@@ -35169,7 +35174,12 @@
       "ag": 0.15816,
       "al": 0.242203,
       "last_close": 29.56,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:47:18.146413",
+      "rsi_bounce_last_price": 29.799999237060547
     },
     "MUKANDLTD": {
       "mcap_cr": 1879.0,
@@ -35197,7 +35207,12 @@
       "ag": 0.243443,
       "al": 0.254546,
       "last_close": 25.59,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T05:47:19.227004",
+      "rsi_bounce_last_price": 25.6200008392334
     },
     "NAHARINDUS": {
       "mcap_cr": 545.0,
@@ -38385,7 +38400,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:01"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-24",
