@@ -128,10 +128,12 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-23T07:46:03.313408",
-    "custom_last_price": 173.3000030517578,
+    "custom_last_alert": "2026-12-24T04:16:04.226584",
+    "custom_last_price": 176.5,
     "session_date": "2026-12-24",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
     "alerted": false,
@@ -377,11 +379,11 @@
     "alert_slots": []
   },
   "arb_RANEHOLDIN": {
-    "spread_last_alert": "2026-12-07T09:03:08.381811",
-    "spread_last_price": 2.5272875403159114,
-    "session_date": "2026-12-07",
+    "spread_last_alert": "2026-12-24T04:18:07.249380",
+    "spread_last_price": 3.071528184711426,
+    "session_date": "2026-12-24",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_AXISCADES": {
@@ -409,11 +411,11 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-12-22T08:47:39.347391",
-    "spread_last_price": 2.760289079051907,
-    "session_date": "2026-12-22",
+    "spread_last_alert": "2026-12-24T04:18:14.811696",
+    "spread_last_price": 6.448814706216097,
+    "session_date": "2026-12-24",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_AVL": {
@@ -550,10 +552,8 @@
   "arb_ASTRAMICRO": {
     "spread_last_alert": "2026-11-13T03:52:58.249406",
     "spread_last_price": 2.586206896551724,
-    "session_date": "2026-11-13",
-    "alert_slots": [
-      "H1"
-    ]
+    "session_date": "2026-12-24",
+    "alert_slots": []
   },
   "arb_AEQUS": {
     "spread_last_alert": "2026-10-27T09:36:49.060145",

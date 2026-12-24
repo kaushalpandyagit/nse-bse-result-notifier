@@ -3693,7 +3693,13 @@
     "trigger_date": "2026-12-16",
     "ref_high": 66.0,
     "ref_low": 55.55,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-24T04:16:11.576763",
+    "fno_low_breach_last_price": 55.5
   },
   "LAGNAM": {
     "trigger_date": "2026-12-16",
