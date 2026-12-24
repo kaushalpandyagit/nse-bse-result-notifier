@@ -14887,7 +14887,14 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 5.995484,
       "rsi_al": 2.243269,
-      "rs_rank": 87.0
+      "rs_rank": 87.0,
+      "session_date": "2026-12-24",
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-24T07:30:47.262445",
+      "ema21_pullback_last_price": 632.25,
+      "ema21_sent": true
     },
     "MGL": {
       "sma50": 1082.0199987792969,
@@ -29666,7 +29673,12 @@
       "rsi_ema_200": 50.8446,
       "ag": 2.516194,
       "al": 3.183882,
-      "last_close": 409.75
+      "last_close": 409.75,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T07:31:22.012320",
+      "rsi_bounce_last_price": 421.6000061035156
     },
     "LUMAXIND": {
       "mcap_cr": 5296.4249512,
@@ -34295,7 +34307,12 @@
       "ag": 2.302322,
       "al": 2.543882,
       "last_close": 354.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T07:31:24.955798",
+      "rsi_bounce_last_price": 357.45001220703125
     },
     "GFLLIMITED": {
       "mcap_cr": 747.0,
@@ -34426,7 +34443,12 @@
       "ag": 3.449865,
       "al": 5.240232,
       "last_close": 718.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T07:31:26.439326",
+      "rsi_bounce_last_price": 718.8499755859375
     },
     "GTPL": {
       "mcap_cr": 585.0,
