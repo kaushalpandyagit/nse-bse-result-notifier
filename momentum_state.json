@@ -3484,7 +3484,11 @@
       "rsi_al": 6.926426,
       "rs_rank": 94.5,
       "session_date": "2026-12-24",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-24T09:16:34.467556",
+      "rsi_high60_last_price": 775.0
     },
     "BORORENEW": {
       "sma50": 395.88299865722655,
@@ -32641,7 +32645,12 @@
       "rsi_ema_200": 51.9128,
       "ag": 4.832336,
       "al": 8.429346,
-      "last_close": 563.4
+      "last_close": 563.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T09:18:26.057118",
+      "rsi_bounce_last_price": 573.9000244140625
     },
     "WEWORK": {
       "mcap_cr": 8981.450028283942,
@@ -33132,7 +33141,12 @@
       "ag": 1.332319,
       "al": 1.853216,
       "last_close": 201.11,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T09:18:27.757452",
+      "rsi_bounce_last_price": 204.88999938964844
     },
     "ARIS": {
       "mcap_cr": 1723.0,
@@ -34629,7 +34643,12 @@
       "ag": 2.479685,
       "al": 2.559328,
       "last_close": 230.16,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T09:18:30.469233",
+      "rsi_bounce_last_price": 235.75
     },
     "HILINFRA": {
       "mcap_cr": 597.0,
@@ -37102,7 +37121,11 @@
     "ZAGGLE": "2026-12-22",
     "BOROSCI": "2026-12-22",
     "ATALREAL": "2026-12-23",
-    "KEC": "2026-12-23"
+    "KEC": "2026-12-23",
+    "NIITMTS": "2026-12-24",
+    "VIKRAMSOLR": "2026-12-24",
+    "GMDCLTD": "2026-12-24",
+    "ABLBL": "2026-12-24"
   },
   "early_universe": {
     "MAPMYINDIA": {
@@ -38272,15 +38295,16 @@
     "BSE": "2026-12-18",
     "SHREEJISPG": "2026-12-18",
     "BELRISE": "2026-12-21",
-    "ACUTAAS": "2026-12-22"
+    "ACUTAAS": "2026-12-22",
+    "ASTRAMICRO": "2026-12-24"
   },
   "tight_scan": {
-    "date": "2026-12-23",
-    "at": "14:47",
-    "set_up": 118,
-    "priced": 106,
+    "date": "2026-12-24",
+    "at": "14:48",
+    "set_up": 115,
+    "priced": 101,
     "src": "yahoo",
-    "hits": 0
+    "hits": 1
   },
   "base_universe": {
     "HEGAM": {
@@ -38477,28 +38501,28 @@
     "ATALREAL": "2026-12-23"
   },
   "base_scan": {
-    "date": "2026-12-23",
-    "at": "14:47",
+    "date": "2026-12-24",
+    "at": "14:48",
     "set_up": 8,
-    "priced": 6,
-    "src": "yahoo",
-    "hits": 1
-  },
-  "early_scan": {
-    "date": "2026-12-23",
-    "at": "14:47",
-    "set_up": 5,
     "priced": 5,
     "src": "yahoo",
     "hits": 0
   },
-  "rev_scan": {
-    "date": "2026-12-23",
-    "at": "14:47",
-    "set_up": 77,
-    "priced": 46,
+  "early_scan": {
+    "date": "2026-12-24",
+    "at": "14:48",
+    "set_up": 5,
+    "priced": 4,
     "src": "yahoo",
-    "hits": 2
+    "hits": 0
+  },
+  "rev_scan": {
+    "date": "2026-12-24",
+    "at": "14:48",
+    "set_up": 73,
+    "priced": 41,
+    "src": "yahoo",
+    "hits": 4
   },
   "last_sector_report_date": "2026-12-24",
   "ipo_watch": {},
@@ -38515,7 +38539,7 @@
         "at": "12:17"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
