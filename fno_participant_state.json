@@ -1,19 +1,5 @@
 {
  "history": {
-  "2026-12-10": {
-   "smart_net": {
-    "net_fut": -97675,
-    "net_call": -268745,
-    "net_put": 428187
-   },
-   "retail_net": {
-    "net_fut": 79314,
-    "net_call": 259443,
-    "net_put": -484481
-   },
-   "fii_long_pct": 26.183339612985947,
-   "fii_net_fut": -84703
-  },
   "2026-12-11": {
    "smart_net": {
     "net_fut": -88679,
@@ -139,6 +125,20 @@
    },
    "fii_long_pct": 25.640381028997695,
    "fii_net_fut": -106586
+  },
+  "2026-12-24": {
+   "smart_net": {
+    "net_fut": -135423,
+    "net_call": -216625,
+    "net_put": 600307
+   },
+   "retail_net": {
+    "net_fut": 121881,
+    "net_call": 210128,
+    "net_put": -646603
+   },
+   "fii_long_pct": 23.434716790112844,
+   "fii_net_fut": -111257
   }
  }
 }
