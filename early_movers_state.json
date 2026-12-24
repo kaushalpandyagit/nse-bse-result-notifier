@@ -1487,7 +1487,7 @@
     "price_change_pct": -2.43,
     "deliv_pct": 63.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Expired"
   },
   "LOYALTEX": {
     "trigger_date": "2026-12-16",
@@ -2049,7 +2049,13 @@
     "price_change_pct": -2.42,
     "deliv_pct": 63.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-24T03:46:32.719141",
+    "em_high_breach_last_price": 22.489999771118164
   },
   "SEIL": {
     "trigger_date": "2026-12-23",
@@ -2059,7 +2065,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 80.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-24T03:46:33.894317",
+    "em_low_breach_last_price": 170.88999938964844
   },
   "ARVINDFASN": {
     "trigger_date": "2026-12-23",
@@ -2129,7 +2141,13 @@
     "price_change_pct": 2.43,
     "deliv_pct": 81.5,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-24T03:46:35.885213",
+    "em_low_breach_last_price": 3437.199951171875
   },
   "REGAAL": {
     "trigger_date": "2026-12-23",
@@ -2149,6 +2167,12 @@
     "price_change_pct": 2.41,
     "deliv_pct": 75.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-24T03:46:37.770122",
+    "em_high_breach_last_price": 15.199999809265137
   }
 }

@@ -1233,7 +1233,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 53.25,
     "ref_low": 50.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-24T03:46:16.862305",
+    "fno_low_breach_last_price": 49.06999969482422
   },
   "AMBIKCO": {
     "trigger_date": "2026-11-11",
@@ -4137,7 +4143,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 115.0,
     "ref_low": 105.7,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-24T03:46:29.018322",
+    "fno_high_breach_last_price": 115.5
   },
   "MICEL": {
     "trigger_date": "2026-12-23",
