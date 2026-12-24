@@ -29818,7 +29818,12 @@
       "rsi_ema_200": 47.564,
       "ag": 11.928359,
       "al": 13.004784,
-      "last_close": 1525.4
+      "last_close": 1525.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T08:47:21.470668",
+      "rsi_bounce_last_price": 1540.0
     },
     "MBAPL": {
       "mcap_cr": 8472.210479967041,
@@ -30633,7 +30638,12 @@
       "rsi_ema_200": 50.5948,
       "ag": 2.593593,
       "al": 4.366017,
-      "last_close": 366.85
+      "last_close": 366.85,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T08:47:22.468086",
+      "rsi_bounce_last_price": 372.79998779296875
     },
     "PREMIERENE": {
       "mcap_cr": 31712.813988843543,
@@ -34373,7 +34383,12 @@
       "ag": 6.916521,
       "al": 7.095819,
       "last_close": 1644.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-24T08:47:25.271285",
+      "rsi_bounce_last_price": 1666.0
     },
     "GLOBAL": {
       "mcap_cr": 820.0,
@@ -38486,7 +38501,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-24",
