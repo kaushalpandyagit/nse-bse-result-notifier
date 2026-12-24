@@ -4125,7 +4125,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 71.35,
     "ref_low": 67.5,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-24T04:46:15.700867",
+    "fno_high_breach_last_price": 71.98999786376953
   },
   "TEXINFRA": {
     "trigger_date": "2026-12-23",

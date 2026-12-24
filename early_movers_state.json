@@ -2101,7 +2101,13 @@
     "price_change_pct": 2.49,
     "deliv_pct": 62.9,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-24T04:46:20.435711",
+    "em_high_breach_last_price": 11367.0
   },
   "MIDBANKADD": {
     "trigger_date": "2026-12-23",
@@ -2137,7 +2143,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 62.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-24",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-24T04:46:21.766126",
+    "em_low_breach_last_price": 10.229999542236328
   },
   "VHL": {
     "trigger_date": "2026-12-23",
