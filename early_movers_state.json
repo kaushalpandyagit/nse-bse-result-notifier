@@ -2043,7 +2043,13 @@
     "price_change_pct": 2.41,
     "deliv_pct": 89.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-28T05:30:02.098868",
+    "em_high_breach_last_price": 52.349998474121094
   },
   "BROOKS": {
     "trigger_date": "2026-12-25",

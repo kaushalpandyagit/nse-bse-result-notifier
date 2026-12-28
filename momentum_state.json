@@ -29590,7 +29590,12 @@
       "rsi_ema_200": 49.8667,
       "ag": 0.407887,
       "al": 0.413076,
-      "last_close": 40.57
+      "last_close": 40.57,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:31:20.277497",
+      "rsi_bounce_last_price": 41.119998931884766
     },
     "LALPATHLAB": {
       "mcap_cr": 32022.524578970704,
@@ -30019,7 +30024,12 @@
       "rsi_ema_200": 55.8331,
       "ag": 3.674749,
       "al": 4.194922,
-      "last_close": 377.5
+      "last_close": 377.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:31:21.526401",
+      "rsi_bounce_last_price": 378.04998779296875
     },
     "NBCC": {
       "mcap_cr": 19278.000411987305,
@@ -33152,7 +33162,12 @@
       "ag": 5.697697,
       "al": 6.194499,
       "last_close": 609.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:31:23.664976",
+      "rsi_bounce_last_price": 612.25
     },
     "ATL": {
       "mcap_cr": 736.0,
@@ -33891,7 +33906,12 @@
       "ag": 1.017414,
       "al": 1.41451,
       "last_close": 102.96,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:31:25.236614",
+      "rsi_bounce_last_price": 106.70999908447266
     },
     "FMGOETZE": {
       "mcap_cr": 2243.0,
@@ -34732,7 +34752,12 @@
       "ag": 1.323425,
       "al": 2.038923,
       "last_close": 125.77,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:31:26.645221",
+      "rsi_bounce_last_price": 127.45999908447266
     },
     "VISACHROME": {
       "mcap_cr": 442.0,
@@ -37608,7 +37633,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "11:01"
   },
   "gapup_try": {
     "date": "2026-12-28",
