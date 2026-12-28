@@ -252,12 +252,11 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-24T07:02:50.088161",
-    "spread_last_price": 5.700483091787439,
-    "session_date": "2026-12-24",
+    "spread_last_alert": "2026-12-28T04:48:23.523003",
+    "spread_last_price": 3.9028157968350388,
+    "session_date": "2026-12-28",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_PRADPME": {
@@ -302,9 +301,9 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-24T04:03:13.013134",
-    "spread_last_price": 4.114285714285714,
-    "session_date": "2026-12-24",
+    "spread_last_alert": "2026-12-28T04:48:03.208659",
+    "spread_last_price": 4.022988505747127,
+    "session_date": "2026-12-28",
     "alert_slots": [
       "H1"
     ]
@@ -2062,6 +2061,15 @@
     "day_low": 444.5,
     "baseline_rsi": 62.25511154739071,
     "mcap_cr": 402.44303037268065,
+    "exchange": "NSE"
+  },
+  "AFIL": {
+    "result_date": "2026-12-28T00:00:00",
+    "filed_at": "2026-12-28T10:06:25",
+    "day_high": 7.46999979019165,
+    "day_low": 7.039999961853027,
+    "baseline_rsi": 36.76663704230866,
+    "mcap_cr": 318.9403948736191,
     "exchange": "NSE"
   }
 }
