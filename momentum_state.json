@@ -10410,7 +10410,12 @@
       "rsi_al": 4.667183,
       "rs_rank": 96.8,
       "session_date": "2026-12-28",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-28T04:16:50.651830",
+      "ema21_pullback_last_price": 672.0,
+      "ema21_sent": true
     },
     "IEX": {
       "sma50": 109.27080001831055,
@@ -28330,7 +28335,12 @@
       "rsi_ema_200": 51.6843,
       "ag": 0.777165,
       "al": 1.289966,
-      "last_close": 159.1
+      "last_close": 159.1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T04:17:41.321478",
+      "rsi_bounce_last_price": 159.8699951171875
     },
     "GRANULES": {
       "mcap_cr": 22864.40543212319,
@@ -28738,7 +28748,12 @@
       "rsi_ema_200": 46.625,
       "ag": 0.706726,
       "al": 0.799267,
-      "last_close": 145.91
+      "last_close": 145.91,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T04:17:42.513697",
+      "rsi_bounce_last_price": 148.05999755859375
     },
     "IIFL": {
       "mcap_cr": 20026.7414697,
@@ -34275,7 +34290,12 @@
       "ag": 2.552059,
       "al": 3.164601,
       "last_close": 474.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T04:17:45.602783",
+      "rsi_bounce_last_price": 474.54998779296875
     },
     "KNAGRI": {
       "mcap_cr": 609.0,
@@ -34681,7 +34701,12 @@
       "ag": 0.175089,
       "al": 0.32954,
       "last_close": 29.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T04:17:46.738005",
+      "rsi_bounce_last_price": 29.6299991607666
     },
     "VISAKAIND": {
       "mcap_cr": 687.0,
@@ -34695,7 +34720,12 @@
       "ag": 0.334578,
       "al": 0.589126,
       "last_close": 77.61,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T04:17:47.796737",
+      "rsi_bounce_last_price": 78.19999694824219
     },
     "VSSL": {
       "mcap_cr": 3896.0,
