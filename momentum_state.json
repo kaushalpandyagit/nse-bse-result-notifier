@@ -33738,7 +33738,12 @@
       "ag": 1.667361,
       "al": 3.565477,
       "last_close": 303.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T06:17:27.356516",
+      "rsi_bounce_last_price": 307.95001220703125
     },
     "DEEPINDS": {
       "mcap_cr": 4075.0,
@@ -37648,7 +37653,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2026-12-28",
