@@ -47,22 +47,6 @@
     "em_low_breach_last_alert": "2026-12-10T06:01:22.688566",
     "em_low_breach_last_price": 281.6000061035156
   },
-  "ADVIKCA": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 0.84,
-    "ref_low": 0.81,
-    "ref_close": 0.83,
-    "price_change_pct": 2.47,
-    "deliv_pct": 63.0,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-09",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-09T07:16:32.568275",
-    "em_low_breach_last_price": 0.800000011920929
-  },
   "MUTHOOTCAP": {
     "trigger_date": "2026-12-08",
     "ref_high": 198.0,
@@ -210,128 +194,6 @@
     ],
     "em_high_breach_last_alert": "2026-12-10T07:01:30.650602",
     "em_high_breach_last_price": 268.0899963378906
-  },
-  "NAHARPOLY": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 236.27,
-    "ref_low": 220.36,
-    "ref_close": 230.36,
-    "price_change_pct": -2.5,
-    "deliv_pct": 71.3,
-    "direction": "down",
-    "status": "Expired"
-  },
-  "SIMPLEXINF": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 304.25,
-    "ref_low": 291.0,
-    "ref_close": 293.75,
-    "price_change_pct": -2.49,
-    "deliv_pct": 68.5,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-08T04:30:02.723044",
-    "em_low_breach_last_price": 290.8500061035156
-  },
-  "SBFC": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 82.56,
-    "ref_low": 79.4,
-    "ref_close": 80.01,
-    "price_change_pct": -2.49,
-    "deliv_pct": 60.2,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-10",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-10T04:16:26.027650",
-    "em_low_breach_last_price": 79.31999969482422
-  },
-  "MURUDCERA": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 26.93,
-    "ref_low": 25.64,
-    "ref_close": 26.42,
-    "price_change_pct": 2.48,
-    "deliv_pct": 99.1,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-12-08T05:16:17.628290",
-    "em_high_breach_last_price": 26.93000030517578
-  },
-  "KDGREEN": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 43.39,
-    "ref_low": 41.0,
-    "ref_close": 42.53,
-    "price_change_pct": 2.48,
-    "deliv_pct": 85.8,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-12-10",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-12-10T06:16:19.518623",
-    "em_high_breach_last_price": 43.4900016784668
-  },
-  "SHRADHA": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 25.0,
-    "ref_low": 23.33,
-    "ref_close": 23.63,
-    "price_change_pct": -2.48,
-    "deliv_pct": 77.6,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-08T03:46:31.472819",
-    "em_low_breach_last_price": 23.200000762939453
-  },
-  "PARIN": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 669.85,
-    "ref_low": 625.0,
-    "ref_close": 660.1,
-    "price_change_pct": 2.45,
-    "deliv_pct": 90.8,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-12-08T03:46:32.739611",
-    "em_high_breach_last_price": 676.0
-  },
-  "IVZSILVER": {
-    "trigger_date": "2026-12-07",
-    "ref_high": 16.3,
-    "ref_low": 15.6,
-    "ref_close": 15.93,
-    "price_change_pct": 2.44,
-    "deliv_pct": 65.0,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-09",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-09T06:01:33.619345",
-    "em_low_breach_last_price": 15.59000015258789
   },
   "BRIGHTOUTD": {
     "trigger_date": "2026-12-10",
@@ -2082,5 +1944,105 @@
     ],
     "em_low_breach_last_alert": "2026-12-28T04:01:42.891784",
     "em_low_breach_last_price": 76.1500015258789
+  },
+  "THAKDEV": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 120.0,
+    "ref_low": 117.0,
+    "ref_close": 117.0,
+    "price_change_pct": -2.5,
+    "deliv_pct": 100.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "SUPTANERY": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 8.48,
+    "ref_low": 7.68,
+    "ref_close": 7.88,
+    "price_change_pct": -2.48,
+    "deliv_pct": 73.3,
+    "direction": "down",
+    "status": "Active"
+  },
+  "RADIANTCMS": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 31.09,
+    "ref_low": 29.4,
+    "ref_close": 29.74,
+    "price_change_pct": -2.46,
+    "deliv_pct": 78.1,
+    "direction": "down",
+    "status": "Active"
+  },
+  "ORIENTALTL": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 3.89,
+    "ref_low": 3.55,
+    "ref_close": 3.75,
+    "price_change_pct": 2.46,
+    "deliv_pct": 61.8,
+    "direction": "up",
+    "status": "Active"
+  },
+  "INDPRUD": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 6060.0,
+    "ref_low": 5845.0,
+    "ref_close": 6050.0,
+    "price_change_pct": 2.45,
+    "deliv_pct": 92.0,
+    "direction": "up",
+    "status": "Active"
+  },
+  "LAKSHMIMIL": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 8100.0,
+    "ref_low": 7900.0,
+    "ref_close": 7916.5,
+    "price_change_pct": -2.43,
+    "deliv_pct": 83.3,
+    "direction": "down",
+    "status": "Active"
+  },
+  "CFEL": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 30.8,
+    "ref_low": 29.6,
+    "ref_close": 29.75,
+    "price_change_pct": 2.41,
+    "deliv_pct": 75.2,
+    "direction": "up",
+    "status": "Active"
+  },
+  "KOTYARK": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 32.09,
+    "ref_low": 30.7,
+    "ref_close": 31.33,
+    "price_change_pct": -2.4,
+    "deliv_pct": 65.5,
+    "direction": "down",
+    "status": "Active"
+  },
+  "HEGRAPHITE": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 591.2,
+    "ref_low": 567.65,
+    "ref_close": 587.4,
+    "price_change_pct": 2.4,
+    "deliv_pct": 60.0,
+    "direction": "up",
+    "status": "Active"
+  },
+  "KESORAMIND": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 11.83,
+    "ref_low": 11.4,
+    "ref_close": 11.43,
+    "price_change_pct": -2.39,
+    "deliv_pct": 64.7,
+    "direction": "down",
+    "status": "Active"
   }
 }

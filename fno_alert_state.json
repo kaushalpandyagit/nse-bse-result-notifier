@@ -160,12 +160,10 @@
     "fno_low_breach_last_price": 67.38999938964844
   },
   "ORIENTCEM": {
-    "trigger_date": "2026-10-23",
-    "ref_high": 116.95,
-    "ref_low": 110.71,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-10-26T08:48:40.412540",
-    "fno_high_breach_last_price": 117.2699966430664
+    "trigger_date": "2026-12-28",
+    "ref_high": 107.29,
+    "ref_low": 103.26,
+    "status": "Active"
   },
   "TUTIALKA": {
     "trigger_date": "2026-12-18",
@@ -2964,21 +2962,15 @@
     "status": "Expired"
   },
   "GREENPLY": {
-    "trigger_date": "2026-12-04",
-    "ref_high": 269.75,
-    "ref_low": 259.4,
-    "status": "Breached Low",
-    "session_date": "2026-12-08",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-12-08T07:46:15.338066",
-    "fno_low_breach_last_price": 259.20001220703125
+    "trigger_date": "2026-12-28",
+    "ref_high": 277.75,
+    "ref_low": 248.0,
+    "status": "Active"
   },
   "BENGALASM": {
-    "trigger_date": "2026-12-25",
-    "ref_high": 5067.5,
-    "ref_low": 4950.0,
+    "trigger_date": "2026-12-28",
+    "ref_high": 5060.0,
+    "ref_low": 4880.0,
     "status": "Active"
   },
   "MAGNUM": {
@@ -4278,16 +4270,10 @@
     "fno_low_breach_last_price": 487.0
   },
   "APOORVA": {
-    "trigger_date": "2026-12-25",
-    "ref_high": 30.45,
-    "ref_low": 27.57,
-    "status": "Breached Low",
-    "session_date": "2026-12-28",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-12-28T03:46:29.536797",
-    "fno_low_breach_last_price": 27.549999237060547
+    "trigger_date": "2026-12-28",
+    "ref_high": 30.43,
+    "ref_low": 27.55,
+    "status": "Active"
   },
   "SESHAPAPER": {
     "trigger_date": "2026-12-25",
@@ -4323,6 +4309,42 @@
     "trigger_date": "2026-12-25",
     "ref_high": 94.0,
     "ref_low": 84.25,
+    "status": "Active"
+  },
+  "GRAUWEIL": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 78.7,
+    "ref_low": 70.05,
+    "status": "Active"
+  },
+  "NBIFIN": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 1820.0,
+    "ref_low": 1751.0,
+    "status": "Active"
+  },
+  "RKEC": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 20.59,
+    "ref_low": 17.77,
+    "status": "Active"
+  },
+  "JENBURPH": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 1025.0,
+    "ref_low": 971.05,
+    "status": "Active"
+  },
+  "UDS": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 230.4,
+    "ref_low": 213.15,
+    "status": "Active"
+  },
+  "YASHO": {
+    "trigger_date": "2026-12-28",
+    "ref_high": 3872.0,
+    "ref_low": 3658.9,
     "status": "Active"
   }
 }
