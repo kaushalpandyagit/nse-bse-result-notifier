@@ -27868,7 +27868,12 @@
       "rsi_ema_200": 49.1101,
       "ag": 1.748639,
       "al": 2.559967,
-      "last_close": 397.05
+      "last_close": 397.05,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:31:29.706096",
+      "rsi_bounce_last_price": 406.95001220703125
     },
     "EMBASSY": {
       "mcap_cr": 35064.485341056,
@@ -37742,7 +37747,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "13:33"
+    "last_check": "14:01"
   },
   "gapup_try": {
     "date": "2026-12-28",
