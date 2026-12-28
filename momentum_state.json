@@ -29339,7 +29339,12 @@
       "rsi_ema_200": 52.1406,
       "ag": 2.337715,
       "al": 4.400362,
-      "last_close": 308.4
+      "last_close": 308.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T07:02:47.220134",
+      "rsi_bounce_last_price": 311.79998779296875
     },
     "KAYNES": {
       "mcap_cr": 17964.53783837036,
@@ -37662,7 +37667,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:32"
   },
   "gapup_try": {
     "date": "2026-12-28",
