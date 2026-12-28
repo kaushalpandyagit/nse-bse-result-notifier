@@ -30757,7 +30757,12 @@
       "rsi_ema_200": 53.1091,
       "ag": 2.246842,
       "al": 3.032065,
-      "last_close": 317.2
+      "last_close": 317.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:17:15.723923",
+      "rsi_bounce_last_price": 318.3999938964844
     },
     "RAILTEL": {
       "mcap_cr": 7462.780738793948,
@@ -34430,7 +34435,12 @@
       "ag": 42.056279,
       "al": 48.8491,
       "last_close": 4319.3999,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:17:17.502583",
+      "rsi_bounce_last_price": 4435.39990234375
     },
     "KIRIINDUS": {
       "mcap_cr": 3093.0,
@@ -34603,7 +34613,12 @@
       "ag": 2.436873,
       "al": 2.597011,
       "last_close": 282.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:17:18.839655",
+      "rsi_bounce_last_price": 285.1000061035156
     },
     "MGEL": {
       "mcap_cr": 701.0,
