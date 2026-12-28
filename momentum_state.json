@@ -31708,7 +31708,12 @@
       "rsi_ema_200": 50.476,
       "ag": 6.789841,
       "al": 8.74916,
-      "last_close": 1008.2
+      "last_close": 1008.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:03:31.090712",
+      "rsi_bounce_last_price": 1010.9000244140625
     },
     "SUNFLAG": {
       "mcap_cr": 6659.1086036,
@@ -33173,7 +33178,12 @@
       "ag": 4.963669,
       "al": 5.163174,
       "last_close": 646.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:03:34.193492",
+      "rsi_bounce_last_price": 660.1500244140625
     },
     "ASAHISONG": {
       "mcap_cr": 421.0,
@@ -34101,7 +34111,12 @@
       "ag": 2.255581,
       "al": 2.884829,
       "last_close": 409.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:03:35.599827",
+      "rsi_bounce_last_price": 409.54998779296875
     },
     "GUJAPOLLO": {
       "mcap_cr": 405.0,
@@ -34129,7 +34144,12 @@
       "ag": 2.493486,
       "al": 4.230112,
       "last_close": 324.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:03:36.936005",
+      "rsi_bounce_last_price": 335.95001220703125
     },
     "HARSHA": {
       "mcap_cr": 3969.0,
@@ -34241,7 +34261,12 @@
       "ag": 0.129355,
       "al": 0.29763,
       "last_close": 25.78,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:03:38.328437",
+      "rsi_bounce_last_price": 26.100000381469727
     },
     "IDEAFORGE": {
       "mcap_cr": 4292.0,
@@ -34339,7 +34364,12 @@
       "ag": 0.442538,
       "al": 0.90724,
       "last_close": 108.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T08:03:39.636217",
+      "rsi_bounce_last_price": 109.0999984741211
     },
     "KANPRPLA": {
       "mcap_cr": 558.0,
@@ -37697,7 +37727,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:33"
   },
   "gapup_try": {
     "date": "2026-12-28",
