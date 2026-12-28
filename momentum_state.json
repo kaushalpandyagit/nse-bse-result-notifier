@@ -14394,7 +14394,11 @@
       "rsi_al": 15.917464,
       "rs_rank": 98.7,
       "session_date": "2026-12-28",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-28T06:46:50.072845",
+      "zanger_last_price": 2724.5
     },
     "LXCHEM": {
       "sma50": 155.83420166015625,
@@ -27121,7 +27125,12 @@
       "rsi_ema_200": 50.2835,
       "ag": 0.375931,
       "al": 0.498818,
-      "last_close": 189.41
+      "last_close": 189.41,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T06:47:27.356427",
+      "rsi_bounce_last_price": 190.25999450683594
     },
     "CCL": {
       "mcap_cr": 12367.010217653711,
@@ -37653,7 +37662,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-28",
