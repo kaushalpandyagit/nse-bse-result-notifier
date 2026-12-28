@@ -3591,13 +3591,13 @@
     "trigger_date": "2026-12-15",
     "ref_high": 119.4,
     "ref_low": 103.02,
-    "status": "Active"
+    "status": "Expired"
   },
   "TFL": {
     "trigger_date": "2026-12-15",
     "ref_high": 12.08,
     "ref_low": 10.68,
-    "status": "Active"
+    "status": "Expired"
   },
   "HBESD": {
     "trigger_date": "2026-12-15",
@@ -3639,7 +3639,7 @@
     "trigger_date": "2026-12-15",
     "ref_high": 643.95,
     "ref_low": 570.0,
-    "status": "Active"
+    "status": "Expired"
   },
   "ADVANIHOTR": {
     "trigger_date": "2026-12-17",
@@ -4245,7 +4245,13 @@
     "trigger_date": "2026-12-25",
     "ref_high": 30.45,
     "ref_low": 27.57,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-28T03:46:29.536797",
+    "fno_low_breach_last_price": 27.549999237060547
   },
   "SESHAPAPER": {
     "trigger_date": "2026-12-25",
@@ -4269,7 +4275,13 @@
     "trigger_date": "2026-12-25",
     "ref_high": 1574.8,
     "ref_low": 1478.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-28T03:46:33.014299",
+    "fno_low_breach_last_price": 1465.5
   },
   "CINELINE": {
     "trigger_date": "2026-12-25",

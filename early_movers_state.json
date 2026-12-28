@@ -1935,7 +1935,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 63.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-28T03:46:36.094560",
+    "em_low_breach_last_price": 256.42999267578125
   },
   "JYOTIRES": {
     "trigger_date": "2026-12-25",
@@ -1945,7 +1951,13 @@
     "price_change_pct": -2.47,
     "deliv_pct": 67.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-28T03:46:37.296474",
+    "em_high_breach_last_price": 970.0
   },
   "LICNETFSEN": {
     "trigger_date": "2026-12-25",
@@ -1955,7 +1967,13 @@
     "price_change_pct": -2.44,
     "deliv_pct": 83.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-28T03:46:38.661344",
+    "em_low_breach_last_price": 910.47998046875
   },
   "SHYAMCENT": {
     "trigger_date": "2026-12-25",
@@ -1975,7 +1993,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 75.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-28T03:46:39.773108",
+    "em_high_breach_last_price": 834.4000244140625
   },
   "SEJALLTD": {
     "trigger_date": "2026-12-25",
