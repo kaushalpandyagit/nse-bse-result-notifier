@@ -4215,7 +4215,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 5285.0,
     "ref_low": 4944.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-28T04:01:30.262181",
+    "fno_low_breach_last_price": 4943.5
   },
   "ICICILIFE": {
     "trigger_date": "2026-12-23",

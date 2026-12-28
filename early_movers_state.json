@@ -1613,7 +1613,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 64.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-28T04:01:38.213247",
+    "em_low_breach_last_price": 1211.0999755859375
   },
   "ATL": {
     "trigger_date": "2026-12-21",
@@ -1983,7 +1989,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 79.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-28T04:01:40.815683",
+    "em_high_breach_last_price": 4.539999961853027
   },
   "ARIHANT": {
     "trigger_date": "2026-12-25",
@@ -2039,6 +2051,12 @@
     "price_change_pct": 2.38,
     "deliv_pct": 65.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-28T04:01:42.891784",
+    "em_low_breach_last_price": 76.1500015258789
   }
 }
