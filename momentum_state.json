@@ -33925,7 +33925,12 @@
       "ag": 2.174418,
       "al": 3.464666,
       "last_close": 403.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:47:32.124473",
+      "rsi_bounce_last_price": 410.1000061035156
     },
     "FROG": {
       "mcap_cr": 459.0,
@@ -37633,7 +37638,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "11:01"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-28",
