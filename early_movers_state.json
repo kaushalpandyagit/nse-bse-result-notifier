@@ -1491,7 +1491,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 67.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-28T05:16:17.638086",
+    "em_high_breach_last_price": 78.81999969482422
   },
   "EMKAY": {
     "trigger_date": "2026-12-21",

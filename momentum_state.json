@@ -28218,7 +28218,12 @@
       "rsi_ema_200": 45.256,
       "ag": 0.291081,
       "al": 0.557464,
-      "last_close": 85.27
+      "last_close": 85.27,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:17:34.871268",
+      "rsi_bounce_last_price": 85.75
     },
     "GNFC": {
       "mcap_cr": 6154.610597140476,

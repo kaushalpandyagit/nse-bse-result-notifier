@@ -4185,7 +4185,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 258.6,
     "ref_low": 245.8,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-28T05:16:12.250223",
+    "fno_high_breach_last_price": 261.29998779296875
   },
   "IIRM": {
     "trigger_date": "2026-12-23",
