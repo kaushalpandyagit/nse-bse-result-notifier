@@ -29866,7 +29866,12 @@
       "rsi_ema_200": 58.2082,
       "ag": 0.997944,
       "al": 0.976197,
-      "last_close": 192.28
+      "last_close": 192.28,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T07:47:35.736231",
+      "rsi_bounce_last_price": 194.3000030517578
     },
     "MEDPLUS": {
       "mcap_cr": 7145.217471431262,
@@ -37692,7 +37697,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "12:47"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-12-28",
