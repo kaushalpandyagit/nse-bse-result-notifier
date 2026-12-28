@@ -31077,7 +31077,12 @@
       "rsi_ema_200": 48.3538,
       "ag": 0.88522,
       "al": 1.511973,
-      "last_close": 146.62
+      "last_close": 146.62,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:03:46.551180",
+      "rsi_bounce_last_price": 150.27000427246094
     },
     "SAMMAANCAP": {
       "mcap_cr": 14526.711788463099,
@@ -33427,7 +33432,12 @@
       "ag": 1.40081,
       "al": 2.183214,
       "last_close": 128.08,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:03:50.676421",
+      "rsi_bounce_last_price": 130.99000549316406
     },
     "BOROLTD": {
       "mcap_cr": 3776.0,
@@ -34502,7 +34512,12 @@
       "ag": 3.870108,
       "al": 4.162848,
       "last_close": 434.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T05:03:52.721190",
+      "rsi_bounce_last_price": 442.45001220703125
     },
     "MODIS": {
       "mcap_cr": 841.0,
@@ -37588,7 +37603,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-28",
