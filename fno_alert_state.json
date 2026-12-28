@@ -4269,7 +4269,13 @@
     "trigger_date": "2026-12-25",
     "ref_high": 526.5,
     "ref_low": 487.1,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-28",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-28T10:01:31.729958",
+    "fno_low_breach_last_price": 487.0
   },
   "APOORVA": {
     "trigger_date": "2026-12-25",
