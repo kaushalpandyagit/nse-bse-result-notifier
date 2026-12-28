@@ -31240,7 +31240,12 @@
       "rsi_ema_200": 51.2179,
       "ag": 8.596035,
       "al": 11.074039,
-      "last_close": 1136.5
+      "last_close": 1136.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T06:02:39.326939",
+      "rsi_bounce_last_price": 1154.0
     },
     "SFL": {
       "mcap_cr": 6041.127463784826,
@@ -33251,7 +33256,12 @@
       "ag": 1.304753,
       "al": 2.755069,
       "last_close": 239.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T06:02:40.966104",
+      "rsi_bounce_last_price": 243.85000610351562
     },
     "BAFNAPH": {
       "mcap_cr": 1621.0,
@@ -37638,7 +37648,7 @@
     "date": "2026-12-28",
     "sent": {},
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-28",
