@@ -27611,7 +27611,12 @@
       "rsi_ema_200": 52.3395,
       "ag": 1.946786,
       "al": 2.816981,
-      "last_close": 201.91
+      "last_close": 201.91,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T07:31:22.540828",
+      "rsi_bounce_last_price": 207.1199951171875
     },
     "DEEPAKFERT": {
       "mcap_cr": 16676.431851111793,
@@ -33388,7 +33393,12 @@
       "ag": 3.53829,
       "al": 6.080326,
       "last_close": 294.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T07:31:25.436239",
+      "rsi_bounce_last_price": 303.6000061035156
     },
     "BIL": {
       "mcap_cr": 1524.0,
