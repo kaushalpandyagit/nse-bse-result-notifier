@@ -33597,7 +33597,12 @@
       "ag": 0.980523,
       "al": 1.836329,
       "last_close": 262.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T09:17:10.116019",
+      "rsi_bounce_last_price": 269.5
     },
     "CARRARO": {
       "mcap_cr": 3497.0,
@@ -36378,7 +36383,8 @@
     "JSLL": "2026-12-03",
     "NEWGEN": "2026-12-07",
     "KEC": "2026-12-10",
-    "PNCINFRA": "2026-12-14"
+    "PNCINFRA": "2026-12-14",
+    "MAPMYINDIA": "2026-12-28"
   },
   "tight_universe": {
     "360ONE": {
@@ -37482,12 +37488,12 @@
     "ASTRAMICRO": "2026-12-24"
   },
   "tight_scan": {
-    "date": "2026-12-24",
-    "at": "14:48",
-    "set_up": 115,
-    "priced": 101,
+    "date": "2026-12-28",
+    "at": "14:47",
+    "set_up": 116,
+    "priced": 105,
     "src": "yahoo",
-    "hits": 1
+    "hits": 0
   },
   "base_universe": {
     "ICICILIFE": {
@@ -37709,28 +37715,28 @@
     "ATALREAL": "2026-12-23"
   },
   "base_scan": {
-    "date": "2026-12-24",
-    "at": "14:48",
-    "set_up": 8,
-    "priced": 5,
+    "date": "2026-12-28",
+    "at": "14:47",
+    "set_up": 9,
+    "priced": 7,
     "src": "yahoo",
     "hits": 0
   },
   "early_scan": {
-    "date": "2026-12-24",
-    "at": "14:48",
-    "set_up": 5,
-    "priced": 4,
+    "date": "2026-12-28",
+    "at": "14:47",
+    "set_up": 2,
+    "priced": 2,
     "src": "yahoo",
-    "hits": 0
+    "hits": 1
   },
   "rev_scan": {
-    "date": "2026-12-24",
-    "at": "14:48",
-    "set_up": 73,
-    "priced": 41,
+    "date": "2026-12-28",
+    "at": "14:47",
+    "set_up": 71,
+    "priced": 40,
     "src": "yahoo",
-    "hits": 4
+    "hits": 0
   },
   "last_sector_report_date": "2026-12-28",
   "ipo_watch": {
