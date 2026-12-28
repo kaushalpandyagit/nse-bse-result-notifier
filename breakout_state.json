@@ -230,11 +230,11 @@
     ]
   },
   "arb_ATLANTAELE": {
-    "spread_last_alert": "2026-12-15T07:03:03.260616",
-    "spread_last_price": 2.955038635661701,
-    "session_date": "2026-12-15",
+    "spread_last_alert": "2026-12-28T06:31:42.916338",
+    "spread_last_price": 3.512014787430684,
+    "session_date": "2026-12-28",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_ABFRL": {
@@ -2072,6 +2072,15 @@
     "day_low": 7.039999961853027,
     "baseline_rsi": 36.76663704230866,
     "mcap_cr": 318.9403948736191,
+    "exchange": "NSE"
+  },
+  "TEMBO": {
+    "result_date": "2026-12-28T00:00:00",
+    "filed_at": "2026-12-28T11:54:54",
+    "day_high": 51.900001525878906,
+    "day_low": 51.0,
+    "baseline_rsi": 43.244537171698695,
+    "mcap_cr": 988.2764364603195,
     "exchange": "NSE"
   }
 }
