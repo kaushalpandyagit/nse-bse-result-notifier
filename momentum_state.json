@@ -28203,7 +28203,12 @@
       "rsi_ema_200": 54.0354,
       "ag": 15.937404,
       "al": 17.805963,
-      "last_close": 1555.9
+      "last_close": 1555.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T09:31:46.241931",
+      "rsi_bounce_last_price": 1582.699951171875
     },
     "GILLETTE": {
       "mcap_cr": 23754.623193,
@@ -28990,7 +28995,12 @@
       "rsi_ema_200": 42.0767,
       "ag": 1.150806,
       "al": 2.413877,
-      "last_close": 425.35
+      "last_close": 425.35,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-28T09:31:47.562911",
+      "rsi_bounce_last_price": 426.1000061035156
     },
     "IREDA": {
       "mcap_cr": 32056.13817060987,
