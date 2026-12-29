@@ -33147,7 +33147,12 @@
       "ag": 6.781034,
       "al": 6.695191,
       "last_close": 529.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T08:47:14.157130",
+      "rsi_bounce_last_price": 529.9000244140625
     },
     "AIMTRON": {
       "mcap_cr": 3966.0,
@@ -35041,7 +35046,12 @@
       "ag": 0.385392,
       "al": 0.516193,
       "last_close": 55.07,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T08:47:16.125931",
+      "rsi_bounce_last_price": 55.08000183105469
     },
     "ISGEC": {
       "mcap_cr": 7228.0,
@@ -41653,7 +41663,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:48"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-29",
