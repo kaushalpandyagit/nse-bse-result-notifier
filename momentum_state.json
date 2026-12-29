@@ -28459,7 +28459,12 @@
       "rsi_ema_200": 53.9839,
       "ag": 5.89179,
       "al": 5.631284,
-      "last_close": 844.6
+      "last_close": 844.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T08:31:04.689765",
+      "rsi_bounce_last_price": 848.7000122070312
     },
     "GRAPHITE": {
       "mcap_cr": 15297.9090102,
@@ -36198,7 +36203,12 @@
       "ag": 0.295038,
       "al": 0.542206,
       "last_close": 46.21,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T08:31:08.276975",
+      "rsi_bounce_last_price": 46.65999984741211
     },
     "ONWARDTEC": {
       "mcap_cr": 797.0,
