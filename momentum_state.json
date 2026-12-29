@@ -28594,7 +28594,12 @@
       "rsi_ema_200": 48.5678,
       "ag": 4.084248,
       "al": 5.354006,
-      "last_close": 726.15
+      "last_close": 726.15,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T06:31:17.166975",
+      "rsi_bounce_last_price": 731.5
     },
     "HCC": {
       "mcap_cr": 3790.370355661343,
@@ -36946,7 +36951,12 @@
       "ag": 0.537986,
       "al": 0.723726,
       "last_close": 87.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T06:31:24.990628",
+      "rsi_bounce_last_price": 87.0999984741211
     },
     "SASKEN": {
       "mcap_cr": 3249.0,
@@ -41577,7 +41587,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "12:01"
   },
   "gapup_try": {
     "date": "2026-12-29",
