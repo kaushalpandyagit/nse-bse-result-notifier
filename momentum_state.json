@@ -30902,7 +30902,12 @@
       "rsi_ema_200": 52.9972,
       "ag": 2.086353,
       "al": 2.897633,
-      "last_close": 316.05
+      "last_close": 316.05,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T07:02:47.777332",
+      "rsi_bounce_last_price": 318.0
     },
     "RAILTEL": {
       "mcap_cr": 7423.305451852629,
@@ -31871,7 +31876,12 @@
       "rsi_ema_200": 50.1308,
       "ag": 2.739156,
       "al": 3.325962,
-      "last_close": 373.3
+      "last_close": 373.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T07:02:48.912699",
+      "rsi_bounce_last_price": 373.6499938964844
     },
     "SUNTECK": {
       "mcap_cr": 5165.9022602494815,
@@ -34347,7 +34357,12 @@
       "ag": 2.978215,
       "al": 4.798019,
       "last_close": 612.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T07:02:51.312868",
+      "rsi_bounce_last_price": 615.0
     },
     "FCL": {
       "mcap_cr": 5457.0,
@@ -41591,7 +41606,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:32"
   },
   "gapup_try": {
     "date": "2026-12-29",
