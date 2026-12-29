@@ -27199,7 +27199,12 @@
       "rsi_ema_200": 50.2235,
       "ag": 0.36765,
       "al": 0.463188,
-      "last_close": 189.67
+      "last_close": 189.67,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:17:22.119478",
+      "rsi_bounce_last_price": 189.77000427246094
     },
     "CCL": {
       "mcap_cr": 12493.020672107421,
@@ -34027,7 +34032,12 @@
       "ag": 3.215874,
       "al": 4.697404,
       "last_close": 464.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:17:25.045204",
+      "rsi_bounce_last_price": 469.8500061035156
     },
     "DIFFNKG": {
       "mcap_cr": 1788.0,
@@ -34097,7 +34107,12 @@
       "ag": 1.408425,
       "al": 1.61524,
       "last_close": 286.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:17:26.211669",
+      "rsi_bounce_last_price": 289.6000061035156
     },
     "DWARKESH": {
       "mcap_cr": 873.0,

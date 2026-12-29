@@ -1985,7 +1985,13 @@
     "price_change_pct": -2.46,
     "deliv_pct": 78.1,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-29T05:16:22.179249",
+    "em_low_breach_last_price": 29.229999542236328
   },
   "ORIENTALTL": {
     "trigger_date": "2026-12-28",
@@ -2053,7 +2059,13 @@
     "price_change_pct": -2.4,
     "deliv_pct": 65.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-29T05:16:23.406941",
+    "em_high_breach_last_price": 32.189998626708984
   },
   "HEGRAPHITE": {
     "trigger_date": "2026-12-28",
