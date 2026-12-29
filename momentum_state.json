@@ -26968,7 +26968,12 @@
       "rsi_ema_200": 45.8448,
       "ag": 4.748826,
       "al": 7.37243,
-      "last_close": 779.4
+      "last_close": 779.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:04.862697",
+      "rsi_bounce_last_price": 794.2999877929688
     },
     "BLACKBUCK": {
       "mcap_cr": 9812.022586840998,
@@ -29052,7 +29057,12 @@
       "rsi_ema_200": 46.343,
       "ag": 1.041372,
       "al": 1.309637,
-      "last_close": 113.92
+      "last_close": 113.92,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:07.979415",
+      "rsi_bounce_last_price": 118.52999877929688
     },
     "ITI": {
       "mcap_cr": 23142.1476145232,
@@ -29673,7 +29683,12 @@
       "rsi_ema_200": 49.8782,
       "ag": 0.399467,
       "al": 0.383571,
-      "last_close": 40.86
+      "last_close": 40.86,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:09.521830",
+      "rsi_bounce_last_price": 41.97999954223633
     },
     "LALPATHLAB": {
       "mcap_cr": 32557.598882970702,
@@ -29930,7 +29945,12 @@
       "rsi_ema_200": 58.2082,
       "ag": 0.997944,
       "al": 0.976197,
-      "last_close": 192.28
+      "last_close": 192.28,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:10.964136",
+      "rsi_bounce_last_price": 195.16000366210938
     },
     "MEDPLUS": {
       "mcap_cr": 7309.848520962524,
@@ -30421,7 +30441,12 @@
       "rsi_ema_200": 53.2383,
       "ag": 0.540858,
       "al": 0.785449,
-      "last_close": 70.63
+      "last_close": 70.63,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:12.436768",
+      "rsi_bounce_last_price": 71.63999938964844
     },
     "PARADEEP": {
       "mcap_cr": 15275.593976932525,
@@ -32832,7 +32857,12 @@
       "rsi_ema_200": 49.838,
       "ag": 4.39534,
       "al": 4.782302,
-      "last_close": 548.85
+      "last_close": 548.85,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:15.202635",
+      "rsi_bounce_last_price": 560.0499877929688
     },
     "ZENTEC": {
       "mcap_cr": 16605.482085857984,
@@ -33147,7 +33177,12 @@
       "ag": 2.194094,
       "al": 3.660451,
       "last_close": 182.32,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:16.485294",
+      "rsi_bounce_last_price": 188.3699951171875
     },
     "AMNPLST": {
       "mcap_cr": 780.0,
@@ -33175,7 +33210,12 @@
       "ag": 2.940541,
       "al": 3.452448,
       "last_close": 519.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:17.966360",
+      "rsi_bounce_last_price": 530.2999877929688
     },
     "ANDHRAPAP": {
       "mcap_cr": 1200.0,
@@ -33508,7 +33548,12 @@
       "ag": 3.53829,
       "al": 6.080326,
       "last_close": 294.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:19.754318",
+      "rsi_bounce_last_price": 305.04998779296875
     },
     "BIL": {
       "mcap_cr": 1524.0,
@@ -33536,7 +33581,12 @@
       "ag": 0.429256,
       "al": 0.932245,
       "last_close": 153.64,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:21.276582",
+      "rsi_bounce_last_price": 154.60000610351562
     },
     "BLISSGVS": {
       "mcap_cr": 7610.0,
@@ -34117,104 +34167,6 @@
       ],
       "rsi_bounce_last_alert": "2026-12-29T04:17:03.812889",
       "rsi_bounce_last_price": 93.66000366210938
-    },
-    "ELDEHSG": {
-      "mcap_cr": 763.0,
-      "rsi_prev": 44.4821,
-      "rsi_min_62": 38.3207,
-      "rsi_ema_5": 48.0555,
-      "rsi_ema_20": 48.9825,
-      "rsi_ema_50": 49.5417,
-      "rsi_ema_63": 49.5503,
-      "rsi_ema_200": 48.7187,
-      "ag": 5.315224,
-      "al": 6.63391,
-      "last_close": 767.8,
-      "x": 1
-    },
-    "EMAMIPAP": {
-      "mcap_cr": 661.0,
-      "rsi_prev": 54.4281,
-      "rsi_min_62": 31.7284,
-      "rsi_ema_5": 43.2247,
-      "rsi_ema_20": 43.0972,
-      "rsi_ema_50": 46.2288,
-      "rsi_ema_63": 47.3606,
-      "rsi_ema_200": 50.5789,
-      "ag": 0.830515,
-      "al": 0.695378,
-      "last_close": 112.46,
-      "x": 1
-    },
-    "EMKAY": {
-      "mcap_cr": 736.0,
-      "rsi_prev": 47.435,
-      "rsi_min_62": 33.6273,
-      "rsi_ema_5": 49.7313,
-      "rsi_ema_20": 48.2477,
-      "rsi_ema_50": 48.3901,
-      "rsi_ema_63": 48.6925,
-      "rsi_ema_200": 50.1596,
-      "ag": 2.340583,
-      "al": 2.593713,
-      "last_close": 249.0,
-      "x": 1
-    },
-    "ESABINDIA": {
-      "mcap_cr": 7924.0,
-      "rsi_prev": 36.6065,
-      "rsi_min_62": 30.7297,
-      "rsi_ema_5": 38.6064,
-      "rsi_ema_20": 42.0837,
-      "rsi_ema_50": 42.4545,
-      "rsi_ema_63": 42.6523,
-      "rsi_ema_200": 46.303,
-      "ag": 18.090441,
-      "al": 31.328183,
-      "last_close": 4975.5,
-      "x": 1
-    },
-    "ESAFSFB": {
-      "mcap_cr": 2112.0,
-      "rsi_prev": 49.7871,
-      "rsi_min_62": 32.5122,
-      "rsi_ema_5": 43.9701,
-      "rsi_ema_20": 44.7289,
-      "rsi_ema_50": 48.2564,
-      "rsi_ema_63": 49.2773,
-      "rsi_ema_200": 51.8953,
-      "ag": 0.413919,
-      "al": 0.417458,
-      "last_close": 40.99,
-      "x": 1
-    },
-    "ESCONET": {
-      "mcap_cr": 406.0,
-      "rsi_prev": 44.7188,
-      "rsi_min_62": 32.9335,
-      "rsi_ema_5": 40.4943,
-      "rsi_ema_20": 44.7417,
-      "rsi_ema_50": 52.4199,
-      "rsi_ema_63": 53.9157,
-      "rsi_ema_200": 54.5824,
-      "ag": 5.259841,
-      "al": 6.502194,
-      "last_close": 296.95,
-      "x": 1
-    },
-    "ETHOSLTD": {
-      "mcap_cr": 7242.0,
-      "rsi_prev": 43.4777,
-      "rsi_min_62": 31.9532,
-      "rsi_ema_5": 44.1752,
-      "rsi_ema_20": 48.4826,
-      "rsi_ema_50": 50.1569,
-      "rsi_ema_63": 50.2945,
-      "rsi_ema_200": 51.2546,
-      "ag": 11.986372,
-      "al": 15.58265,
-      "last_close": 2656.3,
-      "x": 1
     },
     "ELDEHSG": {
       "mcap_cr": 763.0,
@@ -35522,20 +35474,6 @@
       "last_close": 220.0,
       "x": 1
     },
-    "MADHUSUDAN": {
-      "mcap_cr": 370.0,
-      "rsi_prev": 35.7622,
-      "rsi_min_62": 34.3231,
-      "rsi_ema_5": 36.9868,
-      "rsi_ema_20": 41.9408,
-      "rsi_ema_50": 46.9159,
-      "rsi_ema_63": 48.1328,
-      "rsi_ema_200": 52.1224,
-      "ag": 1.573781,
-      "al": 2.826903,
-      "last_close": 220.0,
-      "x": 1
-    },
     "MAGADSUGAR": {
       "mcap_cr": 790.0,
       "rsi_prev": 39.2003,
@@ -35852,7 +35790,12 @@
       "ag": 0.279958,
       "al": 0.484444,
       "last_close": 49.02,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:25.318758",
+      "rsi_bounce_last_price": 49.04999923706055
     },
     "MSPL": {
       "mcap_cr": 1689.0,
@@ -35969,7 +35912,12 @@
       "ag": 1.05138,
       "al": 2.30585,
       "last_close": 207.79,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:26.922756",
+      "rsi_bounce_last_price": 208.49000549316406
     },
     "NAHARSPING": {
       "mcap_cr": 1023.0,
@@ -36450,7 +36398,12 @@
       "ag": 0.054621,
       "al": 0.10126,
       "last_close": 38.08,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:28.643183",
+      "rsi_bounce_last_price": 38.47999954223633
     },
     "QUADFUTURE": {
       "mcap_cr": 1774.0,
@@ -36609,7 +36562,12 @@
       "ag": 1.132311,
       "al": 2.18943,
       "last_close": 278.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:30.248002",
+      "rsi_bounce_last_price": 289.0
     },
     "RGL": {
       "mcap_cr": 1577.0,
@@ -36665,7 +36623,12 @@
       "ag": 1.478463,
       "al": 1.923383,
       "last_close": 189.25,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:32.123402",
+      "rsi_bounce_last_price": 195.75
     },
     "ROSSTECH": {
       "mcap_cr": 6607.0,
@@ -36833,7 +36796,12 @@
       "ag": 10.697119,
       "al": 12.487939,
       "last_close": 980.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:33.521936",
+      "rsi_bounce_last_price": 992.0499877929688
     },
     "SALSTEEL": {
       "mcap_cr": 1343.0,
@@ -36875,20 +36843,6 @@
       "ag": 6.354442,
       "al": 4.270895,
       "last_close": 623.9,
-      "x": 1
-    },
-    "SANDESH": {
-      "mcap_cr": 743.0,
-      "rsi_prev": 49.6564,
-      "rsi_min_62": 32.8992,
-      "rsi_ema_5": 50.2606,
-      "rsi_ema_20": 45.9909,
-      "rsi_ema_50": 45.6177,
-      "rsi_ema_63": 45.8825,
-      "rsi_ema_200": 46.9152,
-      "ag": 5.668684,
-      "al": 5.747128,
-      "last_close": 957.85,
       "x": 1
     },
     "SANGAMIND": {
@@ -37015,7 +36969,12 @@
       "ag": 10.008369,
       "al": 13.41272,
       "last_close": 1383.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:34.974028",
+      "rsi_bounce_last_price": 1398.0
     },
     "SMSPHARMA": {
       "mcap_cr": 4753.0,
@@ -37071,7 +37030,12 @@
       "ag": 5.037915,
       "al": 6.204977,
       "last_close": 811.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:32:36.308530",
+      "rsi_bounce_last_price": 825.0
     },
     "WEL": {
       "mcap_cr": 1161.0,
@@ -39044,24 +39008,6 @@
       "os35_wave": 46,
       "x": 1
     },
-    "MASTERTR": {
-      "lo": 73.0,
-      "lo_date": "2026-10-23",
-      "hi": 143.99,
-      "hi_date": "2025-10-15",
-      "b": 97.5,
-      "b_date": "2026-11-27",
-      "hl": 79.46,
-      "hl_date": "2026-12-23",
-      "hl_age": 2,
-      "prev_high": 85.83,
-      "prev_close": 82.64,
-      "tv20_lakh": 275.6,
-      "rsi_low": 29.1,
-      "os35": 4,
-      "os35_wave": 30,
-      "x": 1
-    },
     "MBLINFRA": {
       "lo": 17.1,
       "lo_date": "2026-10-26",
@@ -39114,24 +39060,6 @@
       "rsi_low": 25.9,
       "os35": 10,
       "os35_wave": 52,
-      "x": 1
-    },
-    "MUTHOOTMF": {
-      "lo": 134.11,
-      "lo_date": "2026-10-30",
-      "hi": 262.77,
-      "hi_date": "2026-07-27",
-      "b": 173.36,
-      "b_date": "2026-11-17",
-      "hl": 140.65,
-      "hl_date": "2026-12-24",
-      "hl_age": 1,
-      "prev_high": 143.98,
-      "prev_close": 142.25,
-      "tv20_lakh": 170.1,
-      "rsi_low": 18.0,
-      "os35": 29,
-      "os35_wave": 57,
       "x": 1
     },
     "NAVKARCORP": {
@@ -39314,24 +39242,6 @@
       "os35_wave": 39,
       "x": 1
     },
-    "PRECAM": {
-      "lo": 88.92,
-      "lo_date": "2026-10-23",
-      "hi": 198.79,
-      "hi_date": "2025-10-23",
-      "b": 115.0,
-      "b_date": "2026-12-15",
-      "hl": 100.65,
-      "hl_date": "2026-12-22",
-      "hl_age": 3,
-      "prev_high": 105.0,
-      "prev_close": 104.38,
-      "tv20_lakh": 193.2,
-      "rsi_low": 21.0,
-      "os35": 34,
-      "os35_wave": 54,
-      "x": 1
-    },
     "PSB": {
       "lo": 18.0,
       "lo_date": "2026-10-23",
@@ -39440,24 +39350,6 @@
       "os35_wave": 60,
       "x": 1
     },
-    "SALZERELEC": {
-      "lo": 459.8,
-      "lo_date": "2026-10-23",
-      "hi": 889.7,
-      "hi_date": "2025-10-30",
-      "b": 574.7,
-      "b_date": "2026-11-13",
-      "hl": 483.6,
-      "hl_date": "2026-12-18",
-      "hl_age": 5,
-      "prev_high": 500.0,
-      "prev_close": 494.4,
-      "tv20_lakh": 192.1,
-      "rsi_low": 21.4,
-      "os35": 20,
-      "os35_wave": 54,
-      "x": 1
-    },
     "SANOFI": {
       "lo": 2758.2,
       "lo_date": "2026-10-23",
@@ -39564,24 +39456,6 @@
       "rsi_low": 20.6,
       "os35": 21,
       "os35_wave": 52,
-      "x": 1
-    },
-    "VLSFINANCE": {
-      "lo": 191.0,
-      "lo_date": "2026-10-26",
-      "hi": 339.0,
-      "hi_date": "2025-12-05",
-      "b": 227.98,
-      "b_date": "2026-11-12",
-      "hl": 201.45,
-      "hl_date": "2026-12-22",
-      "hl_age": 3,
-      "prev_high": 213.0,
-      "prev_close": 208.09,
-      "tv20_lakh": 11.9,
-      "rsi_low": 13.5,
-      "os35": 16,
-      "os35_wave": 50,
       "x": 1
     },
     "YATRA": {
@@ -40992,16 +40866,6 @@
       "v50": 211300,
       "prev_close": 509.48,
       "tv20_lakh": 1250.5,
-      "x": 1
-    },
-    "MUNJALSHOW": {
-      "base_high": 126.0,
-      "base_low": 116.15,
-      "range_pct": 8.5,
-      "hi52": 147.1,
-      "v50": 23213,
-      "prev_close": 117.12,
-      "tv20_lakh": 11.6,
       "x": 1
     },
     "NESCO": {
