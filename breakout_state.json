@@ -68,10 +68,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-28T07:01:19.600611",
-    "custom_last_price": 107.0,
+    "custom_last_alert": "2026-12-29T04:45:59.072026",
+    "custom_last_price": 104.5,
     "session_date": "2026-12-29",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_GPIL_news": {
     "alerted": true,
@@ -354,9 +356,9 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-12-28T04:04:10.675690",
-    "spread_last_price": 16.13510581946289,
-    "session_date": "2026-12-28",
+    "spread_last_alert": "2026-12-29T04:48:09.952655",
+    "spread_last_price": 3.6269430051813467,
+    "session_date": "2026-12-29",
     "alert_slots": [
       "H1"
     ]

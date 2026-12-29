@@ -163,7 +163,13 @@
     "trigger_date": "2026-12-28",
     "ref_high": 107.29,
     "ref_low": 103.26,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-29T04:46:07.841777",
+    "fno_high_breach_last_price": 107.33000183105469
   },
   "TUTIALKA": {
     "trigger_date": "2026-12-18",
@@ -2965,7 +2971,13 @@
     "trigger_date": "2026-12-28",
     "ref_high": 277.75,
     "ref_low": 248.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-29T04:46:08.954504",
+    "fno_low_breach_last_price": 247.0
   },
   "BENGALASM": {
     "trigger_date": "2026-12-28",
@@ -4291,7 +4303,13 @@
     "trigger_date": "2026-12-25",
     "ref_high": 416.9,
     "ref_low": 372.45,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-29T04:46:13.840786",
+    "fno_low_breach_last_price": 370.04998779296875
   },
   "GRPLTD": {
     "trigger_date": "2026-12-25",

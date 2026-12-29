@@ -5855,7 +5855,12 @@
       "rsi_al": 10.865276,
       "rs_rank": 97.9,
       "session_date": "2026-12-29",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-29T04:46:34.820613",
+      "ema21_pullback_last_price": 1359.300048828125,
+      "ema21_sent": true
     },
     "DALBHARAT": {
       "sma50": 1474.1420068359375,
@@ -33004,7 +33009,12 @@
       "ag": 0.620451,
       "al": 0.859483,
       "last_close": 113.93,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:47:39.822566",
+      "rsi_bounce_last_price": 114.22000122070312
     },
     "AEROENTER": {
       "mcap_cr": 1465.0,
@@ -33032,7 +33042,12 @@
       "ag": 0.078375,
       "al": 0.082223,
       "last_close": 201.09,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:47:40.925110",
+      "rsi_bounce_last_price": 201.10000610351562
     },
     "AGARWALEYE": {
       "mcap_cr": 19020.0,
@@ -35102,7 +35117,12 @@
       "ag": 11.356466,
       "al": 10.18695,
       "last_close": 773.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:47:44.069340",
+      "rsi_bounce_last_price": 780.5
     },
     "KANPRPLA": {
       "mcap_cr": 558.0,
@@ -35486,7 +35506,12 @@
       "ag": 4.058672,
       "al": 6.295016,
       "last_close": 531.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:47:45.339945",
+      "rsi_bounce_last_price": 539.9500122070312
     },
     "MAHASTEEL": {
       "mcap_cr": 1909.0,
@@ -36141,7 +36166,12 @@
       "ag": 0.451961,
       "al": 0.379392,
       "last_close": 57.32,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T04:47:46.617874",
+      "rsi_bounce_last_price": 57.369998931884766
     },
     "ORIENTBELL": {
       "mcap_cr": 520.0,
@@ -41491,9 +41521,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2026-12-29",
-    "sent": {},
+    "sent": {
+      "MEDPLUS": {
+        "price": 619.85,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2026-12-29",
