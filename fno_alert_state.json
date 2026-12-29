@@ -4345,7 +4345,13 @@
     "trigger_date": "2026-12-28",
     "ref_high": 78.7,
     "ref_low": 70.05,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-29T06:46:10.155487",
+    "fno_low_breach_last_price": 70.0
   },
   "NBIFIN": {
     "trigger_date": "2026-12-28",
