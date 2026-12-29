@@ -34357,7 +34357,12 @@
       "ag": 2.978215,
       "al": 4.798019,
       "last_close": 612.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T07:02:51.312868",
+      "rsi_bounce_last_price": 615.0
     },
     "FCL": {
       "mcap_cr": 5457.0,
@@ -36961,7 +36966,12 @@
       "ag": 0.537986,
       "al": 0.723726,
       "last_close": 87.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T06:31:24.990628",
+      "rsi_bounce_last_price": 87.0999984741211
     },
     "SASKEN": {
       "mcap_cr": 3249.0,
