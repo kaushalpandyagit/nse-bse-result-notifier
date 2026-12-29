@@ -36810,7 +36810,12 @@
       "ag": 0.194382,
       "al": 0.253823,
       "last_close": 18.61,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T06:02:38.555629",
+      "rsi_bounce_last_price": 19.149999618530273
     },
     "RUSTOMJEE": {
       "mcap_cr": 4738.0,
@@ -41572,7 +41577,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2026-12-29",
