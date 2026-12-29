@@ -28594,7 +28594,12 @@
       "rsi_ema_200": 48.5678,
       "ag": 4.084248,
       "al": 5.354006,
-      "last_close": 726.15
+      "last_close": 726.15,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T07:06:22.562117",
+      "rsi_bounce_last_price": 737.0999755859375
     },
     "HCC": {
       "mcap_cr": 3790.370355661343,
@@ -30897,7 +30902,12 @@
       "rsi_ema_200": 52.9972,
       "ag": 2.086353,
       "al": 2.897633,
-      "last_close": 316.05
+      "last_close": 316.05,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T07:06:25.061479",
+      "rsi_bounce_last_price": 318.0
     },
     "RAILTEL": {
       "mcap_cr": 7423.305451852629,
@@ -31866,7 +31876,12 @@
       "rsi_ema_200": 50.1308,
       "ag": 2.739156,
       "al": 3.325962,
-      "last_close": 373.3
+      "last_close": 373.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T07:06:26.488639",
+      "rsi_bounce_last_price": 373.6499938964844
     },
     "SUNTECK": {
       "mcap_cr": 5165.9022602494815,
@@ -41574,10 +41589,14 @@
       "DOLATALGO": {
         "price": 63.4,
         "at": "10:33"
+      },
+      "IRIS": {
+        "price": 210.98,
+        "at": "12:36"
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "12:36"
   },
   "gapup_try": {
     "date": "2026-12-29",
