@@ -7406,7 +7406,11 @@
       "rsi_al": 1.973758,
       "rs_rank": 93.2,
       "session_date": "2026-12-29",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-29T09:16:38.979294",
+      "rsi_high60_last_price": 343.25
     },
     "ENTERO": {
       "sma50": 1744.8419946289061,
@@ -14458,7 +14462,9 @@
         "H2"
       ],
       "vol_breakout_last_alert": "2026-12-29T08:17:18.305709",
-      "vol_breakout_last_price": 2780.89990234375
+      "vol_breakout_last_price": 2780.89990234375,
+      "rsi_high60_last_alert": "2026-12-29T09:16:59.123727",
+      "rsi_high60_last_price": 2756.0
     },
     "LXCHEM": {
       "sma50": 155.08080169677734,
@@ -14913,7 +14919,11 @@
       "rsi_al": 0.976197,
       "rs_rank": 98.3,
       "session_date": "2026-12-29",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2026-12-29T09:17:01.531876",
+      "rsi_trendline_last_price": 199.63999938964844
     },
     "MEDPLUS": {
       "sma50": 611.0280017089843,
@@ -28864,7 +28874,12 @@
       "rsi_ema_200": 46.625,
       "ag": 0.706726,
       "al": 0.799267,
-      "last_close": 145.91
+      "last_close": 145.91,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T09:17:42.505304",
+      "rsi_bounce_last_price": 147.22000122070312
     },
     "IIFL": {
       "mcap_cr": 20741.982236475,
@@ -29461,7 +29476,12 @@
       "rsi_ema_200": 52.1406,
       "ag": 2.337715,
       "al": 4.400362,
-      "last_close": 308.4
+      "last_close": 308.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T09:17:44.110700",
+      "rsi_bounce_last_price": 310.25
     },
     "KAYNES": {
       "mcap_cr": 18283.17343041482,
@@ -33996,7 +34016,12 @@
       "ag": 1.667361,
       "al": 3.565477,
       "last_close": 303.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T09:17:46.905656",
+      "rsi_bounce_last_price": 310.0
     },
     "DCMSRIND": {
       "mcap_cr": 607.0,
@@ -39711,7 +39736,8 @@
     "NIITMTS": "2026-12-24",
     "VIKRAMSOLR": "2026-12-24",
     "GMDCLTD": "2026-12-24",
-    "ABLBL": "2026-12-24"
+    "ABLBL": "2026-12-24",
+    "IRIS": "2026-12-29"
   },
   "early_universe": {
     "APTUS": {
@@ -39884,7 +39910,8 @@
     "NEWGEN": "2026-12-07",
     "KEC": "2026-12-10",
     "PNCINFRA": "2026-12-14",
-    "MAPMYINDIA": "2026-12-28"
+    "MAPMYINDIA": "2026-12-28",
+    "DIGITIDE": "2026-12-29"
   },
   "tight_universe": {
     "360ONE": {
@@ -41186,15 +41213,16 @@
     "SHREEJISPG": "2026-12-18",
     "BELRISE": "2026-12-21",
     "ACUTAAS": "2026-12-22",
-    "ASTRAMICRO": "2026-12-24"
+    "ASTRAMICRO": "2026-12-24",
+    "KRISHANA": "2026-12-29"
   },
   "tight_scan": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "at": "14:47",
-    "set_up": 116,
-    "priced": 105,
+    "set_up": 136,
+    "priced": 121,
     "src": "yahoo",
-    "hits": 0
+    "hits": 1
   },
   "base_universe": {
     "ICICILIFE": {
@@ -41605,31 +41633,34 @@
     "PACEDIGITK": "2026-12-17",
     "TECHNOE": "2026-12-21",
     "TRITURBINE": "2026-12-21",
-    "ATALREAL": "2026-12-23"
+    "ATALREAL": "2026-12-23",
+    "IRIS": "2026-12-29",
+    "IGCL": "2026-12-29",
+    "NDRAUTO": "2026-12-29"
   },
   "base_scan": {
-    "date": "2026-12-28",
-    "at": "14:47",
-    "set_up": 9,
-    "priced": 7,
+    "date": "2026-12-29",
+    "at": "14:48",
+    "set_up": 17,
+    "priced": 14,
     "src": "yahoo",
-    "hits": 0
+    "hits": 3
   },
   "early_scan": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "at": "14:47",
-    "set_up": 2,
-    "priced": 2,
+    "set_up": 11,
+    "priced": 11,
     "src": "yahoo",
     "hits": 1
   },
   "rev_scan": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "at": "14:47",
-    "set_up": 71,
-    "priced": 40,
+    "set_up": 134,
+    "priced": 87,
     "src": "yahoo",
-    "hits": 0
+    "hits": 1
   },
   "last_sector_report_date": "2026-12-28",
   "ipo_watch": {
@@ -41667,7 +41698,7 @@
         "at": "13:01"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
