@@ -31394,7 +31394,12 @@
       "rsi_ema_200": 51.2179,
       "ag": 8.596035,
       "al": 11.074039,
-      "last_close": 1136.5
+      "last_close": 1136.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:03:11.997593",
+      "rsi_bounce_last_price": 1156.800048828125
     },
     "SFL": {
       "mcap_cr": 6434.80527745,
@@ -36344,7 +36349,12 @@
       "ag": 2.091765,
       "al": 2.287549,
       "last_close": 300.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:03:17.292670",
+      "rsi_bounce_last_price": 302.6499938964844
     },
     "PRIZOR": {
       "mcap_cr": 1859.0,
@@ -41525,10 +41535,14 @@
       "MEDPLUS": {
         "price": 619.85,
         "at": "10:17"
+      },
+      "DOLATALGO": {
+        "price": 63.4,
+        "at": "10:33"
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:33"
   },
   "gapup_try": {
     "date": "2026-12-29",

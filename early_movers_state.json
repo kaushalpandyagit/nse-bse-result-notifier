@@ -2005,7 +2005,13 @@
     "price_change_pct": 2.45,
     "deliv_pct": 92.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-29T05:01:29.980067",
+    "em_high_breach_last_price": 6089.5
   },
   "LAKSHMIMIL": {
     "trigger_date": "2026-12-28",
