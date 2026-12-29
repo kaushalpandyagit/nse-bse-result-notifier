@@ -1609,7 +1609,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 88.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-29T04:18:37.094843",
+    "em_high_breach_last_price": 7.619999885559082
   },
   "PARNAXLAB": {
     "trigger_date": "2026-12-22",
@@ -1953,7 +1959,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 100.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-29T04:18:38.553552",
+    "em_low_breach_last_price": 112.0
   },
   "SUPTANERY": {
     "trigger_date": "2026-12-28",
@@ -2045,7 +2057,13 @@
     "price_change_pct": 2.4,
     "deliv_pct": 60.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-29T04:18:40.392482",
+    "em_high_breach_last_price": 594.4000244140625
   },
   "KESORAMIND": {
     "trigger_date": "2026-12-28",

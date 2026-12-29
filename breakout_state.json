@@ -104,10 +104,12 @@
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-28T04:01:14.431364",
-    "custom_last_price": 106.70999908447266,
+    "custom_last_alert": "2026-12-29T04:18:19.131262",
+    "custom_last_price": 104.77999877929688,
     "session_date": "2026-12-29",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_LAKSHYA_price": {
     "alerted": false,
@@ -238,12 +240,11 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-28T07:31:48.768774",
-    "spread_last_price": 2.8593362871643224,
-    "session_date": "2026-12-28",
+    "spread_last_alert": "2026-12-29T04:21:09.895796",
+    "spread_last_price": 4.599489795918372,
+    "session_date": "2026-12-29",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_PRADPME": {
@@ -289,12 +290,11 @@
     ]
   },
   "arb_DHUNINV": {
-    "spread_last_alert": "2026-12-28T07:03:08.398403",
-    "spread_last_price": 4.1751364864632095,
-    "session_date": "2026-12-28",
+    "spread_last_alert": "2026-12-29T04:21:00.824615",
+    "spread_last_price": 4.465478195226764,
+    "session_date": "2026-12-29",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_BALAMINES": {
@@ -410,9 +410,9 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-12-24T04:18:14.811696",
-    "spread_last_price": 6.448814706216097,
-    "session_date": "2026-12-24",
+    "spread_last_alert": "2026-12-29T04:21:07.522299",
+    "spread_last_price": 2.877697841726619,
+    "session_date": "2026-12-29",
     "alert_slots": [
       "H1"
     ]
@@ -1688,6 +1688,24 @@
     "day_low": 35.52000045776367,
     "baseline_rsi": 28.402780059025474,
     "mcap_cr": 1054.9679540758896,
+    "exchange": "NSE"
+  },
+  "VENKEYS": {
+    "result_date": "2026-12-29T00:00:00",
+    "filed_at": "2026-12-28T12:55:28",
+    "day_high": 1303.699951171875,
+    "day_low": 1290.199951171875,
+    "baseline_rsi": 33.74537709328561,
+    "mcap_cr": 1832.4807356658202,
+    "exchange": "NSE"
+  },
+  "VISHWARAJ": {
+    "result_date": "2026-12-29T00:00:00",
+    "filed_at": "2026-12-28T15:12:16",
+    "day_high": 4.21999979019165,
+    "day_low": 4.019999980926514,
+    "baseline_rsi": 26.351654783316306,
+    "mcap_cr": 90.18066489168643,
     "exchange": "NSE"
   }
 }
