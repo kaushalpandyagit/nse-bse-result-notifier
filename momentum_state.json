@@ -26770,7 +26770,12 @@
       "rsi_ema_200": 49.6876,
       "ag": 8.703054,
       "al": 16.498705,
-      "last_close": 1740.5
+      "last_close": 1740.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:47:29.986885",
+      "rsi_bounce_last_price": 1742.4000244140625
     },
     "AZAD": {
       "mcap_cr": 17191.6599866,
@@ -34365,7 +34370,12 @@
       "ag": 1.310456,
       "al": 1.313474,
       "last_close": 108.08,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:47:33.676449",
+      "rsi_bounce_last_price": 108.95999908447266
     },
     "FINEORG": {
       "mcap_cr": 22294.0,
@@ -41562,7 +41572,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:01"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-29",
