@@ -66,12 +66,10 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-29T03:46:02.837756",
-    "custom_last_price": 109.0,
+    "custom_last_alert": "2026-12-28T07:01:19.600611",
+    "custom_last_price": 107.0,
     "session_date": "2026-12-29",
-    "alert_slots": [
-      "H1"
-    ]
+    "alert_slots": []
   },
   "custom_alert_GPIL_news": {
     "alerted": true,
@@ -126,7 +124,7 @@
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-29T03:46:07.158117",
+    "custom_last_alert": "2026-12-29T04:01:56.837731",
     "custom_last_price": 170.89999389648438,
     "session_date": "2026-12-29",
     "alert_slots": [
@@ -484,7 +482,7 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-29T03:46:11.761526",
+    "custom_last_alert": "2026-12-29T04:02:01.668324",
     "custom_last_price": 145.1999969482422,
     "session_date": "2026-12-29",
     "alert_slots": [
@@ -1675,19 +1673,19 @@
   "BUTTERFLY": {
     "result_date": "2026-12-29T00:00:00",
     "filed_at": "2026-12-28T19:33:09",
-    "day_high": 550.0,
+    "day_high": 560.0,
     "day_low": 549.25,
-    "baseline_rsi": 39.72181368968554,
-    "mcap_cr": 983.375305,
+    "baseline_rsi": 40.12916192372729,
+    "mcap_cr": 985.1632601,
     "exchange": "NSE"
   },
   "MWL": {
     "result_date": "2026-12-29T00:00:00",
     "filed_at": "2026-12-28T19:12:41",
-    "day_high": 36.349998474121094,
+    "day_high": 36.9900016784668,
     "day_low": 35.52000045776367,
-    "baseline_rsi": 28.402780059025474,
-    "mcap_cr": 1054.9679540758896,
+    "baseline_rsi": 31.719040064149326,
+    "mcap_cr": 1093.2818507276688,
     "exchange": "NSE"
   },
   "VENKEYS": {
