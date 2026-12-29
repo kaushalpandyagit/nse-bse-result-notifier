@@ -14454,7 +14454,11 @@
       "rsi_al": 15.917464,
       "rs_rank": 98.7,
       "session_date": "2026-12-29",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "vol_breakout_last_alert": "2026-12-29T08:17:18.305709",
+      "vol_breakout_last_price": 2780.89990234375
     },
     "LXCHEM": {
       "sma50": 155.08080169677734,
@@ -17399,7 +17403,11 @@
       "rsi_al": 9.267307,
       "rs_rank": 98.1,
       "session_date": "2026-12-29",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "zanger_last_alert": "2026-12-29T08:17:31.099301",
+      "zanger_last_price": 1790.9000244140625
     },
     "PICCADIL": {
       "sma50": 523.7439965820313,
@@ -28311,7 +28319,12 @@
       "rsi_ema_200": 45.256,
       "ag": 0.291081,
       "al": 0.557464,
-      "last_close": 85.27
+      "last_close": 85.27,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T08:18:17.847287",
+      "rsi_bounce_last_price": 85.98999786376953
     },
     "GNFC": {
       "mcap_cr": 6192.815264405951,
@@ -34301,7 +34314,12 @@
       "ag": 0.413919,
       "al": 0.417458,
       "last_close": 40.99,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T08:18:20.965386",
+      "rsi_bounce_last_price": 41.290000915527344
     },
     "ESCONET": {
       "mcap_cr": 406.0,
@@ -34680,7 +34698,12 @@
       "ag": 2.493486,
       "al": 4.230112,
       "last_close": 324.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T08:18:22.548805",
+      "rsi_bounce_last_price": 328.79998779296875
     },
     "GULFOILLUB": {
       "mcap_cr": 5302.0,
@@ -41620,7 +41643,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:32"
+    "last_check": "13:48"
   },
   "gapup_try": {
     "date": "2026-12-29",
