@@ -32075,7 +32075,12 @@
       "rsi_ema_200": 47.9937,
       "ag": 0.834918,
       "al": 1.653294,
-      "last_close": 111.02
+      "last_close": 111.02,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T09:31:00.637361",
+      "rsi_bounce_last_price": 113.29000091552734
     },
     "TARIL": {
       "mcap_cr": 8178.018513743372,
