@@ -4333,7 +4333,13 @@
     "trigger_date": "2026-12-25",
     "ref_high": 94.0,
     "ref_low": 84.25,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-29T05:29:58.091223",
+    "fno_low_breach_last_price": 84.19999694824219
   },
   "GRAUWEIL": {
     "trigger_date": "2026-12-28",

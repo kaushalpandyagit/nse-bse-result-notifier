@@ -26531,7 +26531,12 @@
       "rsi_ema_200": 51.5194,
       "ag": 2.434732,
       "al": 3.638521,
-      "last_close": 410.1
+      "last_close": 410.1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-29T05:31:16.753659",
+      "rsi_bounce_last_price": 413.1000061035156
     },
     "APOLLOTYRE": {
       "mcap_cr": 27624.827627974013,
@@ -41557,7 +41562,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:33"
+    "last_check": "11:01"
   },
   "gapup_try": {
     "date": "2026-12-29",
