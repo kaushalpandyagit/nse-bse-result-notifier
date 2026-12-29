@@ -1279,7 +1279,7 @@
     "price_change_pct": 2.49,
     "deliv_pct": 60.6,
     "direction": "up",
-    "status": "Active"
+    "status": "Expired"
   },
   "INDTERRAIN": {
     "trigger_date": "2026-12-22",
@@ -1609,7 +1609,9 @@
     "price_change_pct": -2.43,
     "deliv_pct": 88.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Active",
+    "session_date": "2026-12-29",
+    "alert_slots": []
   },
   "PARNAXLAB": {
     "trigger_date": "2026-12-22",
@@ -1953,7 +1955,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 100.0,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-29T04:02:27.293644",
+    "em_low_breach_last_price": 112.0
   },
   "SUPTANERY": {
     "trigger_date": "2026-12-28",
@@ -2003,7 +2011,13 @@
     "price_change_pct": -2.43,
     "deliv_pct": 83.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-29T04:02:29.391630",
+    "em_high_breach_last_price": 8113.5
   },
   "CFEL": {
     "trigger_date": "2026-12-28",
@@ -2033,7 +2047,13 @@
     "price_change_pct": 2.4,
     "deliv_pct": 60.0,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-29T04:02:31.237658",
+    "em_high_breach_last_price": 591.3499755859375
   },
   "KESORAMIND": {
     "trigger_date": "2026-12-28",

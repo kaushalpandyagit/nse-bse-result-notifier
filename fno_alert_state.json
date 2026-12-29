@@ -4279,7 +4279,13 @@
     "trigger_date": "2026-12-25",
     "ref_high": 217.0,
     "ref_low": 200.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-29",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-29T04:02:12.483806",
+    "fno_low_breach_last_price": 199.2100067138672
   },
   "TVSELECT": {
     "trigger_date": "2026-12-25",
