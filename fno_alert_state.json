@@ -790,16 +790,10 @@
     "fno_low_breach_last_price": 37.959999084472656
   },
   "JYOTHYLAB": {
-    "trigger_date": "2026-11-04",
-    "ref_high": 194.9,
-    "ref_low": 177.1,
-    "status": "Breached High",
-    "session_date": "2026-11-05",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-11-05T04:01:25.480742",
-    "fno_high_breach_last_price": 194.39999389648438
+    "trigger_date": "2026-12-29",
+    "ref_high": 217.14,
+    "ref_low": 196.17,
+    "status": "Active"
   },
   "UNICHEMLAB": {
     "trigger_date": "2026-11-04",
@@ -1864,16 +1858,10 @@
     "fno_low_breach_last_price": 1846.5
   },
   "GKWLIMITED": {
-    "trigger_date": "2026-12-21",
-    "ref_high": 1687.9,
-    "ref_low": 1580.0,
-    "status": "Breached High",
-    "session_date": "2026-12-23",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_high_breach_last_alert": "2026-12-23T08:01:23.104261",
-    "fno_high_breach_last_price": 1689.0
+    "trigger_date": "2026-12-29",
+    "ref_high": 1678.0,
+    "ref_low": 1645.0,
+    "status": "Active"
   },
   "ENIL": {
     "trigger_date": "2026-11-20",
@@ -3748,16 +3736,10 @@
     "fno_low_breach_last_price": 3782.39990234375
   },
   "VIDHIING": {
-    "trigger_date": "2026-12-17",
-    "ref_high": 285.9,
-    "ref_low": 274.1,
-    "status": "Breached High",
-    "session_date": "2026-12-18",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-12-18T03:46:20.562876",
-    "fno_high_breach_last_price": 289.70001220703125
+    "trigger_date": "2026-12-29",
+    "ref_high": 276.9,
+    "ref_low": 266.9,
+    "status": "Active"
   },
   "PROTEAN": {
     "trigger_date": "2026-12-17",
@@ -4387,6 +4369,48 @@
     "trigger_date": "2026-12-28",
     "ref_high": 3872.0,
     "ref_low": 3658.9,
+    "status": "Active"
+  },
+  "UMESLTD": {
+    "trigger_date": "2026-12-29",
+    "ref_high": 4.99,
+    "ref_low": 3.96,
+    "status": "Active"
+  },
+  "MUKESHB": {
+    "trigger_date": "2026-12-29",
+    "ref_high": 130.0,
+    "ref_low": 128.7,
+    "status": "Active"
+  },
+  "DDEVPLSTIK": {
+    "trigger_date": "2026-12-29",
+    "ref_high": 222.88,
+    "ref_low": 216.0,
+    "status": "Active"
+  },
+  "LAKSHMIMIL": {
+    "trigger_date": "2026-12-29",
+    "ref_high": 8450.0,
+    "ref_low": 7905.0,
+    "status": "Active"
+  },
+  "KIMS": {
+    "trigger_date": "2026-12-29",
+    "ref_high": 766.55,
+    "ref_low": 749.95,
+    "status": "Active"
+  },
+  "ONEGLOBAL": {
+    "trigger_date": "2026-12-29",
+    "ref_high": 382.0,
+    "ref_low": 365.05,
+    "status": "Active"
+  },
+  "MOLBIO": {
+    "trigger_date": "2026-12-29",
+    "ref_high": 1575.0,
+    "ref_low": 1441.5,
     "status": "Active"
   }
 }
