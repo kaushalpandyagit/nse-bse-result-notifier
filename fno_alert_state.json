@@ -1864,16 +1864,10 @@
     "fno_low_breach_last_price": 1846.5
   },
   "GKWLIMITED": {
-    "trigger_date": "2026-12-29",
-    "ref_high": 1678.0,
-    "ref_low": 1645.0,
-    "status": "Breached Low",
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-12-30T09:46:12.973489",
-    "fno_low_breach_last_price": 1642.0
+    "trigger_date": "2026-12-30",
+    "ref_high": 1799.0,
+    "ref_low": 1625.0,
+    "status": "Active"
   },
   "ENIL": {
     "trigger_date": "2026-11-20",
@@ -4502,5 +4496,59 @@
     ],
     "fno_low_breach_last_alert": "2026-12-30T04:46:29.298098",
     "fno_low_breach_last_price": 1428.4000244140625
+  },
+  "ABSLAMC": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 958.85,
+    "ref_low": 887.2,
+    "status": "Active"
+  },
+  "SCPL": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 997.85,
+    "ref_low": 916.7,
+    "status": "Active"
+  },
+  "INGERRAND": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 4400.0,
+    "ref_low": 4251.0,
+    "status": "Active"
+  },
+  "GLAND": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 3433.4,
+    "ref_low": 3302.0,
+    "status": "Active"
+  },
+  "ANANDRATHI": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 2590.0,
+    "ref_low": 2465.0,
+    "status": "Active"
+  },
+  "NIRLON": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 632.95,
+    "ref_low": 614.9,
+    "status": "Active"
+  },
+  "INDHOTEL": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 931.0,
+    "ref_low": 907.0,
+    "status": "Active"
+  },
+  "JKPAPER": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 386.2,
+    "ref_low": 354.35,
+    "status": "Active"
+  },
+  "CREST": {
+    "trigger_date": "2026-12-30",
+    "ref_high": 311.95,
+    "ref_low": 286.95,
+    "status": "Active"
   }
 }
