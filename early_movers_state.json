@@ -1687,7 +1687,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 69.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T04:29:57.356988",
+    "em_low_breach_last_price": 865.0
   },
   "LICNETFSEN": {
     "trigger_date": "2026-12-25",
