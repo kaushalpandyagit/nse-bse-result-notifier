@@ -34825,7 +34825,12 @@
       "ag": 2.504451,
       "al": 4.135324,
       "last_close": 280.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T06:03:47.527923",
+      "rsi_bounce_last_price": 286.0
     },
     "IRISDOREME": {
       "mcap_cr": 1158.0,
@@ -42714,7 +42719,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:18"
+    "last_check": "11:33"
   },
   "gapup_try": {
     "date": "2026-12-30",

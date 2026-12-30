@@ -4435,7 +4435,13 @@
     "trigger_date": "2026-12-29",
     "ref_high": 382.0,
     "ref_low": 365.05,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-30T06:01:39.613891",
+    "fno_high_breach_last_price": 382.8500061035156
   },
   "MOLBIO": {
     "trigger_date": "2026-12-29",
