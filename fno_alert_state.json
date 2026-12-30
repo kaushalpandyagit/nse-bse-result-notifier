@@ -4291,7 +4291,13 @@
     "trigger_date": "2026-12-28",
     "ref_high": 30.43,
     "ref_low": 27.55,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-30T09:29:57.225321",
+    "fno_high_breach_last_price": 30.5
   },
   "SESHAPAPER": {
     "trigger_date": "2026-12-25",

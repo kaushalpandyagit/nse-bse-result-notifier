@@ -36633,7 +36633,12 @@
       "ag": 11.273902,
       "al": 19.389963,
       "last_close": 1068.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:31:21.548630",
+      "rsi_bounce_last_price": 1090.0
     },
     "RBZJEWEL": {
       "mcap_cr": 616.0,
