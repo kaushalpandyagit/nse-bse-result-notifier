@@ -4447,7 +4447,13 @@
     "trigger_date": "2026-12-29",
     "ref_high": 766.55,
     "ref_low": 749.95,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-30T09:16:21.813534",
+    "fno_high_breach_last_price": 778.0
   },
   "ONEGLOBAL": {
     "trigger_date": "2026-12-29",
