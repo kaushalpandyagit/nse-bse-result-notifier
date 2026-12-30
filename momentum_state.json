@@ -166,7 +166,12 @@
       "rsi_al": 10.683823,
       "rs_rank": 98.7,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-30T05:29:56.070002",
+      "ema21_pullback_last_price": 1167.5999755859375,
+      "ema21_sent": true
     },
     "AAVAS": {
       "sma50": 1111.1799951171874,
@@ -35629,7 +35634,12 @@
       "ag": 1.753456,
       "al": 2.601362,
       "last_close": 265.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T05:31:18.170828",
+      "rsi_bounce_last_price": 274.95001220703125
     },
     "MBEL": {
       "mcap_cr": 1656.0,

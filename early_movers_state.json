@@ -1969,7 +1969,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 98.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T05:29:53.623882",
+    "em_low_breach_last_price": 88.0999984741211
   },
   "ELGIEQUIP": {
     "trigger_date": "2026-12-29",
@@ -2015,7 +2021,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 91.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T05:29:54.819363",
+    "em_low_breach_last_price": 440.04998779296875
   },
   "STOVEKRAFT": {
     "trigger_date": "2026-12-29",
