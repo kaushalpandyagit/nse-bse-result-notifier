@@ -2023,7 +2023,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 88.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T09:01:36.103108",
+    "em_low_breach_last_price": 164.41000366210938
   },
   "PML": {
     "trigger_date": "2026-12-29",

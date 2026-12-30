@@ -34260,7 +34260,12 @@
       "ag": 0.518615,
       "al": 0.88,
       "last_close": 68.02,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:02:38.015689",
+      "rsi_bounce_last_price": 68.19999694824219
     },
     "FAIRCHEMOR": {
       "mcap_cr": 767.0,
@@ -34939,7 +34944,12 @@
       "ag": 6.21425,
       "al": 6.685265,
       "last_close": 981.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:02:39.705278",
+      "rsi_bounce_last_price": 1000.0
     },
     "ITDC": {
       "mcap_cr": 5293.0,
@@ -35229,7 +35239,12 @@
       "ag": 1.314275,
       "al": 2.723269,
       "last_close": 186.34,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:02:44.700635",
+      "rsi_bounce_last_price": 187.19000244140625
     },
     "KINGFA": {
       "mcap_cr": 8325.0,
@@ -35472,7 +35487,12 @@
       "ag": 4.559655,
       "al": 8.141672,
       "last_close": 1105.7,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:02:45.956297",
+      "rsi_bounce_last_price": 1132.5999755859375
     },
     "MACPOWER": {
       "mcap_cr": 2486.0,
@@ -35945,7 +35965,12 @@
       "ag": 2.052009,
       "al": 3.816195,
       "last_close": 245.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:02:47.299967",
+      "rsi_bounce_last_price": 255.5
     },
     "NELCAST": {
       "mcap_cr": 1821.0,
