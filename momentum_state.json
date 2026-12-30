@@ -9243,7 +9243,12 @@
       "rsi_al": 3.113333,
       "rs_rank": 98.3,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-30T05:02:08.365539",
+      "ema21_pullback_last_price": 348.8500061035156,
+      "ema21_sent": true
     },
     "GRINDWELL": {
       "sma50": 1817.1239965820312,
@@ -12801,7 +12806,12 @@
       "rsi_al": 7.716379,
       "rs_rank": 95.3,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "vcp_breakout_last_alert": "2026-12-30T05:02:16.318484",
+      "vcp_breakout_last_price": 1211.5999755859375,
+      "vcp_sent": true
     },
     "KAJARIACER": {
       "sma50": 1169.4239990234375,
@@ -29435,7 +29445,12 @@
       "rsi_ema_200": 50.3235,
       "ag": 7.932925,
       "al": 7.647409,
-      "last_close": 974.0
+      "last_close": 974.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T05:02:52.097214",
+      "rsi_bounce_last_price": 992.0499877929688
     },
     "KIMS": {
       "mcap_cr": 32094.796500266457,
@@ -32979,7 +32994,12 @@
       "ag": 0.072776,
       "al": 0.082778,
       "last_close": 201.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T05:02:54.037948",
+      "rsi_bounce_last_price": 201.00999450683594
     },
     "AGARWALEYE": {
       "mcap_cr": 19020.0,
@@ -37026,7 +37046,12 @@
       "ag": 0.302486,
       "al": 0.534684,
       "last_close": 44.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T05:02:57.651962",
+      "rsi_bounce_last_price": 44.849998474121094
     },
     "SILINV": {
       "mcap_cr": 463.0,
