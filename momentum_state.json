@@ -31595,7 +31595,12 @@
       "rsi_ema_200": 48.9673,
       "ag": 2.836645,
       "al": 4.626366,
-      "last_close": 475.15
+      "last_close": 475.15,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T05:17:26.827928",
+      "rsi_bounce_last_price": 485.8999938964844
     },
     "SKYGOLD": {
       "mcap_cr": 15979.198104718958,
@@ -37739,7 +37744,12 @@
       "ag": 0.240459,
       "al": 0.247002,
       "last_close": 28.91,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T05:17:31.239603",
+      "rsi_bounce_last_price": 29.350000381469727
     },
     "VADILALIND": {
       "mcap_cr": 5259.0,
@@ -42683,9 +42693,14 @@
   "market_up": true,
   "rev_intraday": {
     "date": "2026-12-30",
-    "sent": {},
+    "sent": {
+      "BHAGYANGR": {
+        "price": 55.84,
+        "at": "10:47"
+      }
+    },
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-30",

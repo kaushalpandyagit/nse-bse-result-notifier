@@ -2057,7 +2057,13 @@
     "price_change_pct": -2.45,
     "deliv_pct": 61.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T05:16:23.110079",
+    "em_low_breach_last_price": 3130.10009765625
   },
   "GAUDIUMIVF": {
     "trigger_date": "2026-12-29",
@@ -2067,6 +2073,12 @@
     "price_change_pct": -2.45,
     "deliv_pct": 61.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T05:16:24.411475",
+    "em_low_breach_last_price": 82.29000091552734
   }
 }
