@@ -1825,7 +1825,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 73.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-30T03:46:31.740590",
+    "em_high_breach_last_price": 8.5
   },
   "RADIANTCMS": {
     "trigger_date": "2026-12-28",
@@ -2017,7 +2023,13 @@
     "price_change_pct": -2.47,
     "deliv_pct": 69.8,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T03:46:34.496558",
+    "em_low_breach_last_price": 9.670000076293945
   },
   "VSTTILLERS": {
     "trigger_date": "2026-12-29",
