@@ -6057,7 +6057,14 @@
       "rsi_hi60_fresh": false,
       "rsi_ag": 55.862938,
       "rsi_al": 31.724611,
-      "rs_rank": 82.1
+      "rs_rank": 82.1,
+      "session_date": "2026-12-30",
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-30T07:16:55.568493",
+      "ema21_pullback_last_price": 4946.2001953125,
+      "ema21_sent": true
     },
     "DBL": {
       "sma50": 384.6059997558594,
@@ -10988,7 +10995,12 @@
       "rsi_al": 3.65009,
       "rs_rank": 93.4,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-30T07:17:18.494962",
+      "ema21_pullback_last_price": 710.75,
+      "ema21_sent": true
     },
     "INDIACEM": {
       "sma50": 305.1079986572266,
@@ -42738,7 +42750,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:33"
+    "last_check": "12:48"
   },
   "gapup_try": {
     "date": "2026-12-30",
