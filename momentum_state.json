@@ -32920,7 +32920,12 @@
       "ag": 4.073727,
       "al": 6.391905,
       "last_close": 467.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T07:02:56.401231",
+      "rsi_bounce_last_price": 468.0
     },
     "ABINFRA": {
       "mcap_cr": 1082.0,
@@ -42733,7 +42738,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:33"
   },
   "gapup_try": {
     "date": "2026-12-30",

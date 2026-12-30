@@ -68,11 +68,12 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T04:04:34.871112",
-    "custom_last_price": 111.55000305175781,
+    "custom_last_alert": "2026-12-30T07:01:05.518055",
+    "custom_last_price": 109.86000061035156,
     "session_date": "2026-12-30",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_GPIL_news": {
@@ -108,11 +109,12 @@
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T04:04:37.991129",
-    "custom_last_price": 105.18000030517578,
+    "custom_last_alert": "2026-12-30T07:01:07.733155",
+    "custom_last_price": 102.91000366210938,
     "session_date": "2026-12-30",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_LAKSHYA_price": {
@@ -250,11 +252,10 @@
     ]
   },
   "arb_PRADPME": {
-    "spread_last_alert": "2026-12-28T08:31:52.266082",
-    "spread_last_price": 2.6217610806756184,
-    "session_date": "2026-12-28",
+    "spread_last_alert": "2026-12-30T07:03:37.097337",
+    "spread_last_price": 2.881358366307328,
+    "session_date": "2026-12-30",
     "alert_slots": [
-      "H1",
       "H2"
     ]
   },
