@@ -29208,7 +29208,12 @@
       "rsi_ema_200": 48.3065,
       "ag": 18.92812,
       "al": 28.425779,
-      "last_close": 4990.0
+      "last_close": 4990.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:02:27.730176",
+      "rsi_bounce_last_price": 4998.0
     },
     "JKPAPER": {
       "mcap_cr": 6604.536233675,
@@ -32496,7 +32501,12 @@
       "rsi_ema_200": 48.7042,
       "ag": 3.375337,
       "al": 4.709316,
-      "last_close": 429.9
+      "last_close": 429.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:02:29.294589",
+      "rsi_bounce_last_price": 432.5
     },
     "UTIAMC": {
       "mcap_cr": 10411.236525326276,
@@ -42765,7 +42775,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:17"
+    "last_check": "13:32"
   },
   "gapup_try": {
     "date": "2026-12-30",
