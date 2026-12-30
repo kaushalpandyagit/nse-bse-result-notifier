@@ -4033,7 +4033,13 @@
     "trigger_date": "2026-12-22",
     "ref_high": 123.0,
     "ref_low": 108.4,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-30T06:46:04.799647",
+    "fno_low_breach_last_price": 108.16999816894531
   },
   "MONARCH": {
     "trigger_date": "2026-12-22",
@@ -4243,7 +4249,13 @@
     "trigger_date": "2026-12-23",
     "ref_high": 453.15,
     "ref_low": 442.65,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-30T06:46:05.828979",
+    "fno_low_breach_last_price": 442.6000061035156
   },
   "SURANAT&P": {
     "trigger_date": "2026-12-25",

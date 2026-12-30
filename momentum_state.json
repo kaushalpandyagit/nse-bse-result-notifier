@@ -947,7 +947,11 @@
       "rsi_al": 13.743417,
       "rs_rank": 96.0,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2026-12-30T06:46:15.101545",
+      "zanger_last_price": 2181.0
     },
     "AFCONS": {
       "sma50": 215.12160034179686,
@@ -1169,7 +1173,12 @@
       "rsi_al": 5.217354,
       "rs_rank": 95.7,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-30T06:46:16.455930",
+      "ema21_pullback_last_price": 905.7999877929688,
+      "ema21_sent": true
     },
     "ALKYLAMINE": {
       "sma50": 1575.9419995117187,
@@ -42724,7 +42733,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:02"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2026-12-30",

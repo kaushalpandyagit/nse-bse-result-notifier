@@ -1661,7 +1661,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 87.4,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T06:46:11.634907",
+    "em_low_breach_last_price": 352.0
   },
   "AEROPLANE": {
     "trigger_date": "2026-12-25",
