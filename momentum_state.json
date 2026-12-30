@@ -23416,7 +23416,12 @@
       "rsi_al": 4.492195,
       "rs_rank": 96.6,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-30T09:47:02.974178",
+      "ema21_pullback_last_price": 760.25,
+      "ema21_sent": true
     },
     "THERMAX": {
       "sma50": 2859.9199951171877,
@@ -30674,7 +30679,12 @@
       "rsi_ema_200": 47.8118,
       "ag": 1.099452,
       "al": 1.644041,
-      "last_close": 155.84
+      "last_close": 155.84,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:47:17.124043",
+      "rsi_bounce_last_price": 156.88999938964844
     },
     "PNBHOUSING": {
       "mcap_cr": 28881.977361293506,
@@ -31681,7 +31691,12 @@
       "rsi_ema_200": 57.2512,
       "ag": 9.421133,
       "al": 9.276273,
-      "last_close": 901.15
+      "last_close": 901.15,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:47:18.620873",
+      "rsi_bounce_last_price": 911.75
     },
     "SMLMAH": {
       "mcap_cr": 7585.086021023145,
@@ -33907,7 +33922,12 @@
       "ag": 1.769693,
       "al": 3.3108,
       "last_close": 307.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:47:20.033792",
+      "rsi_bounce_last_price": 310.04998779296875
     },
     "DCMSRIND": {
       "mcap_cr": 607.0,
@@ -34853,7 +34873,12 @@
       "ag": 7.94756,
       "al": 12.654978,
       "last_close": 1084.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:47:21.532636",
+      "rsi_bounce_last_price": 1090.0999755859375
     },
     "INDOAMIN": {
       "mcap_cr": 787.0,
@@ -35575,7 +35600,12 @@
       "ag": 8.106168,
       "al": 16.067526,
       "last_close": 1148.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T09:47:22.756879",
+      "rsi_bounce_last_price": 1180.9000244140625
     },
     "MAHLOG": {
       "mcap_cr": 3493.0,

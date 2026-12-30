@@ -1867,7 +1867,13 @@
     "trigger_date": "2026-12-29",
     "ref_high": 1678.0,
     "ref_low": 1645.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-30T09:46:12.973489",
+    "fno_low_breach_last_price": 1642.0
   },
   "ENIL": {
     "trigger_date": "2026-11-20",
@@ -2977,7 +2983,13 @@
     "trigger_date": "2026-12-28",
     "ref_high": 5060.0,
     "ref_low": 4880.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2026-12-30T09:46:14.110473",
+    "fno_high_breach_last_price": 5073.5
   },
   "MAGNUM": {
     "trigger_date": "2026-12-04",

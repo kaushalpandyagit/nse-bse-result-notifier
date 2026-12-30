@@ -430,11 +430,12 @@
     ]
   },
   "arb_SILINV": {
-    "spread_last_alert": "2026-12-30T04:25:12.936605",
-    "spread_last_price": 2.719033232628399,
+    "spread_last_alert": "2026-12-30T09:47:29.068128",
+    "spread_last_price": 3.878047291825457,
     "session_date": "2026-12-30",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_AVL": {
@@ -1573,6 +1574,15 @@
     "day_low": 45.0,
     "baseline_rsi": 0.0,
     "mcap_cr": 95.5575,
+    "exchange": "NSE"
+  },
+  "MILEGEARS": {
+    "result_date": "2026-12-30T00:00:00",
+    "filed_at": "2026-12-30T15:02:06",
+    "day_high": 267.6499938964844,
+    "day_low": 228.5500030517578,
+    "baseline_rsi": null,
+    "mcap_cr": 3158.7150726909667,
     "exchange": "NSE"
   }
 }
