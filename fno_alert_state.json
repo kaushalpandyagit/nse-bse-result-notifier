@@ -3991,7 +3991,13 @@
     "trigger_date": "2026-12-21",
     "ref_high": 648.9,
     "ref_low": 590.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-30T10:01:16.100081",
+    "fno_low_breach_last_price": 580.0
   },
   "HONAUT": {
     "trigger_date": "2026-12-21",
