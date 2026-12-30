@@ -19369,7 +19369,12 @@
       "rsi_al": 5.452353,
       "rs_rank": 97.2,
       "session_date": "2026-12-30",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2026-12-30T08:17:29.631292",
+      "ema21_pullback_last_price": 874.2000122070312,
+      "ema21_sent": true
     },
     "ROUTE": {
       "sma50": 434.59100036621095,
@@ -36893,7 +36898,12 @@
       "ag": 5.263778,
       "al": 5.986617,
       "last_close": 948.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:18:17.226121",
+      "rsi_bounce_last_price": 952.0
     },
     "SANGAMIND": {
       "mcap_cr": 3634.0,
@@ -38162,7 +38172,12 @@
       "ag": 5.768518,
       "al": 8.418569,
       "last_close": 995.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:18:19.334660",
+      "rsi_bounce_last_price": 999.5
     },
     "ZIMLAB": {
       "mcap_cr": 818.0,
@@ -42772,10 +42787,14 @@
       "JARO": {
         "price": 355.35,
         "at": "11:18"
+      },
+      "WSI": {
+        "price": 64.6,
+        "at": "13:48"
       }
     },
     "followup": false,
-    "last_check": "13:32"
+    "last_check": "13:48"
   },
   "gapup_try": {
     "date": "2026-12-30",
