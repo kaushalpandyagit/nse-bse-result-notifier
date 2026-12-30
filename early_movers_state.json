@@ -2001,7 +2001,13 @@
     "price_change_pct": -2.48,
     "deliv_pct": 69.7,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-30T06:30:13.568659",
+    "em_low_breach_last_price": 2.619999885559082
   },
   "MHLXMIRU": {
     "trigger_date": "2026-12-29",
