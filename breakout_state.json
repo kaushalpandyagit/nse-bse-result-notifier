@@ -66,7 +66,7 @@
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T03:46:00.811908",
+    "custom_last_alert": "2026-12-30T04:04:34.871112",
     "custom_last_price": 111.55000305175781,
     "session_date": "2026-12-30",
     "alert_slots": [
@@ -106,8 +106,8 @@
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T03:46:02.345616",
-    "custom_last_price": 104.05999755859375,
+    "custom_last_alert": "2026-12-30T04:04:37.991129",
+    "custom_last_price": 105.18000030517578,
     "session_date": "2026-12-30",
     "alert_slots": [
       "H1"
@@ -266,7 +266,7 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-30T04:03:16.166956",
+    "spread_last_alert": "2026-12-30T04:20:46.033098",
     "spread_last_price": 2.805824650144114,
     "session_date": "2026-12-30",
     "alert_slots": [
@@ -485,7 +485,7 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T03:46:08.928506",
+    "custom_last_alert": "2026-12-30T04:04:44.720261",
     "custom_last_price": 139.9499969482422,
     "session_date": "2026-12-30",
     "alert_slots": [
@@ -622,9 +622,9 @@
     ]
   },
   "arb_ABSLAMC": {
-    "spread_last_alert": "2026-11-12T03:53:31.487131",
-    "spread_last_price": 2.5901230259607813,
-    "session_date": "2026-11-12",
+    "spread_last_alert": "2026-12-30T04:20:51.374633",
+    "spread_last_price": 2.955802116276822,
+    "session_date": "2026-12-30",
     "alert_slots": [
       "H1"
     ]
