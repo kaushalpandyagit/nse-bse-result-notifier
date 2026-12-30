@@ -31010,7 +31010,12 @@
       "rsi_ema_200": 52.1143,
       "ag": 0.680588,
       "al": 1.062873,
-      "last_close": 86.61
+      "last_close": 86.61,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:47:15.149770",
+      "rsi_bounce_last_price": 89.16999816894531
     },
     "RCF": {
       "mcap_cr": 5341.444167363816,
@@ -31324,7 +31329,12 @@
       "rsi_ema_200": 48.8945,
       "ag": 1.387565,
       "al": 2.211556,
-      "last_close": 191.31
+      "last_close": 191.31,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:47:16.368590",
+      "rsi_bounce_last_price": 190.9499969482422
     },
     "SARDAEN": {
       "mcap_cr": 15821.919023,
@@ -34638,7 +34648,12 @@
       "ag": 10.189743,
       "al": 23.268966,
       "last_close": 2026.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:47:18.872177",
+      "rsi_bounce_last_price": 2105.89990234375
     },
     "HIKAL": {
       "mcap_cr": 2955.0,
@@ -42814,7 +42829,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:48"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-30",
