@@ -33407,7 +33407,12 @@
       "ag": 0.998965,
       "al": 1.966677,
       "last_close": 202.16,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:31:29.980582",
+      "rsi_bounce_last_price": 203.10000610351562
     },
     "AVADHSUGAR": {
       "mcap_cr": 1690.0,
@@ -36622,7 +36627,12 @@
       "ag": 1.176432,
       "al": 2.033042,
       "last_close": 279.85,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:31:33.341595",
+      "rsi_bounce_last_price": 284.0
     },
     "RGL": {
       "mcap_cr": 1577.0,
@@ -37460,7 +37470,12 @@
       "ag": 6.208604,
       "al": 6.201979,
       "last_close": 3492.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:31:34.836205",
+      "rsi_bounce_last_price": 3502.39990234375
     },
     "SYNCOMF": {
       "mcap_cr": 2930.0,
@@ -37905,7 +37920,12 @@
       "ag": 17.750653,
       "al": 18.199606,
       "last_close": 3501.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T08:31:36.575088",
+      "rsi_bounce_last_price": 3509.199951171875
     },
     "VHLTD": {
       "mcap_cr": 1021.0,

@@ -4363,7 +4363,13 @@
     "trigger_date": "2026-12-28",
     "ref_high": 1820.0,
     "ref_low": 1751.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_low_breach_last_alert": "2026-12-30T08:29:56.712204",
+    "fno_low_breach_last_price": 1740.0
   },
   "RKEC": {
     "trigger_date": "2026-12-28",
