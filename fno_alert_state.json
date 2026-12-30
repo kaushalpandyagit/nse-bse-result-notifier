@@ -3829,7 +3829,13 @@
     "trigger_date": "2026-12-18",
     "ref_high": 3286.3,
     "ref_low": 3147.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-30",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-30T04:04:50.852673",
+    "fno_high_breach_last_price": 3351.0
   },
   "METROBRAND": {
     "trigger_date": "2026-12-18",
