@@ -26751,7 +26751,12 @@
       "rsi_ema_200": 49.5093,
       "ag": 8.081407,
       "al": 17.35594,
-      "last_close": 1712.0
+      "last_close": 1712.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T07:31:27.810049",
+      "rsi_bounce_last_price": 1775.800048828125
     },
     "AZAD": {
       "mcap_cr": 16893.937520688916,
@@ -29546,7 +29551,12 @@
       "rsi_ema_200": 47.7089,
       "ag": 2.616548,
       "al": 2.64945,
-      "last_close": 161.97
+      "last_close": 161.97,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T07:31:29.391465",
+      "rsi_bounce_last_price": 167.5
     },
     "KMEW": {
       "mcap_cr": 9300.460626351989,
@@ -34360,7 +34370,12 @@
       "ag": 1.843368,
       "al": 2.282821,
       "last_close": 350.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-30T07:31:31.605942",
+      "rsi_bounce_last_price": 357.95001220703125
     },
     "GFLLIMITED": {
       "mcap_cr": 747.0,
