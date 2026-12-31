@@ -28646,7 +28646,12 @@
       "rsi_ema_200": 52.7029,
       "ag": 52.585748,
       "al": 66.955905,
-      "last_close": 7018.0
+      "last_close": 7018.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:18:00.859478",
+      "rsi_bounce_last_price": 7025.0
     },
     "GSFC": {
       "mcap_cr": 5126.413180238617,
@@ -37622,7 +37627,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:33"
+    "last_check": "12:48"
   },
   "gapup_try": {
     "date": "2026-12-31",
