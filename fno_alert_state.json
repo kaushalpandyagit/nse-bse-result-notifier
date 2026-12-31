@@ -4423,7 +4423,13 @@
     "trigger_date": "2026-12-28",
     "ref_high": 230.4,
     "ref_low": 213.15,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-31T06:01:25.557776",
+    "fno_high_breach_last_price": 231.4600067138672
   },
   "YASHO": {
     "trigger_date": "2026-12-28",

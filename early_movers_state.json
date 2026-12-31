@@ -2003,7 +2003,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 62.5,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-31T06:01:30.228033",
+    "em_low_breach_last_price": 110.5999984741211
   },
   "HPAL": {
     "trigger_date": "2026-12-30",
