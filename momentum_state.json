@@ -26911,7 +26911,12 @@
       "rsi_ema_200": 52.3862,
       "ag": 4.349542,
       "al": 5.624116,
-      "last_close": 641.35
+      "last_close": 641.35,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:02:49.746912",
+      "rsi_bounce_last_price": 649.7000122070312
     },
     "BALUFORGE": {
       "mcap_cr": 5343.671586183472,
@@ -34237,7 +34242,12 @@
       "ag": 3.065736,
       "al": 6.086836,
       "last_close": 277.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:02:53.685548",
+      "rsi_bounce_last_price": 285.8999938964844
     },
     "INFINIUM": {
       "mcap_cr": 463.0,
