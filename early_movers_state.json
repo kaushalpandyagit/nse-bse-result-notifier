@@ -1413,7 +1413,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 63.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2026-12-31T06:16:10.574082",
+    "em_high_breach_last_price": 323.04998779296875
   },
   "GVPTECH": {
     "trigger_date": "2026-12-23",
