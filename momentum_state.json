@@ -29836,7 +29836,12 @@
       "rsi_ema_200": 54.8356,
       "ag": 6.660967,
       "al": 9.353074,
-      "last_close": 1942.4
+      "last_close": 1942.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:31:57.821375",
+      "rsi_bounce_last_price": 1959.0999755859375
     },
     "LATENTVIEW": {
       "mcap_cr": 3450.420677145142,
@@ -32140,7 +32145,12 @@
       "rsi_ema_200": 46.9738,
       "ag": 3.690654,
       "al": 6.23387,
-      "last_close": 622.25
+      "last_close": 622.25,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:31:59.964372",
+      "rsi_bounce_last_price": 639.0
     },
     "TATAELXSI": {
       "mcap_cr": 23147.274886,
@@ -37682,7 +37692,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:33"
+    "last_check": "14:02"
   },
   "gapup_try": {
     "date": "2026-12-31",
