@@ -27163,7 +27163,12 @@
       "rsi_ema_200": 48.9465,
       "ag": 3.771946,
       "al": 6.157455,
-      "last_close": 546.0
+      "last_close": 546.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:17:24.789568",
+      "rsi_bounce_last_price": 547.6500244140625
     },
     "BSOFT": {
       "mcap_cr": 7203.7083332430175,
@@ -32779,7 +32784,12 @@
       "rsi_ema_200": 47.2922,
       "ag": 1.654353,
       "al": 1.845047,
-      "last_close": 139.4
+      "last_close": 139.4,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:17:27.885333",
+      "rsi_bounce_last_price": 144.39999389648438
     },
     "WEBELSOLAR": {
       "mcap_cr": 2601.0733421451914,
@@ -34359,7 +34369,12 @@
       "ag": 1.946722,
       "al": 3.900371,
       "last_close": 281.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:17:30.088710",
+      "rsi_bounce_last_price": 290.75
     },
     "KMSUGAR": {
       "mcap_cr": 304.0,
@@ -37548,7 +37563,7 @@
     "date": "2026-12-31",
     "sent": {},
     "followup": false,
-    "last_check": "10:18"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2026-12-31",
