@@ -27292,7 +27292,12 @@
       "rsi_ema_200": 49.983,
       "ag": 6.708439,
       "al": 8.301447,
-      "last_close": 1028.6
+      "last_close": 1028.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:21.657116",
+      "rsi_bounce_last_price": 1027.0999755859375
     },
     "CARTRADE": {
       "mcap_cr": 11135.58583225,
@@ -28443,7 +28448,12 @@
       "rsi_ema_200": 45.0833,
       "ag": 0.320512,
       "al": 0.537307,
-      "last_close": 85.36
+      "last_close": 85.36,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:23.163657",
+      "rsi_bounce_last_price": 86.6500015258789
     },
     "GNFC": {
       "mcap_cr": 6096.568847984525,
@@ -31415,7 +31425,12 @@
       "rsi_ema_200": 48.8098,
       "ag": 1.39131,
       "al": 2.053587,
-      "last_close": 192.75
+      "last_close": 192.75,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:25.876803",
+      "rsi_bounce_last_price": 192.25999450683594
     },
     "SARDAEN": {
       "mcap_cr": 15834.252582526458,
@@ -31963,7 +31978,12 @@
       "rsi_ema_200": 49.9908,
       "ag": 2.461823,
       "al": 3.189476,
-      "last_close": 369.85
+      "last_close": 369.85,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:27.008495",
+      "rsi_bounce_last_price": 370.95001220703125
     },
     "SUNTECK": {
       "mcap_cr": 5142.407894750519,
@@ -32493,7 +32513,12 @@
       "rsi_ema_200": 46.5827,
       "ag": 3.053888,
       "al": 4.696027,
-      "last_close": 488.5
+      "last_close": 488.5,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:28.128538",
+      "rsi_bounce_last_price": 486.25
     },
     "TTML": {
       "mcap_cr": 5284.169780315235,
@@ -33519,7 +33544,12 @@
       "ag": 5.920238,
       "al": 9.909598,
       "last_close": 806.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:29.595175",
+      "rsi_bounce_last_price": 809.4500122070312
     },
     "AVTNPL": {
       "mcap_cr": 1669.0,
@@ -33954,7 +33984,12 @@
       "ag": 1.832571,
       "al": 3.074314,
       "last_close": 309.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:30.823828",
+      "rsi_bounce_last_price": 310.0
     },
     "DCMSRIND": {
       "mcap_cr": 607.0,
@@ -34610,7 +34645,12 @@
       "ag": 3.705179,
       "al": 5.767131,
       "last_close": 529.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:47:32.289214",
+      "rsi_bounce_last_price": 541.0
     },
     "MAHLOG": {
       "mcap_cr": 3493.0,
@@ -37692,7 +37732,7 @@
       }
     },
     "followup": false,
-    "last_check": "14:02"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2026-12-31",

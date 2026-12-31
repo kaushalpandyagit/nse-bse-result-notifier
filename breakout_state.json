@@ -17,10 +17,12 @@
   "custom_alert_ALLETEC_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T08:45:59.519137",
-    "custom_last_price": 107.6500015258789,
+    "custom_last_alert": "2026-12-31T08:45:51.061867",
+    "custom_last_price": 104.5,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_BASILIC_price": {
     "alerted": false,
@@ -49,10 +51,12 @@
   "custom_alert_DENEERS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T08:46:04.206997",
-    "custom_last_price": 153.10000610351562,
+    "custom_last_alert": "2026-12-31T08:45:53.974337",
+    "custom_last_price": 155.8000030517578,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_EMAPARTNERS_price": {
     "alerted": false,
@@ -61,10 +65,12 @@
   "custom_alert_EMMIL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-29T08:46:00.256160",
-    "custom_last_price": 96.0,
+    "custom_last_alert": "2026-12-31T08:45:55.302171",
+    "custom_last_price": 94.05000305175781,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_ESFL_price": {
     "alerted": false,
@@ -161,10 +167,12 @@
   "custom_alert_SPCL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-29T08:46:03.854092",
-    "custom_last_price": 38.25,
+    "custom_last_alert": "2026-12-31T08:45:59.112729",
+    "custom_last_price": 39.849998474121094,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_SSEGL_price": {
     "alerted": false,
@@ -173,10 +181,12 @@
   "custom_alert_TECHLABS_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T08:46:08.519656",
-    "custom_last_price": 74.0999984741211,
+    "custom_last_alert": "2026-12-31T08:46:00.420177",
+    "custom_last_price": 71.4000015258789,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "custom_alert_CIRCULAR_news": {
     "alerted": true,
