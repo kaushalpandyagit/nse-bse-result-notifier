@@ -32661,7 +32661,12 @@
       "rsi_ema_200": 54.6806,
       "ag": 12.096985,
       "al": 12.529217,
-      "last_close": 1557.1
+      "last_close": 1557.1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T06:48:31.946419",
+      "rsi_bounce_last_price": 1577.0
     },
     "VIKRAMSOLR": {
       "mcap_cr": 5023.612287321804,
@@ -37603,7 +37608,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:48"
+    "last_check": "12:18"
   },
   "gapup_try": {
     "date": "2026-12-31",
