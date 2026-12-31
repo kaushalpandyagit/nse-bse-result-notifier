@@ -26687,7 +26687,12 @@
       "rsi_ema_200": 52.7115,
       "ag": 4.019282,
       "al": 3.54917,
-      "last_close": 542.0
+      "last_close": 542.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:17:27.084166",
+      "rsi_bounce_last_price": 545.0499877929688
     },
     "ARVINDFASN": {
       "mcap_cr": 4249.254512975,
@@ -31688,7 +31693,12 @@
       "rsi_ema_200": 49.3,
       "ag": 5.515165,
       "al": 8.008283,
-      "last_close": 795.2
+      "last_close": 795.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:17:30.192683",
+      "rsi_bounce_last_price": 816.4500122070312
     },
     "SJS": {
       "mcap_cr": 7130.25047295,
@@ -32790,7 +32800,12 @@
       "rsi_ema_200": 47.7463,
       "ag": 1.966087,
       "al": 4.276332,
-      "last_close": 484.8
+      "last_close": 484.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:17:31.292377",
+      "rsi_bounce_last_price": 487.3999938964844
     },
     "WAAREERTL": {
       "mcap_cr": 5868.199707156036,
@@ -33110,7 +33125,12 @@
       "ag": 0.576133,
       "al": 0.917377,
       "last_close": 112.26,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T08:17:32.362934",
+      "rsi_bounce_last_price": 112.87999725341797
     },
     "AEROENTER": {
       "mcap_cr": 1465.0,
