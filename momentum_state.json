@@ -30794,7 +30794,12 @@
       "rsi_ema_200": 51.365,
       "ag": 6.559272,
       "al": 8.17856,
-      "last_close": 1098.9
+      "last_close": 1098.9,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:02:36.685905",
+      "rsi_bounce_last_price": 1103.300048828125
     },
     "PNCINFRA": {
       "mcap_cr": 2816.543516021862,
@@ -33530,7 +33535,12 @@
       "ag": 1.446895,
       "al": 1.8262,
       "last_close": 209.43,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:02:38.282832",
+      "rsi_bounce_last_price": 210.0
     },
     "AVADHSUGAR": {
       "mcap_cr": 1690.0,
@@ -34153,7 +34163,12 @@
       "ag": 2.56795,
       "al": 4.547018,
       "last_close": 606.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:02:39.501956",
+      "rsi_bounce_last_price": 610.0
     },
     "FROG": {
       "mcap_cr": 459.0,
