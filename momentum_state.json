@@ -29354,7 +29354,12 @@
       "rsi_ema_200": 48.3074,
       "ag": 24.754683,
       "al": 26.395366,
-      "last_close": 5090.5
+      "last_close": 5090.5,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:31:38.056425",
+      "rsi_bounce_last_price": 5117.0
     },
     "JKPAPER": {
       "mcap_cr": 6454.9482476,
@@ -33360,7 +33365,12 @@
       "ag": 1.949704,
       "al": 3.480543,
       "last_close": 178.24,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:31:40.855991",
+      "rsi_bounce_last_price": 185.4499969482422
     },
     "AMNPLST": {
       "mcap_cr": 780.0,
@@ -34982,7 +34992,12 @@
       "ag": 7.470583,
       "al": 7.153328,
       "last_close": 671.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:31:43.489882",
+      "rsi_bounce_last_price": 672.7999877929688
     },
     "YASHO": {
       "mcap_cr": 4133.0,
