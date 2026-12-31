@@ -98,10 +98,12 @@
   "custom_alert_KAYNES_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T07:16:06.308946",
-    "custom_last_price": 2339.39990234375,
+    "custom_last_alert": "2026-12-31T04:16:00.263778",
+    "custom_last_price": 2369.0,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
@@ -251,11 +253,11 @@
     ]
   },
   "arb_PRADPME": {
-    "spread_last_alert": "2026-12-30T07:03:37.097337",
-    "spread_last_price": 2.881358366307328,
-    "session_date": "2026-12-30",
+    "spread_last_alert": "2026-12-31T04:18:09.765930",
+    "spread_last_price": 5.064622421854703,
+    "session_date": "2026-12-31",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "arb_BENGALASM": {

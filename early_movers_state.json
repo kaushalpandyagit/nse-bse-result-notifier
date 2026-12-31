@@ -2013,7 +2013,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 71.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2026-12-31T04:16:15.221899",
+    "em_low_breach_last_price": 27.0
   },
   "ASHOKLEY": {
     "trigger_date": "2026-12-30",
