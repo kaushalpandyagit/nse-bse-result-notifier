@@ -4441,7 +4441,13 @@
     "trigger_date": "2026-12-29",
     "ref_high": 4.99,
     "ref_low": 3.96,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T05:46:01.992660",
+    "fno_low_breach_last_price": 3.930000066757202
   },
   "MUKESHB": {
     "trigger_date": "2026-12-29",

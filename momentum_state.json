@@ -20621,7 +20621,12 @@
       "rsi_al": 20.343636,
       "rs_rank": 92.8,
       "session_date": "2026-12-31",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-31T05:47:01.502326",
+      "ema21_pullback_last_price": 3691.89990234375,
+      "ema21_sent": true
     },
     "SHAKTIPUMP": {
       "sma50": 363.4120001220703,
@@ -27186,7 +27191,12 @@
       "rsi_ema_200": 45.4596,
       "ag": 1.261454,
       "al": 2.935973,
-      "last_close": 259.75
+      "last_close": 259.75,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:47:26.561118",
+      "rsi_bounce_last_price": 260.1000061035156
     },
     "CAMPUS": {
       "mcap_cr": 6737.0898933911985,
@@ -33542,7 +33552,12 @@
       "ag": 0.578224,
       "al": 0.850041,
       "last_close": 100.09,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:47:31.308443",
+      "rsi_bounce_last_price": 101.62000274658203
     },
     "BGRENERGY": {
       "mcap_cr": 2170.0,
@@ -37571,9 +37586,14 @@
   "market_up": true,
   "rev_intraday": {
     "date": "2026-12-31",
-    "sent": {},
+    "sent": {
+      "WSI": {
+        "price": 65.0,
+        "at": "11:17"
+      }
+    },
     "followup": false,
-    "last_check": "10:47"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2026-12-31",
