@@ -161,8 +161,44 @@ def send_telegram_message(text: str) -> bool:
 def strip_html_tags(text: str) -> str:
     return re.sub(r"<[^>]+>", "", text)
 
+class _NSESession:      # FNO_NSE_RETRY
+    WAITS = (20, 60)
+
+    def __init__(self):
+        try:
+            from curl_cffi import requests as cffi
+            self.s, self.chrome = cffi.Session(impersonate="chrome"), True
+        except ImportError:
+            log.warning("curl_cffi not installed: using plain requests for NSE")
+            self.s, self.chrome = requests.Session(), False
+        self.gave_up = 0
+
+    def get(self, url, **kw):
+        if self.chrome and kw.get("headers"):      # keep the browser's own User-Agent
+            kw["headers"] = {k: v for k, v in kw["headers"].items() if k.lower() != "user-agent"}
+        waits = self.WAITS if self.gave_up < 3 else ()      # NSE not answering at all: stop waiting
+        for wait in (*waits, None):
+            try:
+                resp = self.s.get(url, **kw)
+                if resp.status_code in (200, 404):
+                    if resp.status_code == 404:
+                        log.warning("NSE HTTP 404 (no file): %s", url)
+                    return resp
+                log.warning("NSE HTTP %s: %s", resp.status_code, url)
+            except Exception as e:
+                resp = None
+                log.warning("NSE request failed (%s): %s", type(e).__name__, url)
+                if wait is None:
+                    self.gave_up += 1
+                    raise
+            if wait is None:
+                self.gave_up += 1
+                return resp
+            time.sleep(wait)
+
+
 def get_session():
-    session = requests.Session()
+    session = _NSESession()
     try:
         session.get("https://www.nseindia.com", headers=HEADERS, timeout=15)
         time.sleep(2)
@@ -1095,6 +1131,22 @@ def main():
         if idx + 1 < len(sys.argv):
             date = datetime.datetime.strptime(sys.argv[idx + 1], "%d-%m-%Y").date()
 
+    if "--fo-only" in sys.argv:      # FNO_NSE_RETRY: one day's buildup and PCR on the screen, nothing sent or saved
+        date = datetime.datetime.strptime(sys.argv[sys.argv.index("--fo-only") + 1], "%d-%m-%Y").date()
+        fo_df = fetch_fo_bhavcopy(get_session(), date)
+        if fo_df is None:
+            print("F&O file could not be read for", date)
+            return
+        print("F&O of", date)
+        for cat, stocks in analyze_long_short_buildup(fo_df).items():
+            print("\n" + cat + "\n" + strip_html_tags(format_stock_list(stocks)))
+        overall, pcr = analyze_pcr(fo_df)
+        pcr.sort(key=lambda x: x[1], reverse=True)
+        print("\nOverall market PCR:", overall)
+        print("Highest PCR\n" + strip_html_tags(format_stock_list(pcr[:5], pair="PCR {}")))
+        print("Lowest PCR\n" + strip_html_tags(format_stock_list(pcr[-5:], pair="PCR {}")))
+        return
+
     log.info("Running F&O + Delivery analysis for %s", date)
     session = get_session()
 
@@ -1221,7 +1273,7 @@ def main():
 
 if __name__ == "__main__":
     now = datetime.datetime.now(IST) if IST else datetime.datetime.now()
-    if "--date" in sys.argv or now.weekday() < 5: 
+    if "--date" in sys.argv or "--fo-only" in sys.argv or now.weekday() < 5: 
         main()
     else:
         logging.info("Weekend detected. Skipping execution.")
