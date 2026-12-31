@@ -28277,7 +28277,12 @@
       "rsi_ema_200": 43.0013,
       "ag": 1.349142,
       "al": 1.79844,
-      "last_close": 159.55
+      "last_close": 159.55,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T06:31:53.604128",
+      "rsi_bounce_last_price": 161.60000610351562
     },
     "FIVESTAR": {
       "mcap_cr": 9916.379426533105,

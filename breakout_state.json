@@ -373,10 +373,12 @@
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T07:16:09.181501",
-    "custom_last_price": 162.0,
+    "custom_last_alert": "2026-12-31T06:29:53.840905",
+    "custom_last_price": 165.1999969482422,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H1"
+    ]
   },
   "arb_RANEHOLDIN": {
     "spread_last_alert": "2026-12-24T04:18:07.249380",
