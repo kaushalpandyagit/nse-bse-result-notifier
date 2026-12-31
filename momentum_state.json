@@ -14449,7 +14449,11 @@
       "rsi_al": 13.724752,
       "rs_rank": 99.6,
       "session_date": "2026-12-31",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_high60_last_alert": "2026-12-31T09:16:59.899447",
+      "rsi_high60_last_price": 2854.300048828125
     },
     "LXCHEM": {
       "sma50": 153.19700134277343,
@@ -14905,11 +14909,14 @@
       "rs_rank": 98.7,
       "session_date": "2026-12-31",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "vcp_breakout_last_alert": "2026-12-31T05:30:55.829083",
       "vcp_breakout_last_price": 200.92999267578125,
-      "vcp_sent": true
+      "vcp_sent": true,
+      "zanger_last_alert": "2026-12-31T09:17:02.017068",
+      "zanger_last_price": 204.24000549316406
     },
     "MEDPLUS": {
       "sma50": 610.8950012207031,
@@ -33109,7 +33116,12 @@
       "ag": 3.782746,
       "al": 6.385339,
       "last_close": 461.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:17:42.900252",
+      "rsi_bounce_last_price": 462.95001220703125
     },
     "ABINFRA": {
       "mcap_cr": 1082.0,
@@ -33437,7 +33449,12 @@
       "ag": 1.31766,
       "al": 1.677781,
       "last_close": 202.16,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:17:43.897209",
+      "rsi_bounce_last_price": 203.89999389648438
     },
     "ARIS": {
       "mcap_cr": 1723.0,
@@ -34768,7 +34785,12 @@
       "ag": 2.48171,
       "al": 2.654314,
       "last_close": 283.15,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:17:45.853625",
+      "rsi_bounce_last_price": 284.5
     },
     "MGEL": {
       "mcap_cr": 701.0,
@@ -36242,7 +36264,8 @@
     "VIKRAMSOLR": "2026-12-24",
     "GMDCLTD": "2026-12-24",
     "ABLBL": "2026-12-24",
-    "IRIS": "2026-12-29"
+    "IRIS": "2026-12-29",
+    "WSI": "2026-12-31"
   },
   "early_universe": {
     "APTUS": {
@@ -37486,15 +37509,16 @@
     "ASTRAMICRO": "2026-12-24",
     "KRISHANA": "2026-12-29",
     "SONACOMS": "2026-12-30",
-    "SANSERA": "2026-12-30"
+    "SANSERA": "2026-12-30",
+    "MBAPL": "2026-12-31"
   },
   "tight_scan": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "at": "14:47",
-    "set_up": 141,
-    "priced": 120,
+    "set_up": 118,
+    "priced": 102,
     "src": "yahoo",
-    "hits": 2
+    "hits": 1
   },
   "base_universe": {
     "KPITTECH": {
@@ -37695,28 +37719,28 @@
     "NDRAUTO": "2026-12-29"
   },
   "base_scan": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "at": "14:47",
-    "set_up": 20,
-    "priced": 13,
+    "set_up": 8,
+    "priced": 4,
     "src": "yahoo",
     "hits": 0
   },
   "early_scan": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "at": "14:47",
-    "set_up": 23,
-    "priced": 22,
+    "set_up": 8,
+    "priced": 7,
     "src": "yahoo",
     "hits": 0
   },
   "rev_scan": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "at": "14:47",
-    "set_up": 128,
-    "priced": 81,
+    "set_up": 67,
+    "priced": 38,
     "src": "yahoo",
-    "hits": 0
+    "hits": 1
   },
   "last_sector_report_date": "2026-12-31",
   "ipo_watch": {
@@ -37746,7 +37770,7 @@
         "at": "12:33"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
