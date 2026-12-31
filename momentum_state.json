@@ -29670,7 +29670,12 @@
       "rsi_ema_200": 47.7677,
       "ag": 2.382483,
       "al": 2.284475,
-      "last_close": 163.8
+      "last_close": 163.8,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:31:16.128931",
+      "rsi_bounce_last_price": 166.97000122070312
     },
     "KMEW": {
       "mcap_cr": 8932.67802985199,
@@ -34812,7 +34817,12 @@
       "ag": 4.908204,
       "al": 6.069851,
       "last_close": 808.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:31:19.101955",
+      "rsi_bounce_last_price": 810.0
     },
     "WONDERLA": {
       "mcap_cr": 3047.0,

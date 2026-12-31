@@ -2,11 +2,12 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-31T03:46:01.202921",
-    "custom_last_price": 86.55000305175781,
+    "custom_last_alert": "2026-12-31T07:29:45.136234",
+    "custom_last_price": 88.80000305175781,
     "session_date": "2026-12-31",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_AERON_price": {
@@ -110,11 +111,12 @@
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-31T03:46:06.110150",
-    "custom_last_price": 104.05999755859375,
+    "custom_last_alert": "2026-12-31T07:29:49.090009",
+    "custom_last_price": 102.98999786376953,
     "session_date": "2026-12-31",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "custom_alert_LAKSHYA_price": {
