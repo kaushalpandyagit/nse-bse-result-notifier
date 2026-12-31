@@ -1804,16 +1804,10 @@
     "fno_low_breach_last_price": 115.33000183105469
   },
   "TURTLEMINT": {
-    "trigger_date": "2026-11-18",
-    "ref_high": 74.27,
-    "ref_low": 68.63,
-    "status": "Breached Low",
-    "session_date": "2026-11-19",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-11-19T08:16:07.235173",
-    "fno_low_breach_last_price": 68.36000061035156
+    "trigger_date": "2026-12-31",
+    "ref_high": 54.81,
+    "ref_low": 50.0,
+    "status": "Active"
   },
   "SURYALA": {
     "trigger_date": "2026-11-18",
@@ -2038,16 +2032,10 @@
     "fno_high_breach_last_price": 1186.5
   },
   "KAMAHOLD": {
-    "trigger_date": "2026-11-20",
-    "ref_high": 2405.0,
-    "ref_low": 2348.1,
-    "status": "Breached Low",
-    "session_date": "2026-11-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-11-23T03:46:26.427227",
-    "fno_low_breach_last_price": 2333.0
+    "trigger_date": "2026-12-31",
+    "ref_high": 2349.0,
+    "ref_low": 2318.6,
+    "status": "Active"
   },
   "ABCIND": {
     "trigger_date": "2026-11-20",
@@ -2992,16 +2980,10 @@
     "fno_high_breach_last_price": 5073.5
   },
   "MAGNUM": {
-    "trigger_date": "2026-12-04",
-    "ref_high": 18.8,
-    "ref_low": 18.22,
-    "status": "Breached Low",
-    "session_date": "2026-12-11",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_low_breach_last_alert": "2026-12-11T03:46:26.471942",
-    "fno_low_breach_last_price": 18.15999984741211
+    "trigger_date": "2026-12-31",
+    "ref_high": 17.5,
+    "ref_low": 16.9,
+    "status": "Active"
   },
   "SECURKLOUD": {
     "trigger_date": "2026-12-04",
@@ -4174,16 +4156,10 @@
     "fno_low_breach_last_price": 14.880000114440918
   },
   "ADDIND": {
-    "trigger_date": "2026-12-23",
-    "ref_high": 71.35,
-    "ref_low": 67.5,
-    "status": "Breached High",
-    "session_date": "2026-12-24",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-12-24T04:46:15.700867",
-    "fno_high_breach_last_price": 71.98999786376953
+    "trigger_date": "2026-12-31",
+    "ref_high": 64.0,
+    "ref_low": 55.0,
+    "status": "Active"
   },
   "TEXINFRA": {
     "trigger_date": "2026-12-23",
@@ -4390,16 +4366,10 @@
     "fno_low_breach_last_price": 69.9800033569336
   },
   "NBIFIN": {
-    "trigger_date": "2026-12-28",
-    "ref_high": 1820.0,
-    "ref_low": 1751.0,
-    "status": "Breached Low",
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-12-30T08:29:56.712204",
-    "fno_low_breach_last_price": 1740.0
+    "trigger_date": "2026-12-31",
+    "ref_high": 1831.1,
+    "ref_low": 1800.0,
+    "status": "Active"
   },
   "RKEC": {
     "trigger_date": "2026-12-28",
@@ -4622,5 +4592,35 @@
     ],
     "fno_high_breach_last_alert": "2026-12-31T10:01:21.404944",
     "fno_high_breach_last_price": 314.0
+  },
+  "PSPPROJECT": {
+    "trigger_date": "2026-12-31",
+    "ref_high": 699.95,
+    "ref_low": 675.8,
+    "status": "Active"
+  },
+  "ABBOTINDIA": {
+    "trigger_date": "2026-12-31",
+    "ref_high": 27495.0,
+    "ref_low": 26900.0,
+    "status": "Active"
+  },
+  "GICL": {
+    "trigger_date": "2026-12-31",
+    "ref_high": 35.0,
+    "ref_low": 33.95,
+    "status": "Active"
+  },
+  "AUSOMENT": {
+    "trigger_date": "2026-12-31",
+    "ref_high": 127.0,
+    "ref_low": 122.0,
+    "status": "Active"
+  },
+  "VHL": {
+    "trigger_date": "2026-12-31",
+    "ref_high": 3551.3,
+    "ref_low": 3370.0,
+    "status": "Active"
   }
 }
