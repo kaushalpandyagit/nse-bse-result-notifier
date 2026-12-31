@@ -31076,7 +31076,12 @@
       "rsi_ema_200": 52.0218,
       "ag": 0.739117,
       "al": 0.986954,
-      "last_close": 88.11
+      "last_close": 88.11,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:03:21.056970",
+      "rsi_bounce_last_price": 88.12999725341797
     },
     "RCF": {
       "mcap_cr": 5079.944125817108,
@@ -34222,7 +34227,12 @@
       "ag": 15.954772,
       "al": 21.606897,
       "last_close": 2117.1001,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:03:23.661228",
+      "rsi_bounce_last_price": 2129.39990234375
     },
     "HITECHCORP": {
       "mcap_cr": 713.0,
@@ -37605,10 +37615,14 @@
       "WSI": {
         "price": 65.0,
         "at": "11:17"
+      },
+      "BHARATRAS": {
+        "price": 926.05,
+        "at": "12:33"
       }
     },
     "followup": false,
-    "last_check": "12:18"
+    "last_check": "12:33"
   },
   "gapup_try": {
     "date": "2026-12-31",
