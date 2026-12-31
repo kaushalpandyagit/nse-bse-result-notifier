@@ -18107,7 +18107,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 32.943666,
       "rsi_al": 11.517665,
-      "rs_rank": 85.0
+      "rs_rank": 85.0,
+      "session_date": "2026-12-31",
+      "alert_slots": [
+        "H1"
+      ],
+      "ema21_pullback_last_alert": "2026-12-31T04:47:30.344451",
+      "ema21_pullback_last_price": 4033.10009765625,
+      "ema21_sent": true
     },
     "PTC": {
       "sma50": 137.24359954833983,
@@ -30504,7 +30511,12 @@
       "rsi_ema_200": 53.0321,
       "ag": 0.52472,
       "al": 0.724392,
-      "last_close": 70.85
+      "last_close": 70.85,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T04:48:13.462134",
+      "rsi_bounce_last_price": 71.30999755859375
     },
     "PARADEEP": {
       "mcap_cr": 14596.402430681228,
@@ -32910,7 +32922,12 @@
       "rsi_ema_200": 49.8219,
       "ag": 4.640075,
       "al": 4.653197,
-      "last_close": 553.35
+      "last_close": 553.35,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T04:48:14.945359",
+      "rsi_bounce_last_price": 557.0999755859375
     },
     "ZENTEC": {
       "mcap_cr": 15796.840482115967,
@@ -37521,7 +37538,7 @@
     "date": "2026-12-31",
     "sent": {},
     "followup": false,
-    "last_check": ""
+    "last_check": "10:18"
   },
   "gapup_try": {
     "date": "2026-12-31",
