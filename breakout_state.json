@@ -273,10 +273,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2026-12-30T04:20:46.033098",
-    "spread_last_price": 2.805824650144114,
+    "spread_last_alert": "2026-12-31T07:47:30.254595",
+    "spread_last_price": 2.5576761582867547,
     "session_date": "2026-12-31",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "arb_BALRAMCHIN": {
     "spread_last_alert": "2026-11-26T04:04:08.434241",

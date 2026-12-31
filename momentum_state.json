@@ -33320,7 +33320,12 @@
       "ag": 0.417125,
       "al": 0.473225,
       "last_close": 60.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:47:23.551110",
+      "rsi_bounce_last_price": 60.97999954223633
     },
     "ANUHPHR": {
       "mcap_cr": 787.0,
@@ -34331,7 +34336,12 @@
       "ag": 2.507703,
       "al": 3.839944,
       "last_close": 283.0,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:47:25.219241",
+      "rsi_bounce_last_price": 283.95001220703125
     },
     "IRISDOREME": {
       "mcap_cr": 1158.0,
@@ -34836,7 +34846,12 @@
       "ag": 2.563714,
       "al": 3.032285,
       "last_close": 480.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T07:47:26.809617",
+      "rsi_bounce_last_price": 481.6000061035156
     },
     "WSTCSTPAPR": {
       "mcap_cr": 4331.0,
@@ -37637,7 +37652,7 @@
       }
     },
     "followup": false,
-    "last_check": "12:48"
+    "last_check": "13:17"
   },
   "gapup_try": {
     "date": "2026-12-31",
