@@ -26473,7 +26473,12 @@
       "rsi_ema_200": 53.2679,
       "ag": 5.457955,
       "al": 5.898787,
-      "last_close": 488.95
+      "last_close": 488.95,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:47:54.523644",
+      "rsi_bounce_last_price": 500.1000061035156
     },
     "AETHER": {
       "mcap_cr": 27786.9202065,
@@ -29959,7 +29964,12 @@
       "rsi_ema_200": 50.6599,
       "ag": 2.11836,
       "al": 2.577765,
-      "last_close": 410.95
+      "last_close": 410.95,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:47:58.429120",
+      "rsi_bounce_last_price": 412.29998779296875
     },
     "LUMAXIND": {
       "mcap_cr": 5521.7052924,
@@ -30141,7 +30151,12 @@
       "rsi_ema_200": 49.5943,
       "ag": 4.441957,
       "al": 6.123281,
-      "last_close": 1077.2
+      "last_close": 1077.2,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:48:00.302625",
+      "rsi_bounce_last_price": 1115.300048828125
     },
     "MIDHANI": {
       "mcap_cr": 7041.174014343262,
@@ -32940,7 +32955,12 @@
       "rsi_ema_200": 59.169,
       "ag": 2.719534,
       "al": 2.962733,
-      "last_close": 269.6
+      "last_close": 269.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:48:02.491775",
+      "rsi_bounce_last_price": 272.25
     },
     "WESTLIFE": {
       "mcap_cr": 8875.237081687634,
@@ -33093,7 +33113,12 @@
       "rsi_ema_200": 47.1225,
       "ag": 2.401379,
       "al": 4.681661,
-      "last_close": 414.1
+      "last_close": 414.1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:48:03.943161",
+      "rsi_bounce_last_price": 422.3500061035156
     },
     "63MOONS": {
       "mcap_cr": 4246.0,
@@ -33811,7 +33836,12 @@
       "ag": 1.63233,
       "al": 1.943179,
       "last_close": 133.63,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:48:05.680196",
+      "rsi_bounce_last_price": 133.83999633789062
     },
     "BOROLTD": {
       "mcap_cr": 3776.0,
@@ -34762,7 +34792,12 @@
       "ag": 4.776343,
       "al": 6.040159,
       "last_close": 662.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T09:48:08.047507",
+      "rsi_bounce_last_price": 678.5999755859375
     },
     "MAZDA": {
       "mcap_cr": 567.0,

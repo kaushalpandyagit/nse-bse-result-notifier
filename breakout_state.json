@@ -259,11 +259,12 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-31T05:17:33.867867",
-    "spread_last_price": 3.2202543326964026,
+    "spread_last_alert": "2026-12-31T09:48:30.467013",
+    "spread_last_price": 3.0864384345405327,
     "session_date": "2026-12-31",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_PRADPME": {
