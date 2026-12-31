@@ -4543,7 +4543,13 @@
     "trigger_date": "2026-12-30",
     "ref_high": 2590.0,
     "ref_low": 2465.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T04:01:33.486041",
+    "fno_low_breach_last_price": 2462.89990234375
   },
   "NIRLON": {
     "trigger_date": "2026-12-30",
@@ -4567,7 +4573,13 @@
     "trigger_date": "2026-12-30",
     "ref_high": 386.2,
     "ref_low": 354.35,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T04:01:35.544022",
+    "fno_low_breach_last_price": 354.04998779296875
   },
   "CREST": {
     "trigger_date": "2026-12-30",
