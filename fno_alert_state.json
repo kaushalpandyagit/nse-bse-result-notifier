@@ -4501,19 +4501,37 @@
     "trigger_date": "2026-12-30",
     "ref_high": 958.85,
     "ref_low": 887.2,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T03:46:18.625739",
+    "fno_low_breach_last_price": 887.0999755859375
   },
   "SCPL": {
     "trigger_date": "2026-12-30",
     "ref_high": 997.85,
     "ref_low": 916.7,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T03:46:19.683731",
+    "fno_low_breach_last_price": 906.75
   },
   "INGERRAND": {
     "trigger_date": "2026-12-30",
     "ref_high": 4400.0,
     "ref_low": 4251.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T03:46:20.811406",
+    "fno_low_breach_last_price": 4250.0
   },
   "GLAND": {
     "trigger_date": "2026-12-30",
@@ -4537,7 +4555,13 @@
     "trigger_date": "2026-12-30",
     "ref_high": 931.0,
     "ref_low": 907.0,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T03:46:24.275978",
+    "fno_low_breach_last_price": 901.0499877929688
   },
   "JKPAPER": {
     "trigger_date": "2026-12-30",

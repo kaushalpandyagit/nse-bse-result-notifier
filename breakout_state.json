@@ -2,12 +2,11 @@
   "custom_alert_BSE:ACLD_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T08:45:58.160442",
-    "custom_last_price": 85.55000305175781,
-    "session_date": "2026-12-30",
+    "custom_last_alert": "2026-12-31T03:46:01.202921",
+    "custom_last_price": 86.55000305175781,
+    "session_date": "2026-12-31",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "custom_alert_AERON_price": {
@@ -19,25 +18,21 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-30T08:45:59.519137",
     "custom_last_price": 107.6500015258789,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-31",
+    "alert_slots": []
   },
   "custom_alert_BASILIC_price": {
     "alerted": false,
     "last_alert": null,
     "custom_last_alert": "2026-12-30T08:46:01.375916",
     "custom_last_price": 128.0,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-31",
+    "alert_slots": []
   },
   "custom_alert_BEACON_price": {
     "alerted": false,
     "last_alert": null,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_CNINFOTECH_price": {
@@ -47,7 +42,7 @@
   "custom_alert_DELAPLEX_price": {
     "alerted": false,
     "last_alert": null,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_DENEERS_price": {
@@ -55,10 +50,8 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-30T08:46:04.206997",
     "custom_last_price": 153.10000610351562,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-31",
+    "alert_slots": []
   },
   "custom_alert_EMAPARTNERS_price": {
     "alerted": false,
@@ -69,18 +62,17 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-29T08:46:00.256160",
     "custom_last_price": 96.0,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_ESFL_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T07:01:05.518055",
-    "custom_last_price": 109.86000061035156,
-    "session_date": "2026-12-30",
+    "custom_last_alert": "2026-12-31T03:46:04.824023",
+    "custom_last_price": 107.41000366210938,
+    "session_date": "2026-12-31",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "custom_alert_GPIL_news": {
@@ -100,7 +92,7 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-11T04:03:36.129993",
     "custom_last_price": 196.5399932861328,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_KAYNES_rsi": {
@@ -108,21 +100,17 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-30T07:16:06.308946",
     "custom_last_price": 2339.39990234375,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H1",
-      "H2"
-    ]
+    "session_date": "2026-12-31",
+    "alert_slots": []
   },
   "custom_alert_KOTHARIPET_rsi": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T07:01:07.733155",
-    "custom_last_price": 102.91000366210938,
-    "session_date": "2026-12-30",
+    "custom_last_alert": "2026-12-31T03:46:06.110150",
+    "custom_last_price": 104.05999755859375,
+    "session_date": "2026-12-31",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "custom_alert_LAKSHYA_price": {
@@ -134,29 +122,29 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-24T03:46:09.173354",
     "custom_last_price": 68.47000122070312,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_BSE:PGFOILQ_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T07:16:09.880036",
-    "custom_last_price": 162.0,
-    "session_date": "2026-12-30",
+    "custom_last_alert": "2026-12-31T03:46:08.001736",
+    "custom_last_price": 171.0,
+    "session_date": "2026-12-31",
     "alert_slots": [
-      "H2"
+      "H1"
     ]
   },
   "custom_alert_PRADPME_weekly_rsi": {
     "alerted": false,
     "last_alert": null,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_PRESSTONIC_price": {
     "alerted": false,
     "last_alert": null,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_BSE:RAVELCARE_price": {
@@ -168,7 +156,7 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-29T08:46:03.854092",
     "custom_last_price": 38.25,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_SSEGL_price": {
@@ -180,10 +168,8 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-30T08:46:08.519656",
     "custom_last_price": 74.0999984741211,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-31",
+    "alert_slots": []
   },
   "custom_alert_CIRCULAR_news": {
     "alerted": true,
@@ -200,7 +186,7 @@
     "last_alert": null,
     "custom_last_alert": "2026-10-23T08:31:09.699331",
     "custom_last_price": 1872.199951171875,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_PHOENIXLTD_rsi": {
@@ -208,7 +194,7 @@
     "last_alert": null,
     "custom_last_alert": "2026-10-08T10:16:00.163403",
     "custom_last_price": 1771.199951171875,
-    "session_date": "2026-12-30",
+    "session_date": "2026-12-31",
     "alert_slots": []
   },
   "custom_alert_ESFL_news": {
@@ -382,20 +368,16 @@
     "last_alert": null,
     "custom_last_alert": "2026-12-30T08:46:00.598448",
     "custom_last_price": 128.0,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-31",
+    "alert_slots": []
   },
   "custom_alert_BSE:PGFOILQ_rsi": {
     "alerted": false,
     "last_alert": null,
     "custom_last_alert": "2026-12-30T07:16:09.181501",
     "custom_last_price": 162.0,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H2"
-    ]
+    "session_date": "2026-12-31",
+    "alert_slots": []
   },
   "arb_RANEHOLDIN": {
     "spread_last_alert": "2026-12-24T04:18:07.249380",
@@ -505,12 +487,11 @@
   "custom_alert_BSE:DESCO_price": {
     "alerted": false,
     "last_alert": null,
-    "custom_last_alert": "2026-12-30T07:16:15.345004",
-    "custom_last_price": 137.14999389648438,
-    "session_date": "2026-12-30",
+    "custom_last_alert": "2026-12-31T03:46:11.987861",
+    "custom_last_price": 139.4499969482422,
+    "session_date": "2026-12-31",
     "alert_slots": [
-      "H1",
-      "H2"
+      "H1"
     ]
   },
   "arb_AETHER": {
@@ -839,87 +820,6 @@
     ],
     "spread_last_alert": "2026-11-30T09:32:05.141696",
     "spread_last_price": 2.8225136974929437
-  },
-  "NAHARINDUS": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-15T17:41:32",
-    "day_high": 129.0,
-    "day_low": 127.5,
-    "baseline_rsi": 52.748445542243424,
-    "mcap_cr": 550.87115775,
-    "exchange": "NSE"
-  },
-  "NATHBIOGEN": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-15T17:05:09",
-    "day_high": 129.6999969482422,
-    "day_low": 118.11000061035156,
-    "baseline_rsi": 47.228263563013094,
-    "mcap_cr": 245.1118540476242,
-    "exchange": "NSE"
-  },
-  "NDLVENTURE": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-15T17:00:56",
-    "day_high": 121.98999786376953,
-    "day_low": 118.62000274658203,
-    "baseline_rsi": 53.479096901639686,
-    "mcap_cr": 401.4330696723053,
-    "exchange": "NSE"
-  },
-  "NECLIFE": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-15T17:18:58",
-    "day_high": 9.380000114440918,
-    "day_low": 9.260000228881836,
-    "baseline_rsi": 30.67139916198761,
-    "mcap_cr": 180.8569712215147,
-    "exchange": "NSE"
-  },
-  "RELINFRA": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-15T17:13:57",
-    "day_high": 60.5099983215332,
-    "day_low": 60.5099983215332,
-    "baseline_rsi": 54.25175289280781,
-    "mcap_cr": 2469.904336382142,
-    "exchange": "NSE"
-  },
-  "SUPREMEINF": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-15T17:08:26",
-    "day_high": 57.33000183105469,
-    "day_low": 53.5099983215332,
-    "baseline_rsi": 49.09834408618085,
-    "mcap_cr": 548.7107333511932,
-    "exchange": "NSE"
-  },
-  "GENCON": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-16T09:59:09",
-    "day_high": 23.799999237060547,
-    "day_low": 23.690000534057617,
-    "baseline_rsi": 35.53232149588314,
-    "mcap_cr": 135.0573433777035,
-    "exchange": "NSE"
-  },
-  "OMINFRAL": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-16T12:22:46",
-    "day_high": 64.98999786376953,
-    "day_low": 64.01000213623047,
-    "baseline_rsi": 42.34820013533344,
-    "mcap_cr": 616.8259260345901,
-    "exchange": "NSE"
-  },
-  "TFL": {
-    "result_date": "2026-12-16T00:00:00",
-    "filed_at": "2026-12-16T14:25:59",
-    "day_high": 11.979999542236328,
-    "day_low": 11.0600004196167,
-    "baseline_rsi": 48.30207217957213,
-    "mcap_cr": 62.33641772676754,
-    "exchange": "NSE"
   },
   "3PLAND": {
     "result_date": "2026-12-17T00:00:00",
