@@ -3757,7 +3757,13 @@
     "trigger_date": "2026-12-29",
     "ref_high": 276.9,
     "ref_low": 266.9,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2026-12-31T04:29:53.731624",
+    "fno_high_breach_last_price": 277.3500061035156
   },
   "PROTEAN": {
     "trigger_date": "2026-12-17",
@@ -4561,7 +4567,13 @@
     "trigger_date": "2026-12-30",
     "ref_high": 632.95,
     "ref_low": 614.9,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2026-12-31",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2026-12-31T04:29:58.990416",
+    "fno_low_breach_last_price": 610.25
   },
   "INDHOTEL": {
     "trigger_date": "2026-12-30",

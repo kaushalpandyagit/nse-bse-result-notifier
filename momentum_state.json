@@ -27481,7 +27481,12 @@
       "rsi_ema_200": 51.0838,
       "ag": 1.375691,
       "al": 2.336983,
-      "last_close": 364.15
+      "last_close": 364.15,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T04:31:57.041917",
+      "rsi_bounce_last_price": 365.45001220703125
     },
     "CHOLAHLDNG": {
       "mcap_cr": 24106.87148844214,
@@ -30416,7 +30421,12 @@
       "rsi_ema_200": 51.0544,
       "ag": 2.448506,
       "al": 3.196752,
-      "last_close": 331.25
+      "last_close": 331.25,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T04:32:00.327998",
+      "rsi_bounce_last_price": 336.79998779296875
     },
     "OLAELEC": {
       "mcap_cr": 12920.595967643112,
@@ -30637,7 +30647,12 @@
       "rsi_ema_200": 49.3349,
       "ag": 31.005286,
       "al": 30.719731,
-      "last_close": 5725.5
+      "last_close": 5725.5,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T04:32:02.543457",
+      "rsi_bounce_last_price": 5750.0
     },
     "PGIL": {
       "mcap_cr": 15469.020584279322,
@@ -33859,7 +33874,12 @@
       "ag": 2.772871,
       "al": 4.687302,
       "last_close": 454.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T04:32:05.171521",
+      "rsi_bounce_last_price": 469.95001220703125
     },
     "DIFFNKG": {
       "mcap_cr": 1788.0,
