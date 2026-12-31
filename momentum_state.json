@@ -14904,7 +14904,12 @@
       "rsi_al": 1.004455,
       "rs_rank": 98.7,
       "session_date": "2026-12-31",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "vcp_breakout_last_alert": "2026-12-31T05:30:55.829083",
+      "vcp_breakout_last_price": 200.92999267578125,
+      "vcp_sent": true
     },
     "MEDPLUS": {
       "sma50": 610.8950012207031,
@@ -34009,7 +34014,12 @@
       "ag": 16.626452,
       "al": 27.54828,
       "last_close": 4983.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2026-12-31T05:31:46.798099",
+      "rsi_bounce_last_price": 5024.0
     },
     "FAIRCHEMOR": {
       "mcap_cr": 767.0,
