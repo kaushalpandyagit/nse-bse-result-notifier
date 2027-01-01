@@ -1599,7 +1599,13 @@
     "price_change_pct": 2.46,
     "deliv_pct": 61.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2027-01-01T09:46:05.184144",
+    "em_high_breach_last_price": 3.890000104904175
   },
   "INDPRUD": {
     "trigger_date": "2026-12-28",

@@ -18164,7 +18164,14 @@
       "rsi_hi60_fresh": true,
       "rsi_ag": 30.590547,
       "rsi_al": 17.859264,
-      "rs_rank": 82.5
+      "rs_rank": 82.5,
+      "session_date": "2027-01-01",
+      "alert_slots": [
+        "H2"
+      ],
+      "ema21_pullback_last_alert": "2027-01-01T09:46:53.895586",
+      "ema21_pullback_last_price": 4054.300048828125,
+      "ema21_sent": true
     },
     "PTC": {
       "sma50": 136.4413998413086,
@@ -18388,7 +18395,11 @@
       "rsi_al": 19.476674,
       "rs_rank": 95.3,
       "session_date": "2027-01-01",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_trendline_last_alert": "2027-01-01T09:46:55.320104",
+      "rsi_trendline_last_price": 1739.199951171875
     },
     "QUESS": {
       "sma50": 327.1580029296875,
@@ -28648,7 +28659,12 @@
       "rsi_ema_200": 47.8139,
       "ag": 7.360186,
       "al": 11.520725,
-      "last_close": 1702.6
+      "last_close": 1702.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T09:47:22.401941",
+      "rsi_bounce_last_price": 1700.5
     },
     "GRSE": {
       "mcap_cr": 24129.232161328124,
@@ -34416,7 +34432,12 @@
       "ag": 2.570242,
       "al": 4.222231,
       "last_close": 608.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T09:47:26.361168",
+      "rsi_bounce_last_price": 610.0
     },
     "FAZE3Q": {
       "mcap_cr": 1554.0,
