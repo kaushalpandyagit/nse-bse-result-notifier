@@ -268,11 +268,12 @@
     ]
   },
   "arb_GANGESSECU": {
-    "spread_last_alert": "2027-01-01T04:47:55.305501",
-    "spread_last_price": 4.02355250245338,
+    "spread_last_alert": "2027-01-01T07:31:28.426891",
+    "spread_last_price": 3.7683982961428124,
     "session_date": "2027-01-01",
     "alert_slots": [
-      "H1"
+      "H1",
+      "H2"
     ]
   },
   "arb_BALRAMCHIN": {
@@ -357,11 +358,11 @@
     ]
   },
   "arb_STEL": {
-    "spread_last_alert": "2026-12-31T04:48:37.730023",
-    "spread_last_price": 3.661027366539359,
-    "session_date": "2026-12-31",
+    "spread_last_alert": "2027-01-01T07:31:33.869002",
+    "spread_last_price": 2.7577484011550033,
+    "session_date": "2027-01-01",
     "alert_slots": [
-      "H1"
+      "H2"
     ]
   },
   "custom_alert_BASILIC_open_change_rs": {
@@ -1536,6 +1537,15 @@
     "day_low": 323.0,
     "baseline_rsi": 49.11977543692227,
     "mcap_cr": 10764.636286386718,
+    "exchange": "NSE"
+  },
+  "INVENTURE": {
+    "result_date": "2027-01-01T00:00:00",
+    "filed_at": "2027-01-01T12:48:41",
+    "day_high": 0.9100000262260437,
+    "day_low": 0.8799999952316284,
+    "baseline_rsi": 54.87152814778504,
+    "mcap_cr": 93.44999849796295,
     "exchange": "NSE"
   }
 }

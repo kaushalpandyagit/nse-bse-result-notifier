@@ -3180,7 +3180,12 @@
       "rsi_al": 17.314361,
       "rs_rank": 92.2,
       "session_date": "2027-01-01",
-      "alert_slots": []
+      "alert_slots": [
+        "H2"
+      ],
+      "vcp_breakout_last_alert": "2027-01-01T07:30:04.230139",
+      "vcp_breakout_last_price": 2520.199951171875,
+      "vcp_sent": true
     },
     "BHARATCOAL": {
       "sma50": 30.167599983215332,
@@ -30058,7 +30063,12 @@
       "rsi_ema_200": 50.6128,
       "ag": 2.067064,
       "al": 3.39386,
-      "last_close": 267.4
+      "last_close": 267.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:31:10.385646",
+      "rsi_bounce_last_price": 274.0
     },
     "MASTEK": {
       "mcap_cr": 4537.8810246,
@@ -31718,7 +31728,12 @@
       "rsi_ema_200": 48.5924,
       "ag": 3.086699,
       "al": 3.989061,
-      "last_close": 484.15
+      "last_close": 484.15,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:31:12.363277",
+      "rsi_bounce_last_price": 485.3999938964844
     },
     "SKYGOLD": {
       "mcap_cr": 15459.5065011,
@@ -33594,7 +33609,12 @@
       "ag": 0.552959,
       "al": 1.20223,
       "last_close": 94.34,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:31:14.910240",
+      "rsi_bounce_last_price": 98.0
     },
     "BGRENERGY": {
       "mcap_cr": 2170.0,
