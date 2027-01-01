@@ -29469,7 +29469,12 @@
       "rsi_ema_200": 48.5836,
       "ag": 3.905681,
       "al": 5.98396,
-      "last_close": 655.95
+      "last_close": 655.95,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:31:13.846671",
+      "rsi_bounce_last_price": 679.7000122070312
     },
     "JWL": {
       "mcap_cr": 8051.657867913816,
@@ -33423,7 +33428,12 @@
       "ag": 0.181327,
       "al": 0.276614,
       "last_close": 23.02,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:31:17.324320",
+      "rsi_bounce_last_price": 23.489999771118164
     },
     "AURUM": {
       "mcap_cr": 2019.0,
