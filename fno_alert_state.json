@@ -4621,7 +4621,13 @@
     "trigger_date": "2026-12-31",
     "ref_high": 699.95,
     "ref_low": 675.8,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2027-01-01T10:01:23.067821",
+    "fno_high_breach_last_price": 702.0
   },
   "ABBOTINDIA": {
     "trigger_date": "2026-12-31",
@@ -4639,7 +4645,13 @@
     "trigger_date": "2026-12-31",
     "ref_high": 35.0,
     "ref_low": 33.95,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2027-01-01T10:01:24.106950",
+    "fno_high_breach_last_price": 35.5
   },
   "AUSOMENT": {
     "trigger_date": "2026-12-31",
