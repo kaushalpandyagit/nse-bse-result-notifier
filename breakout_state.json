@@ -242,11 +242,8 @@
   "arb_WELINV": {
     "spread_last_alert": "2026-12-31T09:48:30.467013",
     "spread_last_price": 3.0864384345405327,
-    "session_date": "2026-12-31",
-    "alert_slots": [
-      "H1",
-      "H2"
-    ]
+    "session_date": "2027-01-01",
+    "alert_slots": []
   },
   "arb_PRADPME": {
     "spread_last_alert": "2026-12-31T04:18:09.765930",
@@ -427,9 +424,9 @@
     ]
   },
   "arb_KICL": {
-    "spread_last_alert": "2026-12-07T04:32:17.488219",
-    "spread_last_price": 2.6937703296012954,
-    "session_date": "2026-12-07",
+    "spread_last_alert": "2027-01-01T04:02:50.356179",
+    "spread_last_price": 6.469540668623096,
+    "session_date": "2027-01-01",
     "alert_slots": [
       "H1"
     ]
@@ -523,10 +520,8 @@
   "arb_GFLLIMITED": {
     "spread_last_alert": "2026-12-30T04:49:23.630665",
     "spread_last_price": 2.9460187046992914,
-    "session_date": "2026-12-30",
-    "alert_slots": [
-      "H1"
-    ]
+    "session_date": "2027-01-01",
+    "alert_slots": []
   },
   "arb_JINDALPHOT": {
     "spread_last_alert": "2026-11-06T04:52:30.529643",
@@ -1508,6 +1503,15 @@
     "day_low": 768.5,
     "baseline_rsi": null,
     "mcap_cr": 6178.728195446765,
+    "exchange": "NSE"
+  },
+  "ANSALAPI": {
+    "result_date": "2027-01-01T00:00:00",
+    "filed_at": "2026-12-31T17:53:34",
+    "day_high": 4.489999771118164,
+    "day_low": 4.489999771118164,
+    "baseline_rsi": 92.19280402279605,
+    "mcap_cr": 70.6747857212883,
     "exchange": "NSE"
   }
 }
