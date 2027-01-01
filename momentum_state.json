@@ -30684,7 +30684,12 @@
       "rsi_ema_200": 49.717,
       "ag": 2.895293,
       "al": 3.686999,
-      "last_close": 237.99
+      "last_close": 237.99,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:47:50.605364",
+      "rsi_bounce_last_price": 240.27000427246094
     },
     "PGEL": {
       "mcap_cr": 14833.939259954834,
@@ -31359,7 +31364,12 @@
       "rsi_ema_200": 48.2499,
       "ag": 0.910768,
       "al": 1.306437,
-      "last_close": 148.53
+      "last_close": 148.53,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:47:52.321020",
+      "rsi_bounce_last_price": 151.08999633789062
     },
     "SAMMAANCAP": {
       "mcap_cr": 14544.009830389288,
@@ -31689,7 +31699,12 @@
       "rsi_ema_200": 48.9651,
       "ag": 5.724797,
       "al": 7.436263,
-      "last_close": 803.65
+      "last_close": 803.65,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:47:53.886963",
+      "rsi_bounce_last_price": 817.3499755859375
     },
     "SJS": {
       "mcap_cr": 7168.95800775,
@@ -31959,7 +31974,12 @@
       "rsi_ema_200": 50.0234,
       "ag": 2.285978,
       "al": 3.408084,
-      "last_close": 363.6
+      "last_close": 363.6,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:47:55.186922",
+      "rsi_bounce_last_price": 368.8500061035156
     },
     "SUNTECK": {
       "mcap_cr": 5232.7156505002595,
@@ -32915,7 +32935,12 @@
       "rsi_ema_200": 50.8739,
       "ag": 3.240351,
       "al": 6.926438,
-      "last_close": 625.85
+      "last_close": 625.85,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:47:57.003623",
+      "rsi_bounce_last_price": 630.0
     },
     "WHIRLPOOL": {
       "mcap_cr": 9468.2574386,
@@ -33974,7 +33999,12 @@
       "ag": 3.084087,
       "al": 6.13143,
       "last_close": 572.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:47:59.746426",
+      "rsi_bounce_last_price": 575.7999877929688
     },
     "DELTACORP": {
       "mcap_cr": 2013.0,
@@ -34387,7 +34417,12 @@
       "ag": 2.954263,
       "al": 4.734466,
       "last_close": 394.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:48:01.699973",
+      "rsi_bounce_last_price": 397.8999938964844
     },
     "FROG": {
       "mcap_cr": 433.0,
@@ -34992,7 +35027,12 @@
       "ag": 4.908204,
       "al": 6.069851,
       "last_close": 808.65,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:48:03.878091",
+      "rsi_bounce_last_price": 813.9500122070312
     },
     "WEL": {
       "mcap_cr": 1161.0,
@@ -37929,10 +37969,14 @@
       "BRIGHOTEL": {
         "price": 53.0,
         "at": "12:47"
+      },
+      "MEDPLUS": {
+        "price": 616.05,
+        "at": "13:18"
       }
     },
     "followup": false,
-    "last_check": "12:47"
+    "last_check": "13:18"
   },
   "gapup_try": {
     "date": "2027-01-01",
