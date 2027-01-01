@@ -34678,7 +34678,12 @@
       "ag": 1.805945,
       "al": 3.283135,
       "last_close": 395.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T09:18:36.748687",
+      "rsi_bounce_last_price": 401.3999938964844
     },
     "GUJAPOLLO": {
       "mcap_cr": 415.0,
@@ -34936,7 +34941,12 @@
       "ag": 4.225642,
       "al": 6.321232,
       "last_close": 1019.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T09:18:38.538772",
+      "rsi_bounce_last_price": 1023.7999877929688
     },
     "JAYAGROGN": {
       "mcap_cr": 715.0,
@@ -36534,7 +36544,9 @@
     "GMDCLTD": "2026-12-24",
     "ABLBL": "2026-12-24",
     "IRIS": "2026-12-29",
-    "WSI": "2026-12-31"
+    "WSI": "2026-12-31",
+    "BRIGHOTEL": "2027-01-01",
+    "MEDPLUS": "2027-01-01"
   },
   "early_universe": {
     "APTUS": {
@@ -36647,7 +36659,8 @@
     "KEC": "2026-12-10",
     "PNCINFRA": "2026-12-14",
     "MAPMYINDIA": "2026-12-28",
-    "DIGITIDE": "2026-12-29"
+    "DIGITIDE": "2026-12-29",
+    "FISCHER": "2027-01-01"
   },
   "tight_universe": {
     "360ONE": {
@@ -37716,15 +37729,17 @@
     "KRISHANA": "2026-12-29",
     "SONACOMS": "2026-12-30",
     "SANSERA": "2026-12-30",
-    "MBAPL": "2026-12-31"
+    "MBAPL": "2026-12-31",
+    "EICHERMOT": "2027-01-01",
+    "MEESHO": "2027-01-01"
   },
   "tight_scan": {
-    "date": "2026-12-31",
-    "at": "14:47",
-    "set_up": 118,
-    "priced": 102,
+    "date": "2027-01-01",
+    "at": "14:48",
+    "set_up": 113,
+    "priced": 96,
     "src": "yahoo",
-    "hits": 1
+    "hits": 2
   },
   "base_universe": {
     "KPITTECH": {
@@ -37970,31 +37985,32 @@
     "ATALREAL": "2026-12-23",
     "IRIS": "2026-12-29",
     "IGCL": "2026-12-29",
-    "NDRAUTO": "2026-12-29"
+    "NDRAUTO": "2026-12-29",
+    "EMUDHRA": "2027-01-01"
   },
   "base_scan": {
-    "date": "2026-12-31",
-    "at": "14:47",
-    "set_up": 8,
-    "priced": 4,
-    "src": "yahoo",
-    "hits": 0
-  },
-  "early_scan": {
-    "date": "2026-12-31",
-    "at": "14:47",
-    "set_up": 8,
-    "priced": 7,
-    "src": "yahoo",
-    "hits": 0
-  },
-  "rev_scan": {
-    "date": "2026-12-31",
-    "at": "14:47",
-    "set_up": 67,
-    "priced": 38,
+    "date": "2027-01-01",
+    "at": "14:48",
+    "set_up": 10,
+    "priced": 8,
     "src": "yahoo",
     "hits": 1
+  },
+  "early_scan": {
+    "date": "2027-01-01",
+    "at": "14:48",
+    "set_up": 7,
+    "priced": 7,
+    "src": "yahoo",
+    "hits": 1
+  },
+  "rev_scan": {
+    "date": "2027-01-01",
+    "at": "14:48",
+    "set_up": 70,
+    "priced": 44,
+    "src": "yahoo",
+    "hits": 2
   },
   "last_sector_report_date": "2027-01-01",
   "ipo_watch": {
@@ -38044,7 +38060,7 @@
         "at": "13:18"
       }
     },
-    "followup": false,
+    "followup": true,
     "last_check": "14:17"
   },
   "gapup_try": {
