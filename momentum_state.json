@@ -29869,7 +29869,12 @@
       "rsi_ema_200": 50.6775,
       "ag": 5.227081,
       "al": 5.844341,
-      "last_close": 558.0
+      "last_close": 558.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:47:22.403966",
+      "rsi_bounce_last_price": 562.4500122070312
     },
     "LLOYDSENGG": {
       "mcap_cr": 10841.769536166925,
@@ -34008,7 +34013,12 @@
       "ag": 1.916523,
       "al": 2.72296,
       "last_close": 391.9,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:47:26.512045",
+      "rsi_bounce_last_price": 396.75
     },
     "DODLA": {
       "mcap_cr": 6150.0,
@@ -37839,7 +37849,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:47"
+    "last_check": "11:17"
   },
   "gapup_try": {
     "date": "2027-01-01",
