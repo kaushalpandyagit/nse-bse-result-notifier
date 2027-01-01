@@ -1985,7 +1985,13 @@
     "price_change_pct": 2.48,
     "deliv_pct": 63.7,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2027-01-01T05:16:25.777756",
+    "em_high_breach_last_price": 177.0
   },
   "GROWWNET": {
     "trigger_date": "2026-12-31",

@@ -28957,7 +28957,12 @@
       "rsi_ema_200": 54.9239,
       "ag": 4.814843,
       "al": 4.612448,
-      "last_close": 457.85
+      "last_close": 457.85,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:17:46.121834",
+      "rsi_bounce_last_price": 463.6499938964844
     },
     "IGL": {
       "mcap_cr": 19622.4229382959,
@@ -30722,7 +30727,12 @@
       "rsi_ema_200": 47.6602,
       "ag": 0.963253,
       "al": 1.453995,
-      "last_close": 155.56
+      "last_close": 155.56,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:17:48.324130",
+      "rsi_bounce_last_price": 156.4499969482422
     },
     "PNBHOUSING": {
       "mcap_cr": 28806.297486406493,
@@ -32065,7 +32075,12 @@
       "rsi_ema_200": 47.4968,
       "ag": 0.890363,
       "al": 1.541973,
-      "last_close": 111.96
+      "last_close": 111.96,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:17:50.211954",
+      "rsi_bounce_last_price": 113.0
     },
     "TARIL": {
       "mcap_cr": 7876.351300953314,
@@ -33010,7 +33025,12 @@
       "ag": 3.51255,
       "al": 6.19353,
       "last_close": 457.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:17:51.868212",
+      "rsi_bounce_last_price": 470.8500061035156
     },
     "ABINFRA": {
       "mcap_cr": 696.0,
@@ -33108,7 +33128,12 @@
       "ag": 0.26065,
       "al": 0.298222,
       "last_close": 25.81,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:17:53.102791",
+      "rsi_bounce_last_price": 26.510000228881836
     },
     "AHLWEST": {
       "mcap_cr": 641.0,
@@ -34015,7 +34040,12 @@
       "ag": 1.195412,
       "al": 1.459578,
       "last_close": 285.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:17:55.294876",
+      "rsi_bounce_last_price": 289.0
     },
     "DWARKESH": {
       "mcap_cr": 773.0,
@@ -37799,7 +37829,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:32"
+    "last_check": "10:47"
   },
   "gapup_try": {
     "date": "2027-01-01",
