@@ -31715,7 +31715,12 @@
       "rsi_ema_200": 58.8086,
       "ag": 7.4226,
       "al": 10.685536,
-      "last_close": 925.45
+      "last_close": 925.45,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T09:31:53.181437",
+      "rsi_bounce_last_price": 930.2999877929688
     },
     "SIGNATURE": {
       "mcap_cr": 11343.514104644128,
@@ -33312,7 +33317,12 @@
       "ag": 3.940292,
       "al": 5.934138,
       "last_close": 760.95,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T09:31:55.000507",
+      "rsi_bounce_last_price": 772.9000244140625
     },
     "ALICON": {
       "mcap_cr": 1767.0,
@@ -34326,7 +34336,12 @@
       "ag": 15.438848,
       "al": 27.151974,
       "last_close": 4961.5,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T09:31:57.370431",
+      "rsi_bounce_last_price": 4965.7001953125
     },
     "ESAFSFB": {
       "mcap_cr": 2112.0,
