@@ -27393,7 +27393,12 @@
       "rsi_ema_200": 52.9602,
       "ag": 1.810389,
       "al": 2.442786,
-      "last_close": 371.65
+      "last_close": 371.65,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:47:25.327804",
+      "rsi_bounce_last_price": 373.0
     },
     "CELLO": {
       "mcap_cr": 7757.389175150274,
@@ -31126,7 +31131,12 @@
       "rsi_ema_200": 51.8936,
       "ag": 0.686323,
       "al": 1.005743,
-      "last_close": 86.86
+      "last_close": 86.86,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:47:27.522035",
+      "rsi_bounce_last_price": 89.2300033569336
     },
     "RCF": {
       "mcap_cr": 5135.112935817108,
@@ -32440,7 +32450,12 @@
       "rsi_ema_200": 52.2035,
       "ag": 5.744513,
       "al": 6.654727,
-      "last_close": 757.3
+      "last_close": 757.3,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:47:29.268701",
+      "rsi_bounce_last_price": 760.4500122070312
     },
     "TITAGARH": {
       "mcap_cr": 9798.189826443311,
@@ -38020,7 +38035,7 @@
       }
     },
     "followup": false,
-    "last_check": "14:02"
+    "last_check": "14:17"
   },
   "gapup_try": {
     "date": "2027-01-01",

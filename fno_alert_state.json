@@ -4639,7 +4639,13 @@
     "trigger_date": "2026-12-31",
     "ref_high": 127.0,
     "ref_low": 122.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2027-01-01T08:46:29.116235",
+    "fno_high_breach_last_price": 132.82000732421875
   },
   "VHL": {
     "trigger_date": "2026-12-31",
