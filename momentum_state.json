@@ -26728,7 +26728,12 @@
       "rsi_ema_200": 55.788,
       "ag": 7.145803,
       "al": 7.619656,
-      "last_close": 1150.0
+      "last_close": 1150.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:47:23.820211",
+      "rsi_bounce_last_price": 1172.0999755859375
     },
     "ASHAPURMIN": {
       "mcap_cr": 3828.6858912309935,
@@ -29528,7 +29533,12 @@
       "rsi_ema_200": 51.4341,
       "ag": 2.689693,
       "al": 4.498087,
-      "last_close": 304.0
+      "last_close": 304.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:47:26.245915",
+      "rsi_bounce_last_price": 304.3500061035156
     },
     "KAYNES": {
       "mcap_cr": 15560.66254491482,
@@ -31251,7 +31261,12 @@
       "rsi_ema_200": 41.4368,
       "ag": 0.793553,
       "al": 1.600829,
-      "last_close": 173.9
+      "last_close": 173.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:47:28.215554",
+      "rsi_bounce_last_price": 174.4499969482422
     },
     "SAFARI": {
       "mcap_cr": 7830.439937534912,
@@ -34529,7 +34544,12 @@
       "ag": 14.815145,
       "al": 21.584979,
       "last_close": 2095.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:47:33.453266",
+      "rsi_bounce_last_price": 2128.800048828125
     },
     "HIKAL": {
       "mcap_cr": 2710.0,
@@ -37753,9 +37773,14 @@
   "market_up": null,
   "rev_intraday": {
     "date": "2027-01-01",
-    "sent": {},
+    "sent": {
+      "SUMICHEM": {
+        "price": 347.65,
+        "at": "10:17"
+      }
+    },
     "followup": false,
-    "last_check": ""
+    "last_check": "10:17"
   },
   "gapup_try": {
     "date": "2027-01-01",
