@@ -33985,7 +33985,12 @@
       "ag": 2.574809,
       "al": 5.127495,
       "last_close": 444.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T06:02:54.354398",
+      "rsi_bounce_last_price": 460.0
     },
     "DIFFNKG": {
       "mcap_cr": 1788.0,
@@ -37849,7 +37854,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:17"
+    "last_check": "11:32"
   },
   "gapup_try": {
     "date": "2027-01-01",
