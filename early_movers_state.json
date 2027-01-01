@@ -79,16 +79,6 @@
     "em_low_breach_last_alert": "2026-12-16T04:17:56.787373",
     "em_low_breach_last_price": 0.4099999964237213
   },
-  "ODIGMA": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 19.25,
-    "ref_low": 17.7,
-    "ref_close": 18.83,
-    "price_change_pct": 2.45,
-    "deliv_pct": 89.1,
-    "direction": "up",
-    "status": "Expired"
-  },
   "KRITINUT": {
     "trigger_date": "2026-12-17",
     "ref_high": 68.96,
@@ -121,149 +111,15 @@
     "em_high_breach_last_alert": "2026-12-22T05:01:43.161210",
     "em_high_breach_last_price": 171.0399932861328
   },
-  "DOLPHIN": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 604.0,
-    "ref_low": 571.1,
-    "ref_close": 573.75,
-    "price_change_pct": -2.5,
-    "deliv_pct": 66.2,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-14",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-14T04:02:36.793326",
-    "em_low_breach_last_price": 569.0499877929688
-  },
-  "AUSOMENT": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 137.43,
-    "ref_low": 131.6,
-    "ref_close": 136.9,
-    "price_change_pct": 2.49,
-    "deliv_pct": 97.7,
-    "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-16",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-16T09:16:15.970958",
-    "em_low_breach_last_price": 131.5500030517578
-  },
-  "FABTECH": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 140.2,
-    "ref_low": 135.42,
-    "ref_close": 135.94,
-    "price_change_pct": -2.48,
-    "deliv_pct": 88.6,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-14",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-14T04:16:22.271078",
-    "em_low_breach_last_price": 135.41000366210938
-  },
-  "CONTROLPR": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 625.0,
-    "ref_low": 602.65,
-    "ref_close": 621.7,
-    "price_change_pct": 2.48,
-    "deliv_pct": 71.2,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-12-14",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-12-14T03:46:36.365170",
-    "em_high_breach_last_price": 626.0
-  },
-  "TEXINFRA": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 123.02,
-    "ref_low": 118.5,
-    "ref_close": 120.13,
-    "price_change_pct": -2.48,
-    "deliv_pct": 70.9,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-14",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-14T09:46:13.505696",
-    "em_low_breach_last_price": 118.27999877929688
-  },
-  "KAMDHENU": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 38.9,
-    "ref_low": 37.2,
-    "ref_close": 38.56,
-    "price_change_pct": 2.47,
-    "deliv_pct": 61.3,
-    "direction": "up",
-    "status": "Breached High",
-    "session_date": "2026-12-14",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_high_breach_last_alert": "2026-12-14T03:46:38.171517",
-    "em_high_breach_last_price": 39.02000045776367
-  },
-  "RKSWAMY": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 74.97,
-    "ref_low": 70.0,
-    "ref_close": 71.86,
-    "price_change_pct": -2.46,
-    "deliv_pct": 79.7,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-15",
-    "alert_slots": [
-      "H2"
-    ],
-    "em_low_breach_last_alert": "2026-12-15T07:30:15.258169",
-    "em_low_breach_last_price": 69.43000030517578
-  },
   "CHEMFAB": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 325.0,
-    "ref_low": 318.8,
-    "ref_close": 321.4,
+    "trigger_date": "2027-01-01",
+    "ref_high": 269.7,
+    "ref_low": 254.35,
+    "ref_close": 267.8,
     "price_change_pct": 2.45,
-    "deliv_pct": 88.1,
+    "deliv_pct": 86.3,
     "direction": "up",
-    "status": "Breached Low",
-    "session_date": "2026-12-14",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-14T05:01:30.742521",
-    "em_low_breach_last_price": 312.3999938964844
-  },
-  "ITBETA": {
-    "trigger_date": "2026-12-11",
-    "ref_high": 363.62,
-    "ref_low": 354.88,
-    "ref_close": 355.7,
-    "price_change_pct": -2.43,
-    "deliv_pct": 75.6,
-    "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-16",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-16T04:05:08.812355",
-    "em_low_breach_last_price": 350.2699890136719
+    "status": "Active"
   },
   "SURAJLTD": {
     "trigger_date": "2026-12-14",
@@ -1320,20 +1176,14 @@
     "em_high_breach_last_price": 3.440000057220459
   },
   "ANMOL": {
-    "trigger_date": "2026-12-23",
-    "ref_high": 10.89,
-    "ref_low": 10.3,
-    "ref_close": 10.41,
-    "price_change_pct": -2.44,
-    "deliv_pct": 62.0,
+    "trigger_date": "2027-01-01",
+    "ref_high": 12.35,
+    "ref_low": 11.63,
+    "ref_close": 11.75,
+    "price_change_pct": -2.49,
+    "deliv_pct": 65.6,
     "direction": "down",
-    "status": "Breached Low",
-    "session_date": "2026-12-24",
-    "alert_slots": [
-      "H1"
-    ],
-    "em_low_breach_last_alert": "2026-12-24T04:46:21.766126",
-    "em_low_breach_last_price": 10.229999542236328
+    "status": "Active"
   },
   "VHL": {
     "trigger_date": "2026-12-23",
@@ -2086,6 +1936,86 @@
     "ref_close": 227.83,
     "price_change_pct": 2.45,
     "deliv_pct": 76.3,
+    "direction": "up",
+    "status": "Active"
+  },
+  "TPHQ": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 0.43,
+    "ref_low": 0.4,
+    "ref_close": 0.41,
+    "price_change_pct": 2.5,
+    "deliv_pct": 83.2,
+    "direction": "up",
+    "status": "Active"
+  },
+  "DEEP": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 34.62,
+    "ref_low": 32.5,
+    "ref_close": 33.3,
+    "price_change_pct": -2.49,
+    "deliv_pct": 78.9,
+    "direction": "down",
+    "status": "Active"
+  },
+  "TRANSCOR": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 23.49,
+    "ref_low": 22.0,
+    "ref_close": 22.35,
+    "price_change_pct": -2.49,
+    "deliv_pct": 71.2,
+    "direction": "down",
+    "status": "Active"
+  },
+  "DBCORP": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 138.72,
+    "ref_low": 133.0,
+    "ref_close": 138.06,
+    "price_change_pct": 2.49,
+    "deliv_pct": 65.6,
+    "direction": "up",
+    "status": "Active"
+  },
+  "SHREYANIND": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 101.0,
+    "ref_low": 97.11,
+    "ref_close": 100.75,
+    "price_change_pct": 2.47,
+    "deliv_pct": 94.6,
+    "direction": "up",
+    "status": "Active"
+  },
+  "ABMKNO": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 149.5,
+    "ref_low": 145.01,
+    "ref_close": 145.32,
+    "price_change_pct": -2.46,
+    "deliv_pct": 95.9,
+    "direction": "down",
+    "status": "Active"
+  },
+  "EUROBOND": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 128.8,
+    "ref_low": 126.0,
+    "ref_close": 126.72,
+    "price_change_pct": -2.46,
+    "deliv_pct": 81.0,
+    "direction": "down",
+    "status": "Active"
+  },
+  "CPEDU": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 175.01,
+    "ref_low": 170.0,
+    "ref_close": 172.1,
+    "price_change_pct": 2.44,
+    "deliv_pct": 100.0,
     "direction": "up",
     "status": "Active"
   }

@@ -1,95 +1,5 @@
 {
  "days": {
-  "2026-12-23": [
-   {
-    "at": "19:31",
-    "text": "📈 <b>F&O + Delivery Analysis — 23 Dec 2026</b>"
-   },
-   {
-    "at": "19:31",
-    "text": "💎 <b>Smart Money / Ace Investor Deals</b>\n<i>Bulk & Block deals flagged today</i>\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=RPEL\">RPEL</a></b> <a href=\"https://www.screener.in/company/RPEL/\">S</a> 🟢C A+38 <b>Q2</b> S▲▲ NP▲▲ E▲▲: ABU DHABI INVESTMENT AUTHORITY - WAY (233,827 shrs @ ₹1720.00) — <b>₹40.22 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=SVATANTRA\">SVATANTRA</a></b> <a href=\"https://www.screener.in/company/SVATANTRA/\">S</a>: AUTHUM INVESTMENT & INFRASTRUCTURE LIMITED (5,150,000 shrs @ ₹112.44) — <b>₹57.91 Cr</b> [Bulk]\n  🔴 SELL <b><a href=\"http://127.0.0.1:8000/?chart=SILLVERTON\">SILLVERTON</a></b> <a href=\"https://www.screener.in/company/SILLVERTON/\">S</a>: GOLDMAN SACHS BANK EUROPE SE (1,443,669 shrs @ ₹71.70) — <b>₹10.35 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=RPEL\">RPEL</a></b> <a href=\"https://www.screener.in/company/RPEL/\">S</a> 🟢C A+38 <b>Q2</b> S▲▲ NP▲▲ E▲▲: ABU DHABI INVESTMENT AUTHORITY - WAY (233,827 shrs @ ₹1720.00) — <b>₹40.22 Cr</b> [Block]"
-   },
-   {
-    "at": "19:31",
-    "text": "🌱 <b>High Delivery % — Early Movers</b> (>60% delivery, 2.0-2.5% move)\n<i>Kept tight to moves still early — beyond 2.5% the move is largely played out and risk/reward for a fresh entry is no longer favorable</i>\n  SEIL: price -2.5%, Delivery +80.5% (high delivery selling pressure)\n  ARVINDFASN: price -2.5%, Delivery +63.6% (high delivery selling pressure)\n  GVPTECH: price -2.5%, Delivery +88.7% (high delivery selling pressure)\n  ELANTAS: price +2.5%, Delivery +62.9% (high delivery buying interest)\n  MIDBANKADD: price +2.5%, Delivery +62.1% (high delivery buying interest)\n  NOIDATOLL: price +2.4%, Delivery +66.0% (high delivery buying interest)\n  ANMOL: price -2.4%, Delivery +62.0% (high delivery selling pressure)\n  VHL: price +2.4%, Delivery +81.5% (high delivery buying interest)\n  REGAAL: price -2.4%, Delivery +60.1% (high delivery selling pressure)\n  SETCO: price +2.4%, Delivery +75.0% (high delivery buying interest)"
-   },
-   {
-    "at": "19:31",
-    "text": "🔍 <b>Unusual Volume, Minimal Price Move</b> (≥2.5x avg volume, ≤1.5% move, bulk/block deals + ETFs excluded)\n<i>High volume without a price move can signal quiet accumulation or distribution before the move shows up in price</i>\n  VISHAL: 8.3x avg volume\n  ADDIND: 8.2x avg volume\n  TEXINFRA: 8.0x avg volume\n  PARIN: 6.2x avg volume\n  SCANSTL: 5.0x avg volume\n  KLBRENG-B: 4.9x avg volume\n  M&MFIN: 4.6x avg volume\n  IIRM: 4.4x avg volume\n  MICEL: 4.2x avg volume\n  NSIL: 3.6x avg volume"
-   },
-   {
-    "at": "19:31",
-    "text": "🟢 <b>Long Buildup</b>\n<i>Price + OI both rising — commonly read as fresh long positioning (bullish)</i>\n  KARURVYSYA: price +0.1%, OI +7.9%\n  TITAN: price +0.9%, OI +6.4%\n  SHRIRAMFIN: price +0.8%, OI +5.7%\n  ANANDRATHI: price +0.6%, OI +5.1%"
-   },
-   {
-    "at": "19:31",
-    "text": "🔴 <b>Short Buildup</b>\n<i>Price falling + OI rising — commonly read as fresh short positioning (bearish)</i>\n  BOSCHLTD: price -94.7%, OI +2050.2%\n  INDIGO: price -0.9%, OI +14.4%\n  NYKAA: price -1.2%, OI +8.2%\n  POWERINDIA: price -0.6%, OI +8.1%\n  SHREECEM: price -0.1%, OI +8.1%\n  BAJAJ-AUTO: price -0.1%, OI +6.8%"
-   },
-   {
-    "at": "19:31",
-    "text": "🟡 <b>Short Covering</b>\n<i>Price rising + OI falling — shorts being closed out (bullish reversal)</i>\n  KAYNES: price +3.6%, OI -12.4%\n  WAAREEENER: price +0.7%, OI -10.2%\n  RVNL: price +1.5%, OI -9.8%\n  IRFC: price +0.8%, OI -9.7%\n  MAHABANK: price +5.6%, OI -8.6%\n  INOXWIND: price +1.8%, OI -8.5%\n  PIIND: price +1.6%, OI -7.2%\n  SYRMA: price +0.7%, OI -7.2%\n  360ONE: price +2.0%, OI -6.6%\n  NAVINFLUOR: price +1.0%, OI -6.3%"
-   },
-   {
-    "at": "19:31",
-    "text": "🟠 <b>Long Unwinding</b>\n<i>Price falling + OI falling — longs being closed out (bearish reversal)</i>\n  COCHINSHIP: price -0.2%, OI -11.8%\n  COFORGE: price -0.4%, OI -10.1%\n  MAZDOCK: price -0.6%, OI -10.0%\n  HAVELLS: price -1.2%, OI -7.3%\n  LTF: price -1.9%, OI -6.0%\n  BDL: price -0.9%, OI -5.8%\n  LODHA: price -0.3%, OI -5.7%"
-   },
-   {
-    "at": "19:31",
-    "text": "🏦 <b>Margin & Position Flow Trends (₹ Cr)</b>\n<i>Total value of positions added vs paid down/closed</i>\n\n<b>Today's Flow (23 Dec):</b>\n🟢 <b>Added:</b> ₹7,962.8 Cr (113 stocks borrowed into)\n🔴 <b>Paid Down:</b> ₹4,136.9 Cr (105 stocks paid down)\n📊 <b>Net Daily:</b> ₹3,825.9 Cr\n\n<b>Month-to-Date (December, 17 trading days):</b>\n🟢 <b>MTD Added:</b> ₹91,621.4 Cr\n🔴 <b>MTD Closed:</b> ₹39,988.2 Cr\n📊 <b>Total Owed (Net MTD):</b> ₹51,633.2 Cr\n\n📝 <i>In December alone, ₹39,988 crore worth of positions have been closed so far, compared with ₹91,621 crore added. On a daily basis, today saw a net addition of ₹3,826 crore.</i>"
-   },
-   {
-    "at": "19:31",
-    "text": "📊 <b>Put-Call Ratio</b>\nOverall Market PCR: 0.55\n<i>PCR &gt;1 = heavier downside hedging; PCR &lt;1 = heavier upside bets.</i>\nHighest PCR:\n  SAIL: PCR 1.24\n  EICHERMOT: PCR 1.08\n  SONACOMS: PCR 1.06\n  UNITDSPR: PCR 0.93\n  ZYDUSLIFE: PCR 0.93\nLowest PCR:\n  RADICO: PCR 0.39\n  ADANIPOWER: PCR 0.38\n  SUZLON: PCR 0.36\n  NTPC: PCR 0.34\n  PAGEIND: PCR 0.3"
-   },
-   {
-    "at": "19:31",
-    "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 23 Dec vs 22 Dec</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -126,713 (<i>Net Short</i>) | +2,163 (<i>Mild short-covering</i>)\n • <b>Index Calls:</b> -137,680 (<i>Net Short</i>) | +49,600 (<i>Heavy short-covering</i>)\n • <b>Index Puts:</b> 395,373 (<i>Heavily Long</i>) | -14,783 (<i>Mild profit booking / unwind</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 119,389 (<i>Net Long</i>) | -974 (<i>Mild profit booking / unwind</i>)\n • <b>Index Calls:</b> 131,333 (<i>Net Long</i>) | -49,970 (<i>Heavy profit booking / unwind</i>)\n • <b>Index Puts:</b> -443,359 (<i>Heavily Short</i>) | +15,238 (<i>Moderate short-covering</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money Futures flat</b>: Core positional futures stance unchanged.\n• <b>Call Shorts Reduced / Closed</b>: Overhead resistance loosened (often contract expiry effect).\n• <b>Smart Money BOOKED Put Profits</b>: Downside hedges trimmed.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nNo clear bias ⚖️ (signals disagree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>25.6% long</b>, +2.2 pp vs prev day — mildly short\n • FII futures flow today: -1,916 contracts (little change)\n • Nifty 5-session trend: -0.55%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n<i>Underlying: 25,526.0 | Expiry: 29-Dec-2026</i>\n• <b>Immediate Ceiling (Fresh CE Wall):</b> 25,500\n• <b>Macro Resistance (Max CE OI):</b> 26,000\n• <b>Immediate Floor (Fresh PE Wall):</b> 25,400\n• <b>Macro Support (Max PE OI):</b> 25,500\n• <b>PCR (OI):</b> 0.83 (<i>bearish call writing</i>)\n• <b>Max Pain (29-Dec-2026):</b> 25,500 (<i>spot +0.1% away — expiry-day magnet</i>)\n\n📌 <b>Strategic Takeaway:</b>\nSmart Money is aggressively defending the <b>25,500</b> ceiling and buying puts to target a breakdown below <b>25,400</b>. Bounces near 25,500 are high-probability shorting zones.\n"
-   },
-   {
-    "at": "19:55",
-    "text": "📈 <b>F&O + Delivery Analysis — 23 Dec 2026</b>"
-   },
-   {
-    "at": "19:55",
-    "text": "💎 <b>Smart Money / Ace Investor Deals</b>\n<i>Bulk & Block deals flagged today</i>\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=RPEL\">RPEL</a></b> <a href=\"https://www.screener.in/company/RPEL/\">S</a> 🟢C A+38 <b>Q2</b> S▲▲ NP▲▲ E▲▲: ABU DHABI INVESTMENT AUTHORITY - WAY (233,827 shrs @ ₹1720.00) — <b>₹40.22 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=SVATANTRA\">SVATANTRA</a></b> <a href=\"https://www.screener.in/company/SVATANTRA/\">S</a>: AUTHUM INVESTMENT & INFRASTRUCTURE LIMITED (5,150,000 shrs @ ₹112.44) — <b>₹57.91 Cr</b> [Bulk]\n  🔴 SELL <b><a href=\"http://127.0.0.1:8000/?chart=SILLVERTON\">SILLVERTON</a></b> <a href=\"https://www.screener.in/company/SILLVERTON/\">S</a>: GOLDMAN SACHS BANK EUROPE SE (1,443,669 shrs @ ₹71.70) — <b>₹10.35 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=RPEL\">RPEL</a></b> <a href=\"https://www.screener.in/company/RPEL/\">S</a> 🟢C A+38 <b>Q2</b> S▲▲ NP▲▲ E▲▲: ABU DHABI INVESTMENT AUTHORITY - WAY (233,827 shrs @ ₹1720.00) — <b>₹40.22 Cr</b> [Block]"
-   },
-   {
-    "at": "19:55",
-    "text": "🌱 <b>High Delivery % — Early Movers</b> (>60% delivery, 2.0-2.5% move)\n<i>Kept tight to moves still early — beyond 2.5% the move is largely played out and risk/reward for a fresh entry is no longer favorable</i>\n  SEIL: price -2.5%, Delivery +80.5% (high delivery selling pressure)\n  ARVINDFASN: price -2.5%, Delivery +63.6% (high delivery selling pressure)\n  GVPTECH: price -2.5%, Delivery +88.7% (high delivery selling pressure)\n  ELANTAS: price +2.5%, Delivery +62.9% (high delivery buying interest)\n  MIDBANKADD: price +2.5%, Delivery +62.1% (high delivery buying interest)\n  NOIDATOLL: price +2.4%, Delivery +66.0% (high delivery buying interest)\n  ANMOL: price -2.4%, Delivery +62.0% (high delivery selling pressure)\n  VHL: price +2.4%, Delivery +81.5% (high delivery buying interest)\n  REGAAL: price -2.4%, Delivery +60.1% (high delivery selling pressure)\n  SETCO: price +2.4%, Delivery +75.0% (high delivery buying interest)"
-   },
-   {
-    "at": "19:55",
-    "text": "🔍 <b>Unusual Volume, Minimal Price Move</b> (≥2.5x avg volume, ≤1.5% move, bulk/block deals + ETFs excluded)\n<i>High volume without a price move can signal quiet accumulation or distribution before the move shows up in price</i>\n  ADDIND: 8.3x avg volume\n  VISHAL: 8.1x avg volume\n  TEXINFRA: 8.0x avg volume\n  PARIN: 6.1x avg volume\n  M&MFIN: 5.1x avg volume\n  KLBRENG-B: 4.9x avg volume\n  SCANSTL: 4.8x avg volume\n  IIRM: 4.5x avg volume\n  MICEL: 4.0x avg volume\n  ICICILIFE: 3.5x avg volume"
-   },
-   {
-    "at": "19:55",
-    "text": "🟢 <b>Long Buildup</b>\n<i>Price + OI both rising — commonly read as fresh long positioning (bullish)</i>\n  KARURVYSYA: price +0.1%, OI +7.9%\n  TITAN: price +0.9%, OI +6.4%\n  SHRIRAMFIN: price +0.8%, OI +5.7%\n  ANANDRATHI: price +0.6%, OI +5.1%"
-   },
-   {
-    "at": "19:55",
-    "text": "🔴 <b>Short Buildup</b>\n<i>Price falling + OI rising — commonly read as fresh short positioning (bearish)</i>\n  BOSCHLTD: price -94.7%, OI +2050.2%\n  INDIGO: price -0.9%, OI +14.4%\n  NYKAA: price -1.2%, OI +8.2%\n  POWERINDIA: price -0.6%, OI +8.1%\n  SHREECEM: price -0.1%, OI +8.1%\n  BAJAJ-AUTO: price -0.1%, OI +6.8%"
-   },
-   {
-    "at": "19:55",
-    "text": "🟡 <b>Short Covering</b>\n<i>Price rising + OI falling — shorts being closed out (bullish reversal)</i>\n  KAYNES: price +3.6%, OI -12.4%\n  WAAREEENER: price +0.7%, OI -10.2%\n  RVNL: price +1.5%, OI -9.8%\n  IRFC: price +0.8%, OI -9.7%\n  MAHABANK: price +5.6%, OI -8.6%\n  INOXWIND: price +1.8%, OI -8.5%\n  PIIND: price +1.6%, OI -7.2%\n  SYRMA: price +0.7%, OI -7.2%\n  360ONE: price +2.0%, OI -6.6%\n  NAVINFLUOR: price +1.0%, OI -6.3%"
-   },
-   {
-    "at": "19:56",
-    "text": "🟠 <b>Long Unwinding</b>\n<i>Price falling + OI falling — longs being closed out (bearish reversal)</i>\n  COCHINSHIP: price -0.2%, OI -11.8%\n  COFORGE: price -0.4%, OI -10.1%\n  MAZDOCK: price -0.6%, OI -10.0%\n  HAVELLS: price -1.2%, OI -7.3%\n  LTF: price -1.9%, OI -6.0%\n  BDL: price -0.9%, OI -5.8%\n  LODHA: price -0.3%, OI -5.7%"
-   },
-   {
-    "at": "19:56",
-    "text": "🏦 <b>Margin & Position Flow Trends (₹ Cr)</b>\n<i>Total value of positions added vs paid down/closed</i>\n\n<b>Today's Flow (23 Dec):</b>\n🟢 <b>Added:</b> ₹7,962.8 Cr (113 stocks borrowed into)\n🔴 <b>Paid Down:</b> ₹4,136.9 Cr (105 stocks paid down)\n📊 <b>Net Daily:</b> ₹3,825.9 Cr\n\n<b>Month-to-Date (December, 17 trading days):</b>\n🟢 <b>MTD Added:</b> ₹91,621.4 Cr\n🔴 <b>MTD Closed:</b> ₹39,988.2 Cr\n📊 <b>Total Owed (Net MTD):</b> ₹51,633.2 Cr\n\n📝 <i>In December alone, ₹39,988 crore worth of positions have been closed so far, compared with ₹91,621 crore added. On a daily basis, today saw a net addition of ₹3,826 crore.</i>"
-   },
-   {
-    "at": "19:56",
-    "text": "📊 <b>Put-Call Ratio</b>\nOverall Market PCR: 0.55\n<i>PCR &gt;1 = heavier downside hedging; PCR &lt;1 = heavier upside bets.</i>\nHighest PCR:\n  SAIL: PCR 1.24\n  EICHERMOT: PCR 1.08\n  SONACOMS: PCR 1.06\n  UNITDSPR: PCR 0.93\n  ZYDUSLIFE: PCR 0.93\nLowest PCR:\n  RADICO: PCR 0.39\n  ADANIPOWER: PCR 0.38\n  SUZLON: PCR 0.36\n  NTPC: PCR 0.34\n  PAGEIND: PCR 0.3"
-   },
-   {
-    "at": "19:56",
-    "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 23 Dec vs 22 Dec</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -126,713 (<i>Net Short</i>) | +2,163 (<i>Mild short-covering</i>)\n • <b>Index Calls:</b> -137,680 (<i>Net Short</i>) | +49,600 (<i>Heavy short-covering</i>)\n • <b>Index Puts:</b> 395,373 (<i>Heavily Long</i>) | -14,783 (<i>Mild profit booking / unwind</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 119,389 (<i>Net Long</i>) | -974 (<i>Mild profit booking / unwind</i>)\n • <b>Index Calls:</b> 131,333 (<i>Net Long</i>) | -49,970 (<i>Heavy profit booking / unwind</i>)\n • <b>Index Puts:</b> -443,359 (<i>Heavily Short</i>) | +15,238 (<i>Moderate short-covering</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money Futures flat</b>: Core positional futures stance unchanged.\n• <b>Call Shorts Reduced / Closed</b>: Overhead resistance loosened (often contract expiry effect).\n• <b>Smart Money BOOKED Put Profits</b>: Downside hedges trimmed.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nNo clear bias ⚖️ (signals disagree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>25.6% long</b>, +2.2 pp vs prev day — mildly short\n • FII futures flow today: -1,916 contracts (little change)\n • Nifty 5-session trend: -0.55%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n<i>Underlying: 25,526.0 | Expiry: 29-Dec-2026</i>\n• <b>Immediate Ceiling (Fresh CE Wall):</b> 25,500\n• <b>Macro Resistance (Max CE OI):</b> 26,000\n• <b>Immediate Floor (Fresh PE Wall):</b> 25,400\n• <b>Macro Support (Max PE OI):</b> 25,500\n• <b>PCR (OI):</b> 0.83 (<i>bearish call writing</i>)\n• <b>Max Pain (29-Dec-2026):</b> 25,500 (<i>spot +0.1% away — expiry-day magnet</i>)\n\n📌 <b>Strategic Takeaway:</b>\nSmart Money is aggressively defending the <b>25,500</b> ceiling and buying puts to target a breakdown below <b>25,400</b>. Bounces near 25,500 are high-probability shorting zones.\n"
-   }
-  ],
   "2026-12-24": [
    {
     "at": "19:30",
@@ -473,7 +383,33 @@
     "at": "19:56",
     "text": "🧠 <b>SMART vs DUMB MONEY (Derivatives)</b>\n<i>Net Contract Positions (FII + PRO vs Retail) | 31 Dec vs 28 Dec</i>\n\n🏛️ <b>Smart Money (FII + PRO):</b>\n • <b>Index Futures:</b> -126,091 (<i>Net Short</i>) | +8,402 (<i>Mild short-covering</i>)\n • <b>Index Calls:</b> -104,384 (<i>Net Short</i>) | +7,900 (<i>Mild short-covering</i>)\n • <b>Index Puts:</b> 395,334 (<i>Heavily Long</i>) | +92,406 (<i>Heavy fresh longs</i>)\n\n🛍️ <b>Retail (CLIENT):</b>\n • <b>Index Futures:</b> 115,340 (<i>Net Long</i>) | -5,044 (<i>Mild profit booking / unwind</i>)\n • <b>Index Calls:</b> 97,567 (<i>Net Long</i>) | -9,696 (<i>Mild profit booking / unwind</i>)\n • <b>Index Puts:</b> -445,914 (<i>Heavily Short</i>) | -90,847 (<i>Heavy fresh shorts</i>)\n\n\n📊 <b>DAY-OVER-DAY SHIFT ANALYSIS:</b>\n• <b>Smart Money COVERED Short Futures</b>: Short-covering momentum detected.\n• <b>Smart Money added LONG Puts</b>: Accumulating downside payoff inventory.\n\n🔮 <b>NEXT TRADING DAY BIAS:</b>\nNo clear bias ⚖️ (signals disagree)\n<i>Low conviction: this read was right ~55% of days in a 111-session backtest.</i>\n • FII index futures: <b>21.2% long</b>, -2.5 pp vs prev day — net short\n • FII futures flow today: +16,514 contracts (fresh longs / short covering)\n • Nifty 5-session trend: -0.85%\n • <i>FII/Pro long puts are mostly hedges on cash holdings — not read as bearish bets.</i>\n\n🎯 <b>Live Option Chain Strike Mapping (NIFTY):</b>\n<i>Underlying: 25,309.9 | Expiry: 05-Jan-2027</i>\n• <b>Immediate Ceiling (Fresh CE Wall):</b> 26,000\n• <b>Macro Resistance (Max CE OI):</b> 26,500\n• <b>Immediate Floor (Fresh PE Wall):</b> 25,000\n• <b>Macro Support (Max PE OI):</b> 24,000\n• <b>PCR (OI):</b> 0.77 (<i>bearish call writing</i>)\n• <b>Max Pain (05-Jan-2027):</b> 25,250 (<i>spot +0.2% away — expiry-day magnet</i>)\n\n📌 <b>Strategic Takeaway:</b>\nSmart Money is aggressively defending the <b>26,000</b> ceiling and buying puts to target a breakdown below <b>25,000</b>. Bounces near 26,000 are high-probability shorting zones.\n"
    }
+  ],
+  "2027-01-01": [
+   {
+    "at": "19:30",
+    "text": "📈 <b>F&O + Delivery Analysis — 01 Jan 2027</b>"
+   },
+   {
+    "at": "19:30",
+    "text": "💎 <b>Smart Money / Ace Investor Deals</b>\n<i>Bulk & Block deals flagged today</i>\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=AONESTEELS\">AONESTEELS</a></b> <a href=\"https://www.screener.in/company/AONESTEELS/\">S</a> 🟢C A-4: HDFC MUTUAL FUND (1,000,000 shrs @ ₹322.45) — <b>₹32.24 Cr</b> [Bulk]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL SELECT OPPORTUNITIES FUND SERIES IV (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL ASSET MANAGEMENT COMPANY LIMITED (384,885 shrs @ ₹760.00) — <b>₹29.25 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL FOUNDERS FUND (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL FOUNDERS FUND SERIES I (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL FOUNDERS FUND SERIES III (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL FOUNDERS FUND SERIES IV (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL FOUNDERS FUND SERIES PLUS (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL FOUNDERS FUND SERIES V (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL FOUNDERS FUND SERIES VI (329,000 shrs @ ₹760.00) — <b>₹25.00 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL MUTUAL FUND (70,000 shrs @ ₹760.00) — <b>₹5.32 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL MUTUAL FUND (109,000 shrs @ ₹760.00) — <b>₹8.28 Cr</b> [Block]\n  🟢 BUY <b><a href=\"http://127.0.0.1:8000/?chart=BLUESTONE\">BLUESTONE</a></b> <a href=\"https://www.screener.in/company/BLUESTONE/\">S</a> 🟠W A-16: MOTILAL OSWAL MUTUAL FUND (150,000 shrs @ ₹760.00) — <b>₹11.40 Cr</b> [Block]"
+   },
+   {
+    "at": "19:30",
+    "text": "🌱 <b>High Delivery % — Early Movers</b> (>60% delivery, 2.0-2.5% move)\n<i>Kept tight to moves still early — beyond 2.5% the move is largely played out and risk/reward for a fresh entry is no longer favorable</i>\n  TPHQ: price +2.5%, Delivery +83.2% (high delivery buying interest)\n  ANMOL: price -2.5%, Delivery +65.6% (high delivery selling pressure)\n  DEEP: price -2.5%, Delivery +78.9% (high delivery selling pressure)\n  TRANSCOR: price -2.5%, Delivery +71.2% (high delivery selling pressure)\n  DBCORP: price +2.5%, Delivery +65.6% (high delivery buying interest)\n  SHREYANIND: price +2.5%, Delivery +94.6% (high delivery buying interest)\n  ABMKNO: price -2.5%, Delivery +95.9% (high delivery selling pressure)\n  EUROBOND: price -2.5%, Delivery +81.0% (high delivery selling pressure)\n  CHEMFAB: price +2.4%, Delivery +86.3% (high delivery buying interest)\n  CPEDU: price +2.4%, Delivery +100.0% (high delivery buying interest)"
+   },
+   {
+    "at": "19:30",
+    "text": "🔍 <b>Unusual Volume, Minimal Price Move</b> (≥2.5x avg volume, ≤1.5% move, bulk/block deals + ETFs excluded)\n<i>High volume without a price move can signal quiet accumulation or distribution before the move shows up in price</i>\n  BRIGHTOUTD: 17.0x avg volume\n  GUJTHEM: 11.8x avg volume\n  NCC: 7.1x avg volume\n  DYNPRO: 7.0x avg volume\n  ERIS: 5.1x avg volume\n  3PLAND: 5.0x avg volume\n  ASHIMASYN: 4.6x avg volume\n  JINDALPHOT: 4.5x avg volume\n  RSSOFTWARE: 3.8x avg volume\n  VSTTILLERS: 3.4x avg volume"
+   },
+   {
+    "at": "19:30",
+    "text": "📊 <b>F&O buildup/PCR unavailable</b>"
+   },
+   {
+    "at": "19:30",
+    "text": "🧠 <b>Smart Money Engine unavailable</b> (NSE Participant OI file not yet published)"
+   }
   ]
  },
- "updated": "2026-12-31 19:56"
+ "updated": "2027-01-01 19:30"
 }

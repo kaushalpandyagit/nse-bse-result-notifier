@@ -268,12 +268,10 @@
     "fno_low_breach_last_price": 242.13999938964844
   },
   "JINDALPHOT": {
-    "trigger_date": "2026-10-28",
-    "ref_high": 1127.3,
-    "ref_low": 1100.0,
-    "status": "Breached High",
-    "fno_high_breach_last_alert": "2026-10-29T03:51:14.127668",
-    "fno_high_breach_last_price": 1106.0
+    "trigger_date": "2027-01-01",
+    "ref_high": 1141.2,
+    "ref_low": 1120.0,
+    "status": "Active"
   },
   "PALASHSECU": {
     "trigger_date": "2026-12-03",
@@ -556,12 +554,10 @@
     "fno_low_breach_last_price": 730.7000122070312
   },
   "DYNPRO": {
-    "trigger_date": "2026-10-30",
-    "ref_high": 268.89,
-    "ref_low": 220.68,
-    "status": "Breached Low",
-    "fno_low_breach_last_alert": "2026-11-03T06:01:25.428537",
-    "fno_low_breach_last_price": 222.5
+    "trigger_date": "2027-01-01",
+    "ref_high": 193.8,
+    "ref_low": 155.31,
+    "status": "Active"
   },
   "SURYODAY": {
     "trigger_date": "2026-10-30",
@@ -2710,16 +2706,10 @@
     "status": "Expired"
   },
   "VSTTILLERS": {
-    "trigger_date": "2026-12-01",
-    "ref_high": 3449.9,
-    "ref_low": 3305.0,
-    "status": "Breached Low",
-    "session_date": "2026-12-10",
-    "alert_slots": [
-      "H2"
-    ],
-    "fno_low_breach_last_alert": "2026-12-10T07:46:10.418979",
-    "fno_low_breach_last_price": 3302.60009765625
+    "trigger_date": "2027-01-01",
+    "ref_high": 3271.9,
+    "ref_low": 3150.0,
+    "status": "Active"
   },
   "SAHLIBHFI": {
     "trigger_date": "2026-12-01",
@@ -4126,16 +4116,10 @@
     "fno_high_breach_last_price": 165.0
   },
   "3PLAND": {
-    "trigger_date": "2026-12-22",
-    "ref_high": 29.84,
-    "ref_low": 27.65,
-    "status": "Breached High",
-    "session_date": "2026-12-23",
-    "alert_slots": [
-      "H1"
-    ],
-    "fno_high_breach_last_alert": "2026-12-23T04:02:14.002433",
-    "fno_high_breach_last_price": 29.989999771118164
+    "trigger_date": "2027-01-01",
+    "ref_high": 28.85,
+    "ref_low": 26.05,
+    "status": "Active"
   },
   "BELRISE": {
     "trigger_date": "2026-12-22",
@@ -4675,6 +4659,42 @@
     "trigger_date": "2026-12-31",
     "ref_high": 161.96,
     "ref_low": 151.9,
+    "status": "Active"
+  },
+  "BRIGHTOUTD": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 360.0,
+    "ref_low": 331.2,
+    "status": "Active"
+  },
+  "GUJTHEM": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 328.5,
+    "ref_low": 308.1,
+    "status": "Active"
+  },
+  "NCC": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 110.46,
+    "ref_low": 104.56,
+    "status": "Active"
+  },
+  "ERIS": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 1324.5,
+    "ref_low": 1283.9,
+    "status": "Active"
+  },
+  "ASHIMASYN": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 11.48,
+    "ref_low": 10.39,
+    "status": "Active"
+  },
+  "RSSOFTWARE": {
+    "trigger_date": "2027-01-01",
+    "ref_high": 30.35,
+    "ref_low": 27.5,
     "status": "Active"
   }
 }
