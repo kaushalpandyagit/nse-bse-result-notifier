@@ -289,7 +289,13 @@
     "price_change_pct": -2.5,
     "deliv_pct": 81.6,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2027-01-01T03:46:09.637288",
+    "em_high_breach_last_price": 153.72999572753906
   },
   "INGERRAND": {
     "trigger_date": "2026-12-14",
@@ -1295,7 +1301,7 @@
     "price_change_pct": 2.45,
     "deliv_pct": 62.1,
     "direction": "up",
-    "status": "Active"
+    "status": "Expired"
   },
   "NOIDATOLL": {
     "trigger_date": "2026-12-23",
@@ -2019,7 +2025,13 @@
     "price_change_pct": 2.46,
     "deliv_pct": 95.8,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2027-01-01T03:46:12.245455",
+    "em_high_breach_last_price": 15.380000114440918
   },
   "MANUGRAPH": {
     "trigger_date": "2026-12-31",

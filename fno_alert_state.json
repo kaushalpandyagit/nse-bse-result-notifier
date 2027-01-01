@@ -2035,7 +2035,13 @@
     "trigger_date": "2026-12-31",
     "ref_high": 2349.0,
     "ref_low": 2318.6,
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_low_breach_last_alert": "2027-01-01T03:46:00.480159",
+    "fno_low_breach_last_price": 2275.0
   },
   "ABCIND": {
     "trigger_date": "2026-11-20",
