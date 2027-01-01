@@ -2989,7 +2989,13 @@
     "trigger_date": "2026-12-31",
     "ref_high": 17.5,
     "ref_low": 16.9,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "fno_high_breach_last_alert": "2027-01-01T06:16:10.620022",
+    "fno_high_breach_last_price": 17.549999237060547
   },
   "SECURKLOUD": {
     "trigger_date": "2026-12-04",

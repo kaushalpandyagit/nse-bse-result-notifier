@@ -28645,7 +28645,12 @@
       "rsi_ema_200": 52.6694,
       "ag": 52.585748,
       "al": 66.955905,
-      "last_close": 7018.0
+      "last_close": 7018.0,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T06:17:14.282454",
+      "rsi_bounce_last_price": 7116.0
     },
     "GSFC": {
       "mcap_cr": 5147.53244068634,
@@ -29965,7 +29970,12 @@
       "rsi_ema_200": 46.982,
       "ag": 0.939664,
       "al": 2.151392,
-      "last_close": 131.51
+      "last_close": 131.51,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T06:17:15.687591",
+      "rsi_bounce_last_price": 134.77000427246094
     },
     "M&MFIN": {
       "mcap_cr": 36456.791603984304,
@@ -33082,7 +33092,12 @@
       "ag": 0.548197,
       "al": 0.85733,
       "last_close": 111.98,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T06:17:17.991424",
+      "rsi_bounce_last_price": 113.08999633789062
     },
     "AEROENTER": {
       "mcap_cr": 1465.0,
@@ -33550,7 +33565,12 @@
       "ag": 0.669896,
       "al": 0.892987,
       "last_close": 89.11,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T06:17:19.653975",
+      "rsi_bounce_last_price": 91.0
     },
     "BEDMUTHA": {
       "mcap_cr": 331.0,
@@ -35011,7 +35031,12 @@
       "ag": 35.605515,
       "al": 42.829521,
       "last_close": 3490.8,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T06:17:22.366671",
+      "rsi_bounce_last_price": 3624.10009765625
     },
     "YUKEN": {
       "mcap_cr": 1368.0,
@@ -37854,7 +37879,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:32"
+    "last_check": "11:47"
   },
   "gapup_try": {
     "date": "2027-01-01",
