@@ -2047,7 +2047,13 @@
     "price_change_pct": 2.45,
     "deliv_pct": 80.3,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_high_breach_last_alert": "2027-01-01T06:30:04.671731",
+    "em_high_breach_last_price": 11.5
   },
   "KNAGRI": {
     "trigger_date": "2026-12-31",

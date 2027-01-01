@@ -375,9 +375,9 @@
     "alert_slots": []
   },
   "arb_RANEHOLDIN": {
-    "spread_last_alert": "2026-12-24T04:18:07.249380",
-    "spread_last_price": 3.071528184711426,
-    "session_date": "2026-12-24",
+    "spread_last_alert": "2027-01-01T06:31:45.127467",
+    "spread_last_price": 2.6787528978893924,
+    "session_date": "2027-01-01",
     "alert_slots": [
       "H1"
     ]
@@ -1512,6 +1512,15 @@
     "day_low": 4.489999771118164,
     "baseline_rsi": 92.19280402279605,
     "mcap_cr": 70.6747857212883,
+    "exchange": "NSE"
+  },
+  "SECMARK": {
+    "result_date": "2027-01-01T00:00:00",
+    "filed_at": "2027-01-01T11:40:37",
+    "day_high": 153.8000030517578,
+    "day_low": 146.0,
+    "baseline_rsi": 51.616603407509004,
+    "mcap_cr": 168.57784558498534,
     "exchange": "NSE"
   }
 }
