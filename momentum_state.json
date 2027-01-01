@@ -14956,10 +14956,14 @@
       "rs_rank": 99.4,
       "session_date": "2027-01-01",
       "alert_slots": [
-        "H1"
+        "H1",
+        "H2"
       ],
       "zanger_last_alert": "2027-01-01T05:01:58.195277",
-      "zanger_last_price": 208.97000122070312
+      "zanger_last_price": 208.97000122070312,
+      "vcp_breakout_last_alert": "2027-01-01T08:16:50.182264",
+      "vcp_breakout_last_price": 208.25,
+      "vcp_sent": true
     },
     "MEDPLUS": {
       "sma50": 610.6580017089843,
@@ -26490,7 +26494,12 @@
       "rsi_ema_200": 52.9751,
       "ag": 5.814528,
       "al": 5.477445,
-      "last_close": 499.4
+      "last_close": 499.4,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:17:25.417486",
+      "rsi_bounce_last_price": 502.1499938964844
     },
     "AETHER": {
       "mcap_cr": 27862.593445101928,
@@ -34207,7 +34216,12 @@
       "ag": 0.920438,
       "al": 1.44952,
       "last_close": 282.45,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:17:30.523304",
+      "rsi_bounce_last_price": 285.8999938964844
     },
     "EIMCOELECO": {
       "mcap_cr": 1679.0,
@@ -35155,7 +35169,12 @@
       "ag": 5.50959,
       "al": 7.38489,
       "last_close": 1000.6,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:17:32.841575",
+      "rsi_bounce_last_price": 1025.0
     },
     "ZIMLAB": {
       "mcap_cr": 903.0,
@@ -37996,7 +38015,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:18"
+    "last_check": "13:47"
   },
   "gapup_try": {
     "date": "2027-01-01",
