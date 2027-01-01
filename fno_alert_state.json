@@ -1807,7 +1807,13 @@
     "trigger_date": "2026-12-31",
     "ref_high": 54.81,
     "ref_low": 50.0,
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "fno_high_breach_last_alert": "2027-01-01T07:16:06.511992",
+    "fno_high_breach_last_price": 54.91999816894531
   },
   "SURYALA": {
     "trigger_date": "2026-11-18",

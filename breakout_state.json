@@ -244,10 +244,12 @@
     ]
   },
   "arb_WELINV": {
-    "spread_last_alert": "2026-12-31T09:48:30.467013",
-    "spread_last_price": 3.0864384345405327,
+    "spread_last_alert": "2027-01-01T07:17:40.285939",
+    "spread_last_price": 2.7666693793402777,
     "session_date": "2027-01-01",
-    "alert_slots": []
+    "alert_slots": [
+      "H2"
+    ]
   },
   "arb_PRADPME": {
     "spread_last_alert": "2027-01-01T06:03:02.322906",
@@ -1525,6 +1527,15 @@
     "day_low": 146.0,
     "baseline_rsi": 51.616603407509004,
     "mcap_cr": 168.57784558498534,
+    "exchange": "NSE"
+  },
+  "HEGAM": {
+    "result_date": "2027-01-01T00:00:00",
+    "filed_at": "2027-01-01T12:40:47",
+    "day_high": 332.0,
+    "day_low": 323.0,
+    "baseline_rsi": 49.11977543692227,
+    "mcap_cr": 10764.636286386718,
     "exchange": "NSE"
   }
 }

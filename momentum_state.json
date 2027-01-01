@@ -34334,7 +34334,12 @@
       "ag": 1.049224,
       "al": 1.345872,
       "last_close": 103.71,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:17:33.886443",
+      "rsi_bounce_last_price": 105.30000305175781
     },
     "FINEORG": {
       "mcap_cr": 22294.0,
@@ -37900,10 +37905,14 @@
       "IFBIND": {
         "price": 1175.0,
         "at": "12:32"
+      },
+      "BRIGHOTEL": {
+        "price": 53.0,
+        "at": "12:47"
       }
     },
     "followup": false,
-    "last_check": "12:32"
+    "last_check": "12:47"
   },
   "gapup_try": {
     "date": "2027-01-01",
