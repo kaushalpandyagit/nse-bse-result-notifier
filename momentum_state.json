@@ -14950,7 +14950,11 @@
       "rsi_al": 1.004455,
       "rs_rank": 99.4,
       "session_date": "2027-01-01",
-      "alert_slots": []
+      "alert_slots": [
+        "H1"
+      ],
+      "zanger_last_alert": "2027-01-01T05:01:58.195277",
+      "zanger_last_price": 208.97000122070312
     },
     "MEDPLUS": {
       "sma50": 610.6580017089843,
@@ -26255,7 +26259,12 @@
       "rsi_ema_200": 45.8115,
       "ag": 1.420665,
       "al": 3.041395,
-      "last_close": 389.9
+      "last_close": 389.9,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:02:27.052146",
+      "rsi_bounce_last_price": 401.20001220703125
     },
     "AARTIIND": {
       "mcap_cr": 15822.778740479516,
@@ -33828,7 +33837,12 @@
       "ag": 1.569756,
       "al": 1.448496,
       "last_close": 154.31,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:02:32.216219",
+      "rsi_bounce_last_price": 157.63999938964844
     },
     "DCI": {
       "mcap_cr": 506.0,
@@ -34750,7 +34764,12 @@
       "ag": 1.946722,
       "al": 3.900371,
       "last_close": 281.3,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T05:02:34.256699",
+      "rsi_bounce_last_price": 285.0
     },
     "MANOMAY": {
       "mcap_cr": 519.0,
@@ -37780,7 +37799,7 @@
       }
     },
     "followup": false,
-    "last_check": "10:17"
+    "last_check": "10:32"
   },
   "gapup_try": {
     "date": "2027-01-01",
