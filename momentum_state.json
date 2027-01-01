@@ -30715,7 +30715,12 @@
       "rsi_ema_200": 49.5268,
       "ag": 30.326337,
       "al": 28.525465,
-      "last_close": 5747.0
+      "last_close": 5747.0,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:02:21.911048",
+      "rsi_bounce_last_price": 5780.0
     },
     "PGIL": {
       "mcap_cr": 15316.374903179321,
@@ -33076,7 +33081,12 @@
       "ag": 6.113182,
       "al": 10.756465,
       "last_close": 827.55,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:02:23.616378",
+      "rsi_bounce_last_price": 836.25
     },
     "AARTISURF": {
       "mcap_cr": 392.0,
@@ -33329,7 +33339,12 @@
       "ag": 1.420074,
       "al": 1.893465,
       "last_close": 138.63,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:02:24.890408",
+      "rsi_bounce_last_price": 140.8000030517578
     },
     "AMRUTANJAN": {
       "mcap_cr": 1510.0,
@@ -34727,7 +34742,12 @@
       "ag": 2.323974,
       "al": 2.691623,
       "last_close": 225.82,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:02:27.853451",
+      "rsi_bounce_last_price": 229.7100067138672
     },
     "HILINFRA": {
       "mcap_cr": 597.0,
