@@ -30498,7 +30498,12 @@
       "rsi_ema_200": 52.7432,
       "ag": 0.48724,
       "al": 0.701222,
-      "last_close": 70.45
+      "last_close": 70.45,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:17:28.248322",
+      "rsi_bounce_last_price": 70.88999938964844
     },
     "PARADEEP": {
       "mcap_cr": 14719.986593976211,
@@ -30737,7 +30742,12 @@
       "rsi_ema_200": 48.8432,
       "ag": 3.471269,
       "al": 4.620364,
-      "last_close": 559.35
+      "last_close": 559.35,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:17:29.630120",
+      "rsi_bounce_last_price": 566.7000122070312
     },
     "POLYMED": {
       "mcap_cr": 19662.097475629027,
@@ -31322,7 +31332,12 @@
       "rsi_ema_200": 48.3312,
       "ag": 1.291931,
       "al": 2.032616,
-      "last_close": 190.99
+      "last_close": 190.99,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:17:30.889317",
+      "rsi_bounce_last_price": 194.4600067138672
     },
     "SARDAEN": {
       "mcap_cr": 15821.919023,
