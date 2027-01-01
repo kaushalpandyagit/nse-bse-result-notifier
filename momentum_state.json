@@ -26658,7 +26658,12 @@
       "rsi_ema_200": 49.7869,
       "ag": 2.772469,
       "al": 2.840809,
-      "last_close": 429.85
+      "last_close": 429.85,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:31:07.678525",
+      "rsi_bounce_last_price": 434.95001220703125
     },
     "APTUS": {
       "mcap_cr": 8239.157937321736,
@@ -30903,7 +30908,12 @@
       "rsi_ema_200": 55.2992,
       "ag": 22.532566,
       "al": 19.476674,
-      "last_close": 1692.1
+      "last_close": 1692.1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:31:10.700982",
+      "rsi_bounce_last_price": 1716.699951171875
     },
     "QUESS": {
       "mcap_cr": 4412.229865112595,
@@ -32517,7 +32527,12 @@
       "rsi_ema_200": 48.6983,
       "ag": 3.401183,
       "al": 4.396297,
-      "last_close": 432.6
+      "last_close": 432.6,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:31:13.569038",
+      "rsi_bounce_last_price": 432.95001220703125
     },
     "UTIAMC": {
       "mcap_cr": 10417.663611176276,
@@ -33625,7 +33640,12 @@
       "ag": 10.652641,
       "al": 16.009719,
       "last_close": 1592.4,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:31:16.805496",
+      "rsi_bounce_last_price": 1595.5
     },
     "CANTABIL": {
       "mcap_cr": 2365.0,
@@ -34064,7 +34084,12 @@
       "ag": 1.874002,
       "al": 2.732066,
       "last_close": 239.2,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:31:18.302805",
+      "rsi_bounce_last_price": 245.32000732421875
     },
     "ESABINDIA": {
       "mcap_cr": 7643.0,
@@ -34279,7 +34304,12 @@
       "ag": 1.589434,
       "al": 2.245901,
       "last_close": 346.75,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T04:31:19.716443",
+      "rsi_bounce_last_price": 348.0
     },
     "GFLLIMITED": {
       "mcap_cr": 685.0,
