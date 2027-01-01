@@ -33551,7 +33551,12 @@
       "ag": 0.098161,
       "al": 0.189122,
       "last_close": 15.69,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H1"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T06:47:08.346218",
+      "rsi_bounce_last_price": 15.779999732971191
     },
     "BALAJITELE": {
       "mcap_cr": 1118.0,
@@ -37879,7 +37884,7 @@
       }
     },
     "followup": false,
-    "last_check": "11:47"
+    "last_check": "12:17"
   },
   "gapup_try": {
     "date": "2027-01-01",

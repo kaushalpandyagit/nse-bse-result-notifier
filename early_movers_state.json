@@ -1965,7 +1965,13 @@
     "price_change_pct": -2.49,
     "deliv_pct": 74.3,
     "direction": "down",
-    "status": "Active"
+    "status": "Breached Low",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H1"
+    ],
+    "em_low_breach_last_alert": "2027-01-01T06:46:06.904462",
+    "em_low_breach_last_price": 90.0
   },
   "KRBL": {
     "trigger_date": "2026-12-31",
