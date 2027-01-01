@@ -27717,7 +27717,12 @@
       "rsi_ema_200": 49.5304,
       "ag": 1.770585,
       "al": 2.91022,
-      "last_close": 192.11
+      "last_close": 192.11,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:02:37.746288",
+      "rsi_bounce_last_price": 192.3800048828125
     },
     "CUPID": {
       "mcap_cr": 23980.678431370543,
@@ -34399,7 +34404,12 @@
       "ag": 1.195022,
       "al": 2.761265,
       "last_close": 224.05,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:02:42.928817",
+      "rsi_bounce_last_price": 232.3800048828125
     },
     "GEECEE": {
       "mcap_cr": 734.0,
@@ -34905,7 +34915,12 @@
       "ag": 13.059123,
       "al": 18.848731,
       "last_close": 1595.1,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T07:02:44.493759",
+      "rsi_bounce_last_price": 1650.0999755859375
     },
     "VIVIANA": {
       "mcap_cr": 697.0,
@@ -37881,10 +37896,14 @@
       "SUMICHEM": {
         "price": 347.65,
         "at": "10:17"
+      },
+      "IFBIND": {
+        "price": 1175.0,
+        "at": "12:32"
       }
     },
     "followup": false,
-    "last_check": "12:17"
+    "last_check": "12:32"
   },
   "gapup_try": {
     "date": "2027-01-01",
