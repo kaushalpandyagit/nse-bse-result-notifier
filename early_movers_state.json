@@ -1981,7 +1981,13 @@
     "price_change_pct": 2.49,
     "deliv_pct": 62.5,
     "direction": "up",
-    "status": "Active"
+    "status": "Breached High",
+    "session_date": "2027-01-01",
+    "alert_slots": [
+      "H2"
+    ],
+    "em_high_breach_last_alert": "2027-01-01T08:30:02.115464",
+    "em_high_breach_last_price": 361.45001220703125
   },
   "KRONOX": {
     "trigger_date": "2026-12-31",

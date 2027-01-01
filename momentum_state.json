@@ -33536,7 +33536,12 @@
       "ag": 1.343545,
       "al": 1.836471,
       "last_close": 207.46,
-      "x": 1
+      "x": 1,
+      "alert_slots": [
+        "H2"
+      ],
+      "rsi_bounce_last_alert": "2027-01-01T08:32:04.341017",
+      "rsi_bounce_last_price": 211.0
     },
     "AVADHSUGAR": {
       "mcap_cr": 1690.0,
@@ -38015,7 +38020,7 @@
       }
     },
     "followup": false,
-    "last_check": "13:47"
+    "last_check": "14:02"
   },
   "gapup_try": {
     "date": "2027-01-01",
